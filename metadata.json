@@ -936,6 +936,14 @@
           "slot": 7,
           "name": "Arkseiro",
           "role": "titular"
+        },
+        {
+          "slot": 8,
+          "name": "botei"
+        },
+        {
+          "slot": 9,
+          "name": "Flawxin"
         }
       ],
       "lineupRegistered": true
@@ -1441,6 +1449,52 @@
         {
           "slot": 1,
           "name": "Klouzz"
+        }
+      ],
+      "lineupRegistered": true
+    },
+    {
+      "id": "caaso_hogs",
+      "sourceId": "3022",
+      "slug": "caaso_hogs",
+      "tag": "CAASO",
+      "displayName": "CAASO Hogs",
+      "org": "Universidade de São Paulo",
+      "orgTag": "USP São Carlos",
+      "logo": "assets/team-logos/caaso_hogs_usp_2024.png",
+      "state": "SP",
+      "stateName": "São Paulo",
+      "stateFlag": "assets/state-flags/sp.webp",
+      "stateRegion": "Sudeste",
+      "colors": [
+        "#f9f8f8",
+        "#d6a659"
+      ],
+      "socials": {},
+      "lineup": [
+        {
+          "slot": 1,
+          "name": "LittleDBr"
+        },
+        {
+          "slot": 2,
+          "name": "pedronsh"
+        },
+        {
+          "slot": 3,
+          "name": "Bones2"
+        },
+        {
+          "slot": 4,
+          "name": "Lamos1"
+        },
+        {
+          "slot": 5,
+          "name": "Gabriel Japa"
+        },
+        {
+          "slot": 6,
+          "name": "FIVESx5"
         }
       ],
       "lineupRegistered": true
@@ -3260,6 +3314,18 @@
           "slot": 5,
           "name": "Death Knives",
           "role": "titular"
+        },
+        {
+          "slot": 6,
+          "name": "bielrd"
+        },
+        {
+          "slot": 7,
+          "name": "ZequinhaBaptista"
+        },
+        {
+          "slot": 8,
+          "name": "Nicoboco"
         }
       ],
       "lineupRegistered": true
@@ -3924,6 +3990,29 @@
           "name": "kissa"
         }
       ],
+      "lineupRegistered": true
+    },
+    {
+      "id": "minerva_esports",
+      "sourceId": "3023",
+      "slug": "minerva_esports",
+      "tag": "MINERVA",
+      "displayName": "Minerva Esports",
+      "org": "Universidade Federal do Rio de Janeiro",
+      "orgTag": "UFRJ",
+      "logo": "assets/team-logos/ufrj_minerva.png",
+      "state": "RJ",
+      "stateName": "Rio de Janeiro",
+      "stateFlag": "assets/state-flags/rj.webp",
+      "stateRegion": "Sudeste",
+      "colors": [
+        "#131732",
+        "#fdc725"
+      ],
+      "socials": {
+        "instagram": "https://www.instagram.com/minervaesports/"
+      },
+      "lineup": [],
       "lineupRegistered": true
     },
     {
@@ -4924,6 +5013,29 @@
       "socials": {
         "instagram": "https://www.instagram.com/raposautf_esports/",
         "x": "https://x.com/raposa_esports"
+      },
+      "lineup": [],
+      "lineupRegistered": true
+    },
+    {
+      "id": "saints_ufu",
+      "sourceId": "3024",
+      "slug": "saints_ufu",
+      "tag": "UFU",
+      "displayName": "Saints UFU",
+      "org": "Universidade Federal de Uberlândia",
+      "orgTag": "UFU",
+      "logo": "assets/team-logos/ufu_saints.png",
+      "state": "MG",
+      "stateName": "Minas Gerais",
+      "stateFlag": "assets/state-flags/mg.webp",
+      "stateRegion": "Sudeste",
+      "colors": [
+        "#fefefe",
+        "#d7ad00"
+      ],
+      "socials": {
+        "instagram": "https://www.instagram.com/ufuesports/"
       },
       "lineup": [],
       "lineupRegistered": true
@@ -6930,6 +7042,27 @@
       ],
       "socials": {},
       "lineup": []
+    },
+    {
+      "id": "uniao",
+      "sourceId": "3025",
+      "slug": "uniao",
+      "tag": "UN1Ã0",
+      "displayName": "UN1Ã0",
+      "org": "Universidade Federal do ABC",
+      "orgTag": "UFABC",
+      "logo": "",
+      "state": "SP",
+      "stateName": "São Paulo",
+      "stateFlag": "assets/state-flags/sp.webp",
+      "stateRegion": "Sudeste",
+      "colors": [
+        "#5f6b7a",
+        "#e6e8eb"
+      ],
+      "socials": {},
+      "lineup": [],
+      "lineupRegistered": true
     },
     {
       "id": "unicamp_mermaids",
@@ -28297,6 +28430,200 @@
         "Wallis#br1"
       ],
       "photo": ""
+    },
+    {
+      "id": "pyTrR51f-KDj9mqySXL0cXY4nKAifmZnRf8ZQ2xKVWjjwNxkqx6HXAmQCYeaATi2-3I5NB8DZRam0g",
+      "name": "botei",
+      "puuid": "pyTrR51f-KDj9mqySXL0cXY4nKAifmZnRf8ZQ2xKVWjjwNxkqx6HXAmQCYeaATi2-3I5NB8DZRam0g",
+      "currentTeam": "azure_bears_silver",
+      "teamHistory": [
+        "azure_bears_silver"
+      ],
+      "nickHistory": [
+        "botei#6984"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "o-DL9vwbaryzpktJcMPQYfO8boA6Mj7ugB4TOLkGUwJUB-vA-vXfWqX3XDPyEgGtneTpf0UKHx9dmQ",
+      "name": "Flawxin",
+      "puuid": "o-DL9vwbaryzpktJcMPQYfO8boA6Mj7ugB4TOLkGUwJUB-vA-vXfWqX3XDPyEgGtneTpf0UKHx9dmQ",
+      "currentTeam": "azure_bears_silver",
+      "teamHistory": [
+        "azure_bears_silver"
+      ],
+      "nickHistory": [
+        "Flawxin#Mjdef"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "vT0nEhhoCjc0TNFFUPj7GVY38_bJaNz_DYY1c0ImMv4alRnuhnFafqJrRatm3RnqqGW-M-U-FLxRcA",
+      "name": "LittleDBr",
+      "puuid": "vT0nEhhoCjc0TNFFUPj7GVY38_bJaNz_DYY1c0ImMv4alRnuhnFafqJrRatm3RnqqGW-M-U-FLxRcA",
+      "currentTeam": "caaso_hogs",
+      "teamHistory": [
+        "caaso_hogs"
+      ],
+      "nickHistory": [
+        "LittleDBr#7673"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "76lDvihMp-MBZabgsaDMZV_3tvEOtFm8gurrPZi7oTUYpv7CwcDopGPdxdC6Or0D9W7pvZzKMfNmeQ",
+      "name": "pedronsh",
+      "puuid": "76lDvihMp-MBZabgsaDMZV_3tvEOtFm8gurrPZi7oTUYpv7CwcDopGPdxdC6Or0D9W7pvZzKMfNmeQ",
+      "currentTeam": "caaso_hogs",
+      "teamHistory": [
+        "caaso_hogs"
+      ],
+      "nickHistory": [
+        "pedronsh#7418"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "z3kgvjlh7yHDzukwErQqyxNqkCFIXySmkfocUqUbZqvWooqyCbIrTILRIlerRz0VjC6rqeE92SQlng",
+      "name": "Bones2",
+      "puuid": "z3kgvjlh7yHDzukwErQqyxNqkCFIXySmkfocUqUbZqvWooqyCbIrTILRIlerRz0VjC6rqeE92SQlng",
+      "currentTeam": "caaso_hogs",
+      "teamHistory": [
+        "caaso_hogs"
+      ],
+      "nickHistory": [
+        "Bones2#9773"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "kNCPqAWFR10V13fEu9TpXyVnvgifcur6Bg7wIegPIzaVN5AY17hz-TmWhCR3swf55sEnVkOI6LIr-Q",
+      "name": "Lamos1",
+      "puuid": "kNCPqAWFR10V13fEu9TpXyVnvgifcur6Bg7wIegPIzaVN5AY17hz-TmWhCR3swf55sEnVkOI6LIr-Q",
+      "currentTeam": "caaso_hogs",
+      "teamHistory": [
+        "caaso_hogs"
+      ],
+      "nickHistory": [
+        "LamosZIN do PNEU#PCJK"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "KFYSFWTTqWThUgW613ydak2u1sULzZV9r4SQFv4S-xq6zmF5dNu8KDdJPUhMinXbxPM9VxRqKmgquQ",
+      "name": "Gabriel Japa",
+      "puuid": "KFYSFWTTqWThUgW613ydak2u1sULzZV9r4SQFv4S-xq6zmF5dNu8KDdJPUhMinXbxPM9VxRqKmgquQ",
+      "currentTeam": "caaso_hogs",
+      "teamHistory": [
+        "caaso_hogs"
+      ],
+      "nickHistory": [
+        "Baby DontHurt Me#S2S2"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "jilkblZFN4jXRIiW_R9VY0gzii3QVzlgHTrQl64f8OmIWIHcufeuISqL2opXSR_29e3ikwgU_01L-w",
+      "name": "FIVESx5",
+      "puuid": "jilkblZFN4jXRIiW_R9VY0gzii3QVzlgHTrQl64f8OmIWIHcufeuISqL2opXSR_29e3ikwgU_01L-w",
+      "currentTeam": "caaso_hogs",
+      "teamHistory": [
+        "caaso_hogs"
+      ],
+      "nickHistory": [
+        "FIVESx5#5555"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "s2yrvdiFxqQYQhlW8KM0Cxy89jWD6rShcGn2faApapF02T3Fn2aEQ0QBgvfsEKRCEroYPOTnF1MPCA",
+      "name": "BRNØ",
+      "puuid": "s2yrvdiFxqQYQhlW8KM0Cxy89jWD6rShcGn2faApapF02T3Fn2aEQ0QBgvfsEKRCEroYPOTnF1MPCA",
+      "currentTeam": "",
+      "teamHistory": [
+        "espm_overbite_misto"
+      ],
+      "nickHistory": [
+        "BRNØ#777"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "iTpGckZhhQ0jINOESZY3_Wo7h993c2S7rjL6Twvt60eM9cVzJyd_1weTbKq70iSwkVxjf1CVptLX8g",
+      "name": "Elektrofox777",
+      "puuid": "iTpGckZhhQ0jINOESZY3_Wo7h993c2S7rjL6Twvt60eM9cVzJyd_1weTbKq70iSwkVxjf1CVptLX8g",
+      "currentTeam": "",
+      "teamHistory": [
+        "espm_overbite_misto"
+      ],
+      "nickHistory": [
+        "Elektrofox777#br1"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "7mYpj2NE0-ktBY6SqqsEZ95Qb3pZz4KUwyh2otrgYeOTKaMAy70aL4ZOBf1Hj73M2A0DqsjipqZxxg",
+      "name": "GusTTTrand",
+      "puuid": "7mYpj2NE0-ktBY6SqqsEZ95Qb3pZz4KUwyh2otrgYeOTKaMAy70aL4ZOBf1Hj73M2A0DqsjipqZxxg",
+      "currentTeam": "",
+      "teamHistory": [
+        "espm_overbite_misto"
+      ],
+      "nickHistory": [
+        "GusTTTrand#1898"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "uwObXP9JIdx78uTcF_WkL9b7xMEQXfjibTxnI0CBWha4UdHSORQRZv6vPrLD0Z_8satUmYkBsAv8-Q",
+      "name": "DgzN",
+      "puuid": "uwObXP9JIdx78uTcF_WkL9b7xMEQXfjibTxnI0CBWha4UdHSORQRZv6vPrLD0Z_8satUmYkBsAv8-Q",
+      "currentTeam": "",
+      "teamHistory": [],
+      "nickHistory": [
+        "DgzN#beast"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "bfYg9_Hef_syD3s7TnQxyyy3dlJk-sAAYFwCQJF-rmzIaYPK0VN_DHA8JuRr2NxlV0GA-Thgigop6Q",
+      "name": "bielrd",
+      "puuid": "bfYg9_Hef_syD3s7TnQxyyy3dlJk-sAAYFwCQJF-rmzIaYPK0VN_DHA8JuRr2NxlV0GA-Thgigop6Q",
+      "currentTeam": "incinera_esports",
+      "teamHistory": [
+        "incinera_esports"
+      ],
+      "nickHistory": [
+        "PE 15 AFOGADOS#MBL14"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "q5ewV80OJW8zr08_HhP0boYh66sPV6YAjzph1rddmQydC424cy1kj6f25XiLh6XrpIYrmcHxllNzUA",
+      "name": "ZequinhaBaptista",
+      "puuid": "q5ewV80OJW8zr08_HhP0boYh66sPV6YAjzph1rddmQydC424cy1kj6f25XiLh6XrpIYrmcHxllNzUA",
+      "currentTeam": "incinera_esports",
+      "teamHistory": [
+        "incinera_esports"
+      ],
+      "nickHistory": [
+        "ZequinhaBaptista#FERRO"
+      ],
+      "photo": ""
+    },
+    {
+      "id": "8ALKf2gZysNQFNXxHELf1RKFh3lvXebi7gnoL6R_NRbp7H0Ed6Es0FeMFxDYsNvnAfupXm3kOcn0Lg",
+      "name": "Nicoboco",
+      "puuid": "8ALKf2gZysNQFNXxHELf1RKFh3lvXebi7gnoL6R_NRbp7H0Ed6Es0FeMFxDYsNvnAfupXm3kOcn0Lg",
+      "currentTeam": "incinera_esports",
+      "teamHistory": [
+        "uninassau_griffins",
+        "incinera_esports"
+      ],
+      "nickHistory": [
+        "Nicoboco#Jesus"
+      ],
+      "photo": ""
     }
   ],
   "states": [
@@ -28787,200 +29114,200 @@
       "state": "1v1",
       "allies": 1,
       "enemies": 1,
-      "occurrences": "18030",
-      "wins": "9015",
+      "occurrences": "18266",
+      "wins": "9133",
       "winRate": 0.5
     },
     {
       "state": "1v2",
       "allies": 1,
       "enemies": 2,
-      "occurrences": "22373",
-      "wins": "3580",
-      "winRate": 0.160014302954454
+      "occurrences": "22643",
+      "wins": "3632",
+      "winRate": 0.160402773484079
     },
     {
       "state": "1v3",
       "allies": 1,
       "enemies": 3,
-      "occurrences": "23396",
-      "wins": "876",
-      "winRate": 0.03744229782868867
+      "occurrences": "23681",
+      "wins": "892",
+      "winRate": 0.03766732823782779
     },
     {
       "state": "1v4",
       "allies": 1,
       "enemies": 4,
-      "occurrences": "18574",
-      "wins": "150",
-      "winRate": 0.008075804888553893
+      "occurrences": "18802",
+      "wins": "152",
+      "winRate": 0.008084246356770556
     },
     {
       "state": "1v5",
       "allies": 1,
       "enemies": 5,
-      "occurrences": "8584",
-      "wins": "18",
-      "winRate": 0.002096924510717614
+      "occurrences": "8701",
+      "wins": "19",
+      "winRate": 0.002183657050913688
     },
     {
       "state": "2v1",
       "allies": 2,
       "enemies": 1,
-      "occurrences": "22373",
-      "wins": "18793",
-      "winRate": 0.8399856970455459
+      "occurrences": "22643",
+      "wins": "19011",
+      "winRate": 0.8395972265159211
     },
     {
       "state": "2v2",
       "allies": 2,
       "enemies": 2,
-      "occurrences": "27234",
-      "wins": "13617",
+      "occurrences": "27566",
+      "wins": "13783",
       "winRate": 0.5
     },
     {
       "state": "2v3",
       "allies": 2,
       "enemies": 3,
-      "occurrences": "30166",
-      "wins": "6489",
-      "winRate": 0.2151097261817941
+      "occurrences": "30538",
+      "wins": "6594",
+      "winRate": 0.2159276966402515
     },
     {
       "state": "2v4",
       "allies": 2,
       "enemies": 4,
-      "occurrences": "27225",
-      "wins": "2069",
-      "winRate": 0.07599632690541781
+      "occurrences": "27529",
+      "wins": "2103",
+      "winRate": 0.07639216825892695
     },
     {
       "state": "2v5",
       "allies": 2,
       "enemies": 5,
-      "occurrences": "15250",
-      "wins": "351",
-      "winRate": 0.02301639344262295
+      "occurrences": "15433",
+      "wins": "355",
+      "winRate": 0.02300265664485194
     },
     {
       "state": "3v1",
       "allies": 3,
       "enemies": 1,
-      "occurrences": "23396",
-      "wins": "22520",
-      "winRate": 0.9625577021713113
+      "occurrences": "23681",
+      "wins": "22789",
+      "winRate": 0.9623326717621722
     },
     {
       "state": "3v2",
       "allies": 3,
       "enemies": 2,
-      "occurrences": "30166",
-      "wins": "23677",
-      "winRate": 0.784890273818206
+      "occurrences": "30538",
+      "wins": "23944",
+      "winRate": 0.7840723033597485
     },
     {
       "state": "3v3",
       "allies": 3,
       "enemies": 3,
-      "occurrences": "36872",
-      "wins": "18436",
+      "occurrences": "37374",
+      "wins": "18687",
       "winRate": 0.5
     },
     {
       "state": "3v4",
       "allies": 3,
       "enemies": 4,
-      "occurrences": "39214",
-      "wins": "10118",
-      "winRate": 0.2580200948640792
+      "occurrences": "39705",
+      "wins": "10246",
+      "winRate": 0.2580531419216723
     },
     {
       "state": "3v5",
       "allies": 3,
       "enemies": 5,
-      "occurrences": "28183",
-      "wins": "3116",
-      "winRate": 0.1105631054181599
+      "occurrences": "28547",
+      "wins": "3163",
+      "winRate": 0.1107997337723754
     },
     {
       "state": "4v1",
       "allies": 4,
       "enemies": 1,
-      "occurrences": "18574",
-      "wins": "18424",
-      "winRate": 0.9919241951114461
+      "occurrences": "18802",
+      "wins": "18650",
+      "winRate": 0.9919157536432295
     },
     {
       "state": "4v2",
       "allies": 4,
       "enemies": 2,
-      "occurrences": "27225",
-      "wins": "25156",
-      "winRate": 0.9240036730945822
+      "occurrences": "27529",
+      "wins": "25426",
+      "winRate": 0.9236078317410731
     },
     {
       "state": "4v3",
       "allies": 4,
       "enemies": 3,
-      "occurrences": "39214",
-      "wins": "29096",
-      "winRate": 0.7419799051359208
+      "occurrences": "39705",
+      "wins": "29459",
+      "winRate": 0.7419468580783277
     },
     {
       "state": "4v4",
       "allies": 4,
       "enemies": 4,
-      "occurrences": "52764",
-      "wins": "26382",
+      "occurrences": "53386",
+      "wins": "26693",
       "winRate": 0.5
     },
     {
       "state": "4v5",
       "allies": 4,
       "enemies": 5,
-      "occurrences": "54571",
-      "wins": "15565",
-      "winRate": 0.285224753073977
+      "occurrences": "55246",
+      "wins": "15745",
+      "winRate": 0.2849980089056221
     },
     {
       "state": "5v1",
       "allies": 5,
       "enemies": 1,
-      "occurrences": "8584",
-      "wins": "8566",
-      "winRate": 0.9979030754892824
+      "occurrences": "8701",
+      "wins": "8682",
+      "winRate": 0.9978163429490863
     },
     {
       "state": "5v2",
       "allies": 5,
       "enemies": 2,
-      "occurrences": "15250",
-      "wins": "14899",
-      "winRate": 0.976983606557377
+      "occurrences": "15433",
+      "wins": "15078",
+      "winRate": 0.9769973433551481
     },
     {
       "state": "5v3",
       "allies": 5,
       "enemies": 3,
-      "occurrences": "28183",
-      "wins": "25067",
-      "winRate": 0.8894368945818402
+      "occurrences": "28547",
+      "wins": "25384",
+      "winRate": 0.8892002662276246
     },
     {
       "state": "5v4",
       "allies": 5,
       "enemies": 4,
-      "occurrences": "54571",
-      "wins": "39006",
-      "winRate": 0.714775246926023
+      "occurrences": "55246",
+      "wins": "39501",
+      "winRate": 0.7150019910943779
     },
     {
       "state": "5v5",
       "allies": 5,
       "enemies": 5,
-      "occurrences": "109162",
-      "wins": "54581",
+      "occurrences": "110512",
+      "wins": "55256",
       "winRate": 0.5
     }
   ],

@@ -810,12 +810,12 @@
         },
         {
           "from": "2025-09-13",
-          "to": "2026-10-17",
+          "to": "2026-12-06",
           "firstSeenAt": 1757726002029,
-          "lastSeenAt": 1792264677026,
-          "matches": 69,
+          "lastSeenAt": 1796587418536,
+          "matches": 75,
           "source": "auto-json+players-history",
-          "profileConfidence": 1174,
+          "profileConfidence": 1282,
           "players": [
             {
               "slot": 1,
@@ -823,11 +823,11 @@
               "name": "Zé Gotas",
               "handle": "Zé Kushala#sara",
               "firstSeenAt": "2025-10-11",
-              "lastSeenAt": "2026-10-17",
-              "matches": 63,
-              "rounds": 1365,
-              "profileMatches": 63,
-              "profileConfidence": 252,
+              "lastSeenAt": "2026-12-06",
+              "matches": 69,
+              "rounds": 1481,
+              "profileMatches": 69,
+              "profileConfidence": 276,
               "currentTeam": "axis_anteaters",
               "teamHistory": [
                 "axis_anteaters",
@@ -840,11 +840,11 @@
               "name": "Bodo Glimt",
               "handle": "larpginger#00000",
               "firstSeenAt": "2025-09-14",
-              "lastSeenAt": "2026-10-17",
-              "matches": 58,
-              "rounds": 1244,
-              "profileMatches": 58,
-              "profileConfidence": 232,
+              "lastSeenAt": "2026-12-06",
+              "matches": 64,
+              "rounds": 1360,
+              "profileMatches": 64,
+              "profileConfidence": 256,
               "currentTeam": "axis_anteaters",
               "teamHistory": [
                 "caap_momentum",
@@ -857,11 +857,11 @@
               "name": "dnk",
               "handle": "dnkzao#kvk",
               "firstSeenAt": "2026-06-06",
-              "lastSeenAt": "2026-10-17",
-              "matches": 40,
-              "rounds": 855,
-              "profileMatches": 40,
-              "profileConfidence": 160,
+              "lastSeenAt": "2026-12-05",
+              "matches": 44,
+              "rounds": 929,
+              "profileMatches": 44,
+              "profileConfidence": 176,
               "currentTeam": "axis_anteaters",
               "teamHistory": [
                 "axis_aura",
@@ -874,11 +874,11 @@
               "name": "Duduka",
               "handle": "Duduka#kvk",
               "firstSeenAt": "2026-07-09",
-              "lastSeenAt": "2026-10-17",
-              "matches": 30,
-              "rounds": 659,
-              "profileMatches": 30,
-              "profileConfidence": 120,
+              "lastSeenAt": "2026-12-06",
+              "matches": 36,
+              "rounds": 775,
+              "profileMatches": 36,
+              "profileConfidence": 144,
               "currentTeam": "axis_anteaters",
               "teamHistory": [
                 "axis_aura",
@@ -905,6 +905,24 @@
             },
             {
               "slot": 6,
+              "playerId": "iKCYq6N79es9jtrYzAafqop11_aCEUsPMy8rnp2F1Zr2JW1dqBJuEOyd7pOI7jdR78d7T0WFIOCz1Q",
+              "name": "Luqueta",
+              "handle": "Abyss Star#death",
+              "firstSeenAt": "2026-07-13",
+              "lastSeenAt": "2026-12-06",
+              "matches": 26,
+              "rounds": 566,
+              "profileMatches": 26,
+              "profileConfidence": 104,
+              "currentTeam": "axis_anteaters",
+              "teamHistory": [
+                "caap_hellhounds",
+                "axis_anteaters",
+                "caap_hellhounds_black_2024"
+              ]
+            },
+            {
+              "slot": 7,
               "playerId": "x-y5AYHGUScgFDk26uzoHB9gnk_XzsVLUDbcDRO6BSoNPPGkS6-ntZQkGyqyeGabIopq3iPnAfnDaQ",
               "name": "SuperPedrin",
               "handle": "AXIS SUPERPDR1N#BAST",
@@ -922,36 +940,18 @@
               ]
             },
             {
-              "slot": 7,
-              "playerId": "iKCYq6N79es9jtrYzAafqop11_aCEUsPMy8rnp2F1Zr2JW1dqBJuEOyd7pOI7jdR78d7T0WFIOCz1Q",
-              "name": "Luqueta",
-              "handle": "Luqueta#lizi",
-              "firstSeenAt": "2026-07-13",
-              "lastSeenAt": "2026-10-17",
-              "matches": 24,
-              "rounds": 524,
-              "profileMatches": 24,
-              "profileConfidence": 96,
-              "currentTeam": "axis_anteaters",
-              "teamHistory": [
-                "caap_hellhounds",
-                "axis_anteaters",
-                "caap_hellhounds_black_2024"
-              ]
-            },
-            {
               "slot": 8,
-              "playerId": "XnNjmLVRczG84k-dz5SZ0TX27cRHEPWuADyTxkNzuRevDPnXyE4Lb6doZfdBpXOvl7cGt_RMIGvrEw",
-              "name": "LuckAisu",
-              "handle": "shiro xo#felix",
-              "firstSeenAt": "2025-09-13",
-              "lastSeenAt": "2025-11-16",
-              "matches": 19,
-              "rounds": 397,
-              "profileMatches": 19,
-              "profileConfidence": 38,
+              "playerId": "H9nhURrR2gDN2Ghe_WAJVEL6l9kwQx-FyYdgXSFWGlbd25WWYddYOEPDpTNtthxKn-PAl7v489qa8Q",
+              "name": "akrasia",
+              "handle": "nostalgia#oldni",
+              "firstSeenAt": "2026-06-13",
+              "lastSeenAt": "2026-12-06",
+              "matches": 23,
+              "rounds": 468,
+              "profileMatches": 23,
+              "profileConfidence": 46,
               "teamHistory": [
-                "axis_blossom",
+                "axis_aura",
                 "axis_anteaters"
               ]
             }
@@ -1514,12 +1514,12 @@
         },
         {
           "from": "2026-05-23",
-          "to": "2026-10-18",
+          "to": "2026-12-05",
           "firstSeenAt": 1779559436568,
-          "lastSeenAt": 1792367834692,
-          "matches": 46,
+          "lastSeenAt": 1796509064717,
+          "matches": 51,
           "source": "auto-json+players-history",
-          "profileConfidence": 894,
+          "profileConfidence": 974,
           "players": [
             {
               "slot": 1,
@@ -1527,11 +1527,11 @@
               "name": "Lacerdão",
               "handle": "Lacer#Daoo",
               "firstSeenAt": "2026-05-23",
-              "lastSeenAt": "2026-10-18",
-              "matches": 46,
-              "rounds": 935,
-              "profileMatches": 46,
-              "profileConfidence": 184,
+              "lastSeenAt": "2026-12-05",
+              "matches": 51,
+              "rounds": 1028,
+              "profileMatches": 51,
+              "profileConfidence": 204,
               "currentTeam": "azure_bears_black",
               "teamHistory": [
                 "azure_bears",
@@ -1545,11 +1545,11 @@
               "name": "Stockão",
               "handle": "stockão#BAGRE",
               "firstSeenAt": "2026-05-23",
-              "lastSeenAt": "2026-10-18",
-              "matches": 46,
-              "rounds": 935,
-              "profileMatches": 46,
-              "profileConfidence": 184,
+              "lastSeenAt": "2026-12-05",
+              "matches": 51,
+              "rounds": 1028,
+              "profileMatches": 51,
+              "profileConfidence": 204,
               "currentTeam": "azure_bears_black",
               "teamHistory": [
                 "azure_bears_black",
@@ -1558,6 +1558,24 @@
             },
             {
               "slot": 3,
+              "playerId": "r8N78Cn0w7NWVx8AFN1CFKRsaYk0Anj4f2X6ik8334lNei2_XFu0re5yNM8KoD4oBqAmGb5ckKUqCg",
+              "name": "Skydvjj",
+              "handle": "skydvjj#jesus",
+              "firstSeenAt": "2026-05-23",
+              "lastSeenAt": "2026-12-05",
+              "matches": 47,
+              "rounds": 945,
+              "profileMatches": 47,
+              "profileConfidence": 188,
+              "currentTeam": "azure_bears_black",
+              "teamHistory": [
+                "hunter_esports",
+                "azure_bears",
+                "azure_bears_black"
+              ]
+            },
+            {
+              "slot": 4,
               "playerId": "19kBjjeZO2M90FcIToAFitCr5M-_ZbcQFza0p3D-cXqybiP5g3_itpli2kXmnf-uTFVmliyeIMDI9w",
               "name": "Droga é o pedro",
               "handle": "droga é o pedro#GOAT",
@@ -1574,34 +1592,16 @@
               ]
             },
             {
-              "slot": 4,
-              "playerId": "r8N78Cn0w7NWVx8AFN1CFKRsaYk0Anj4f2X6ik8334lNei2_XFu0re5yNM8KoD4oBqAmGb5ckKUqCg",
-              "name": "Skydvjj",
-              "handle": "sky444#jesus",
-              "firstSeenAt": "2026-05-23",
-              "lastSeenAt": "2026-10-18",
-              "matches": 42,
-              "rounds": 852,
-              "profileMatches": 42,
-              "profileConfidence": 168,
-              "currentTeam": "azure_bears_black",
-              "teamHistory": [
-                "hunter_esports",
-                "azure_bears",
-                "azure_bears_black"
-              ]
-            },
-            {
               "slot": 5,
               "playerId": "62epj42SdaWcLcviNlpA_RQu24VlC2AiCqoB5WOYWP8jGZWbHD3wudtmEA1uiPy35_xU66Gyz1R5bg",
               "name": "Aldeath",
               "handle": "zeNith#mond",
               "firstSeenAt": "2026-05-27",
-              "lastSeenAt": "2026-10-18",
-              "matches": 39,
-              "rounds": 795,
-              "profileMatches": 39,
-              "profileConfidence": 156,
+              "lastSeenAt": "2026-12-05",
+              "matches": 44,
+              "rounds": 888,
+              "profileMatches": 44,
+              "profileConfidence": 176,
               "currentTeam": "azure_bears_black",
               "teamHistory": [
                 "azure_bears",
@@ -1641,6 +1641,24 @@
               "teamHistory": [
                 "azure_bears_black",
                 "azure_bears_silver",
+                "azure_bears_red"
+              ]
+            },
+            {
+              "slot": 8,
+              "playerId": "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ",
+              "name": "André",
+              "handle": "cest fini#andre",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 5,
+              "rounds": 93,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "azure_bears_golden",
+              "teamHistory": [
+                "azure_bears",
+                "azure_bears_golden",
                 "azure_bears_red"
               ]
             }
@@ -2693,15 +2711,49 @@
         },
         {
           "from": "2026-04-04",
-          "to": "2026-10-24",
+          "to": "2026-12-06",
           "firstSeenAt": 1775326613530,
-          "lastSeenAt": 1792872040432,
-          "matches": 77,
+          "lastSeenAt": 1796598608442,
+          "matches": 86,
           "source": "auto-json+players-history",
-          "profileConfidence": 1404,
+          "profileConfidence": 1512,
           "players": [
             {
               "slot": 1,
+              "playerId": "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw",
+              "name": "sobrunin",
+              "handle": "CAAP sobrunin#bea",
+              "firstSeenAt": "2026-04-04",
+              "lastSeenAt": "2026-12-06",
+              "matches": 86,
+              "rounds": 1720,
+              "profileMatches": 86,
+              "profileConfidence": 344,
+              "currentTeam": "caap_hellhounds",
+              "teamHistory": [
+                "caap_hellhounds"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "gKTqyqnZ6udzOD8v_tp48YQX3yuuXtuXyR29UltuRZ4e1Acsz2o9tggIa29cdFv1hJNI0fz8JvE5bg",
+              "name": "Burrito",
+              "handle": "CAAP Burrito42#yuki",
+              "firstSeenAt": "2026-04-04",
+              "lastSeenAt": "2026-12-06",
+              "matches": 84,
+              "rounds": 1687,
+              "profileMatches": 84,
+              "profileConfidence": 336,
+              "currentTeam": "caap_hellhounds",
+              "teamHistory": [
+                "usp_stars",
+                "caap_hellhounds",
+                "ime_wolves_red"
+              ]
+            },
+            {
+              "slot": 3,
               "playerId": "7xYuPSxsEyu5f-0tmOMXM_IMWczEXGUevLaVmONcm31pR7ysm6Ag1KbgnyETQEFlwfiGUYEq8EDy_w",
               "name": "Metal",
               "handle": "CAAP Metal#iza",
@@ -2714,40 +2766,6 @@
               "currentTeam": "caap_hellhounds",
               "teamHistory": [
                 "caap_hellhounds"
-              ]
-            },
-            {
-              "slot": 2,
-              "playerId": "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw",
-              "name": "sobrunin",
-              "handle": "CAAP sobrunin#bea",
-              "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-10-24",
-              "matches": 77,
-              "rounds": 1534,
-              "profileMatches": 77,
-              "profileConfidence": 308,
-              "currentTeam": "caap_hellhounds",
-              "teamHistory": [
-                "caap_hellhounds"
-              ]
-            },
-            {
-              "slot": 3,
-              "playerId": "gKTqyqnZ6udzOD8v_tp48YQX3yuuXtuXyR29UltuRZ4e1Acsz2o9tggIa29cdFv1hJNI0fz8JvE5bg",
-              "name": "Burrito",
-              "handle": "CAAP Burrito42#yuki",
-              "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-10-24",
-              "matches": 75,
-              "rounds": 1501,
-              "profileMatches": 75,
-              "profileConfidence": 300,
-              "currentTeam": "caap_hellhounds",
-              "teamHistory": [
-                "usp_stars",
-                "caap_hellhounds",
-                "ime_wolves_red"
               ]
             },
             {
@@ -2787,11 +2805,11 @@
               "name": "SuperPedrin",
               "handle": "CAAP SUPERPDR1N#manu",
               "firstSeenAt": "2026-09-19",
-              "lastSeenAt": "2026-10-24",
-              "matches": 13,
-              "rounds": 268,
-              "profileMatches": 13,
-              "profileConfidence": 52,
+              "lastSeenAt": "2026-12-06",
+              "matches": 22,
+              "rounds": 454,
+              "profileMatches": 22,
+              "profileConfidence": 88,
               "currentTeam": "caap_hellhounds",
               "teamHistory": [
                 "axis_anteaters",
@@ -2801,17 +2819,38 @@
             },
             {
               "slot": 7,
-              "playerId": "s_smSLBfGMdCnHDxwP0T0RFjRniaOr__qw72D73JzF7p4GXYPQx2qwbD2ILlrDsXPipLSplt3taL5Q",
-              "name": "Coutinho",
-              "handle": "coutinho#iwnl",
-              "firstSeenAt": "2026-04-22",
-              "lastSeenAt": "2026-07-04",
-              "matches": 6,
-              "rounds": 117,
-              "profileMatches": 6,
-              "profileConfidence": 12,
+              "playerId": "BocJJl38nmMIV5WkkNHV1eKyWJeHc7wHYEcReOpWSlBSd82LcwjUms23R9HpU5NND6IBeQdxPRmYXg",
+              "name": "Anzy",
+              "handle": "anzy ay лол#栄える",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 9,
+              "rounds": 186,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "caap_malditos",
               "teamHistory": [
-                "caap_hellhounds"
+                "axis_anteaters",
+                "caap_momentum",
+                "caap_malditos"
+              ]
+            },
+            {
+              "slot": 8,
+              "playerId": "7Ybz_yG62rugCFS8n7s-E-oh0yGBr5AMWSuO6U9_fFBDpwBLuCXQWyC8lLiMOGKJgMbKMGiaz9rDuw",
+              "name": "Vladi",
+              "handle": "vladi iwnl#juubs",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 9,
+              "rounds": 186,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "axis_anteaters",
+              "teamHistory": [
+                "axis_blossom",
+                "axis_aura",
+                "axis_anteaters"
               ]
             }
           ]
@@ -3072,24 +3111,24 @@
         },
         {
           "from": "2026-04-04",
-          "to": "2026-11-14",
+          "to": "2026-12-06",
           "firstSeenAt": 1775325466108,
-          "lastSeenAt": 1794687324745,
-          "matches": 54,
+          "lastSeenAt": 1796598608442,
+          "matches": 61,
           "source": "auto-json+players-history",
-          "profileConfidence": 1026,
+          "profileConfidence": 1166,
           "players": [
             {
               "slot": 1,
               "playerId": "1C3PML8GceP1vxyPMgbBRh2h2FLvKPmfnDp8fWo4zCBabnhU74Y2gjnqd9dFFc3iPAqALGFw6VvOdQ",
               "name": "reyblock",
-              "handle": "OCT reyblock#epval",
+              "handle": "reyblock#rbck",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-11-14",
-              "matches": 54,
-              "rounds": 1027,
-              "profileMatches": 54,
-              "profileConfidence": 216,
+              "lastSeenAt": "2026-12-06",
+              "matches": 61,
+              "rounds": 1154,
+              "profileMatches": 61,
+              "profileConfidence": 244,
               "currentTeam": "ceub_octopus",
               "teamHistory": [
                 "ceub_octopus"
@@ -3099,13 +3138,13 @@
               "slot": 2,
               "playerId": "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA",
               "name": "seki",
-              "handle": "OCT seki#epval",
+              "handle": "seki#hanei",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-11-14",
-              "matches": 52,
-              "rounds": 989,
-              "profileMatches": 52,
-              "profileConfidence": 208,
+              "lastSeenAt": "2026-12-06",
+              "matches": 59,
+              "rounds": 1116,
+              "profileMatches": 59,
+              "profileConfidence": 236,
               "currentTeam": "ceub_octopus",
               "teamHistory": [
                 "ceub_octopus"
@@ -3117,11 +3156,11 @@
               "name": "kzr",
               "handle": "kzr#bala",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-10-24",
-              "matches": 48,
-              "rounds": 907,
-              "profileMatches": 48,
-              "profileConfidence": 192,
+              "lastSeenAt": "2026-12-06",
+              "matches": 55,
+              "rounds": 1034,
+              "profileMatches": 55,
+              "profileConfidence": 220,
               "currentTeam": "ceub_octopus",
               "teamHistory": [
                 "ceub_octopus"
@@ -3131,13 +3170,13 @@
               "slot": 4,
               "playerId": "dsUDB7RGqdpVQg2f9bE8kKdEjkvK734PTW650lVHStgXWL4onVHvK3FVXPFZnUCIwJDdFHSGwk_HeQ",
               "name": "chadu",
-              "handle": "OCT chadu#epval",
+              "handle": "chadu#2007",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-11-14",
-              "matches": 43,
-              "rounds": 797,
-              "profileMatches": 43,
-              "profileConfidence": 172,
+              "lastSeenAt": "2026-12-06",
+              "matches": 50,
+              "rounds": 924,
+              "profileMatches": 50,
+              "profileConfidence": 200,
               "currentTeam": "ceub_octopus",
               "teamHistory": [
                 "ceub_octopus"
@@ -3147,13 +3186,13 @@
               "slot": 5,
               "playerId": "H12pckbkNnpJiUS5h9AhhHRTP1c_S30dXLfWm2sWdxmlmH6qCcw9UuiS_61TNYTnFj5fETRyLamb_Q",
               "name": "gbzz",
-              "handle": "OCT gbz#epval",
+              "handle": "gbz#555",
               "firstSeenAt": "2026-04-09",
-              "lastSeenAt": "2026-11-14",
-              "matches": 37,
-              "rounds": 680,
-              "profileMatches": 37,
-              "profileConfidence": 148,
+              "lastSeenAt": "2026-12-06",
+              "matches": 41,
+              "rounds": 752,
+              "profileMatches": 41,
+              "profileConfidence": 164,
               "currentTeam": "ceub_octopus",
               "teamHistory": [
                 "ceub_octopus"
@@ -3163,13 +3202,13 @@
               "slot": 6,
               "playerId": "uMAKnx1b2jQH9uLNWNJDfLDpa-agbwj5eIAWxLFqk8eSFYw6pz3sT4-RNn_WibW2ylccVgzY1tGBmQ",
               "name": "JotaVe",
-              "handle": "OCT JotaVe#epval",
+              "handle": "JotaVe#2511",
               "firstSeenAt": "2026-04-10",
-              "lastSeenAt": "2026-11-14",
-              "matches": 9,
-              "rounds": 184,
-              "profileMatches": 9,
-              "profileConfidence": 36,
+              "lastSeenAt": "2026-12-05",
+              "matches": 12,
+              "rounds": 239,
+              "profileMatches": 12,
+              "profileConfidence": 48,
               "currentTeam": "ceub_octopus",
               "teamHistory": [
                 "ceub_octopus",
@@ -3238,24 +3277,24 @@
       "lineupHistory": [
         {
           "from": "2026-04-04",
-          "to": "2026-10-18",
+          "to": "2026-12-06",
           "firstSeenAt": 1775323281339,
-          "lastSeenAt": 1792367834692,
-          "matches": 44,
+          "lastSeenAt": 1796583884979,
+          "matches": 49,
           "source": "auto-json+players-history",
-          "profileConfidence": 794,
+          "profileConfidence": 894,
           "players": [
             {
               "slot": 1,
               "playerId": "tlwSs4m1d9_v3i19TUJ3T9BmH7N1WPZkpbmKlL3kWd175TOsweF_IOeMthMep0QB9PTvGVoIL3gWEg",
               "name": "tanizaki",
-              "handle": "bubbaloo#tani",
+              "handle": "taniz4ki#1411",
               "firstSeenAt": "2026-06-06",
-              "lastSeenAt": "2026-10-18",
-              "matches": 41,
-              "rounds": 794,
-              "profileMatches": 41,
-              "profileConfidence": 164,
+              "lastSeenAt": "2026-12-06",
+              "matches": 46,
+              "rounds": 889,
+              "profileMatches": 46,
+              "profileConfidence": 184,
               "currentTeam": "ceub_octopus_vulgaris",
               "teamHistory": [
                 "ceub_octopus_vulgaris"
@@ -3279,6 +3318,39 @@
             },
             {
               "slot": 3,
+              "playerId": "fnCXpUis02Mye-HcIn-pIag7BVg2JWgJaq4_hbVsPcoetrHcTA4RnpQWkw1y3zhFCqKQG_RDE-NC-g",
+              "name": "noway",
+              "handle": "pcd#hana",
+              "firstSeenAt": "2026-06-06",
+              "lastSeenAt": "2026-12-06",
+              "matches": 35,
+              "rounds": 672,
+              "profileMatches": 35,
+              "profileConfidence": 140,
+              "currentTeam": "ceub_octopus_vulgaris",
+              "teamHistory": [
+                "ceub_octopus_vulgaris"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "Abyzg-ryjZq3nuI40Y9TDynjAVoUF96mK_brMKbjG3RqFOtvG4jcYOkclDuM77coCe6CtvFAilXgrA",
+              "name": "Dante",
+              "handle": "Dante#Jully",
+              "firstSeenAt": "2026-04-04",
+              "lastSeenAt": "2026-12-06",
+              "matches": 33,
+              "rounds": 641,
+              "profileMatches": 33,
+              "profileConfidence": 132,
+              "currentTeam": "ceub_octopus_vulgaris",
+              "teamHistory": [
+                "ceub_octopus_vulgaris",
+                "ceub_octopus"
+              ]
+            },
+            {
+              "slot": 5,
               "playerId": "x2CH5wSlgIpaT7Pe44AXQb6Eb1phYUDI2a7wqfej6p0CdhqbtzCmLyCQ8KPyniuzUjnZ1ACCi87c_Q",
               "name": "Pockaus",
               "handle": "teletubbies#PCK",
@@ -3294,49 +3366,16 @@
               ]
             },
             {
-              "slot": 4,
-              "playerId": "fnCXpUis02Mye-HcIn-pIag7BVg2JWgJaq4_hbVsPcoetrHcTA4RnpQWkw1y3zhFCqKQG_RDE-NC-g",
-              "name": "noway",
-              "handle": "gummybear#nowAy",
-              "firstSeenAt": "2026-06-06",
-              "lastSeenAt": "2026-09-20",
-              "matches": 30,
-              "rounds": 577,
-              "profileMatches": 30,
-              "profileConfidence": 120,
-              "currentTeam": "ceub_octopus_vulgaris",
-              "teamHistory": [
-                "ceub_octopus_vulgaris"
-              ]
-            },
-            {
-              "slot": 5,
-              "playerId": "Abyzg-ryjZq3nuI40Y9TDynjAVoUF96mK_brMKbjG3RqFOtvG4jcYOkclDuM77coCe6CtvFAilXgrA",
-              "name": "Dante",
-              "handle": "Dante#Jully",
-              "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-10-18",
-              "matches": 28,
-              "rounds": 546,
-              "profileMatches": 28,
-              "profileConfidence": 112,
-              "currentTeam": "ceub_octopus_vulgaris",
-              "teamHistory": [
-                "ceub_octopus_vulgaris",
-                "ceub_octopus"
-              ]
-            },
-            {
               "slot": 6,
               "playerId": "n3COjILgyLe7YZclY7krI-eQ8hsis4BJkkhxGbQlzLtMWmtRFqZJAqySEgPCwseGWFU2f9Vw0vc6WQ",
               "name": "bada",
               "handle": "badaBIGBOSS#bagre",
               "firstSeenAt": "2026-06-27",
-              "lastSeenAt": "2026-10-18",
-              "matches": 27,
-              "rounds": 530,
-              "profileMatches": 27,
-              "profileConfidence": 108,
+              "lastSeenAt": "2026-12-06",
+              "matches": 32,
+              "rounds": 625,
+              "profileMatches": 32,
+              "profileConfidence": 128,
               "currentTeam": "ceub_octopus_vulgaris",
               "teamHistory": [
                 "ceub_octopus_vulgaris"
@@ -3348,11 +3387,11 @@
               "name": "pipo166",
               "handle": "about#soul",
               "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-18",
-              "matches": 11,
-              "rounds": 217,
-              "profileMatches": 11,
-              "profileConfidence": 44,
+              "lastSeenAt": "2026-12-06",
+              "matches": 16,
+              "rounds": 312,
+              "profileMatches": 16,
+              "profileConfidence": 64,
               "currentTeam": "ceub_octopus_vulgaris",
               "teamHistory": [
                 "ceub_octopus_vulgaris"
@@ -6524,12 +6563,12 @@
       "lineupHistory": [
         {
           "from": "2023-09-09",
-          "to": "2026-10-17",
+          "to": "2026-12-05",
           "firstSeenAt": 1694276056124,
-          "lastSeenAt": 1792272276660,
-          "matches": 162,
+          "lastSeenAt": 1796496318343,
+          "matches": 163,
           "source": "auto-json+players-history",
-          "profileConfidence": 2644,
+          "profileConfidence": 2664,
           "players": [
             {
               "slot": 1,
@@ -6537,11 +6576,11 @@
               "name": "Katojin",
               "handle": "Kato#lau",
               "firstSeenAt": "2023-09-09",
-              "lastSeenAt": "2026-10-17",
-              "matches": 162,
-              "rounds": 3343,
-              "profileMatches": 162,
-              "profileConfidence": 648,
+              "lastSeenAt": "2026-12-05",
+              "matches": 163,
+              "rounds": 3377,
+              "profileMatches": 163,
+              "profileConfidence": 652,
               "currentTeam": "macklogic_red",
               "teamHistory": [
                 "macklogic_red"
@@ -6568,11 +6607,11 @@
               "name": "Sick",
               "handle": "sick#bntz",
               "firstSeenAt": "2024-09-28",
-              "lastSeenAt": "2026-10-17",
-              "matches": 124,
-              "rounds": 2546,
-              "profileMatches": 124,
-              "profileConfidence": 496,
+              "lastSeenAt": "2026-12-05",
+              "matches": 125,
+              "rounds": 2580,
+              "profileMatches": 125,
+              "profileConfidence": 500,
               "currentTeam": "macklogic_red",
               "teamHistory": [
                 "macklogic_red"
@@ -6600,11 +6639,11 @@
               "name": "Chocolate",
               "handle": "Choco#BAAM",
               "firstSeenAt": "2025-05-10",
-              "lastSeenAt": "2026-10-17",
-              "matches": 102,
-              "rounds": 2100,
-              "profileMatches": 102,
-              "profileConfidence": 408,
+              "lastSeenAt": "2026-12-05",
+              "matches": 103,
+              "rounds": 2134,
+              "profileMatches": 103,
+              "profileConfidence": 412,
               "currentTeam": "macklogic_red",
               "teamHistory": [
                 "macklogic_red"
@@ -6616,11 +6655,11 @@
               "name": "Gubert",
               "handle": "mercur1#one",
               "firstSeenAt": "2026-01-10",
-              "lastSeenAt": "2026-10-17",
-              "matches": 44,
-              "rounds": 907,
-              "profileMatches": 44,
-              "profileConfidence": 176,
+              "lastSeenAt": "2026-12-05",
+              "matches": 45,
+              "rounds": 941,
+              "profileMatches": 45,
+              "profileConfidence": 180,
               "currentTeam": "macklogic_red",
               "teamHistory": [
                 "macklogic_red",
@@ -6922,12 +6961,12 @@
         },
         {
           "from": "2026-09-12",
-          "to": "2026-10-18",
+          "to": "2026-12-06",
           "firstSeenAt": 1789232950916,
-          "lastSeenAt": 1792357658077,
-          "matches": 9,
+          "lastSeenAt": 1796590879773,
+          "matches": 14,
           "source": "auto-json+players-history",
-          "profileConfidence": 180,
+          "profileConfidence": 274,
           "players": [
             {
               "slot": 1,
@@ -6935,11 +6974,11 @@
               "name": "EldenRot",
               "handle": "Zer00#Fear",
               "firstSeenAt": "2026-09-12",
-              "lastSeenAt": "2026-10-18",
-              "matches": 9,
-              "rounds": 193,
-              "profileMatches": 9,
-              "profileConfidence": 36,
+              "lastSeenAt": "2026-12-06",
+              "matches": 14,
+              "rounds": 299,
+              "profileMatches": 14,
+              "profileConfidence": 56,
               "currentTeam": "macklogic_white",
               "teamHistory": [
                 "macklogic_white"
@@ -6951,11 +6990,11 @@
               "name": "Foca Não",
               "handle": "Foca Não#SCCP",
               "firstSeenAt": "2026-09-12",
-              "lastSeenAt": "2026-10-18",
-              "matches": 9,
-              "rounds": 193,
-              "profileMatches": 9,
-              "profileConfidence": 36,
+              "lastSeenAt": "2026-12-06",
+              "matches": 14,
+              "rounds": 299,
+              "profileMatches": 14,
+              "profileConfidence": 56,
               "currentTeam": "macklogic_white",
               "teamHistory": [
                 "macklogic_white",
@@ -6964,15 +7003,15 @@
             },
             {
               "slot": 3,
-              "playerId": "xnwsMjrtLXb7ClOt2f6OqfRkVkmFjKFyKvDML1tzWdBtxIzLp_ldksLHC1sZ-zxlLoB8OH6ZXRMnzQ",
-              "name": "jungkook67",
-              "handle": "ruyezi#giu",
+              "playerId": "rk5QFvzFve33Nl8dNY6oQMteuzUtjLDl7sbPQTPIyE_w150LS_svc0cmOKwA9WGNDe_DipU3NyRwxQ",
+              "name": "Lodon6",
+              "handle": "sqrtl peek#BONK",
               "firstSeenAt": "2026-09-12",
-              "lastSeenAt": "2026-10-18",
-              "matches": 9,
-              "rounds": 193,
-              "profileMatches": 9,
-              "profileConfidence": 36,
+              "lastSeenAt": "2026-12-06",
+              "matches": 14,
+              "rounds": 299,
+              "profileMatches": 14,
+              "profileConfidence": 56,
               "currentTeam": "macklogic_white",
               "teamHistory": [
                 "macklogic_white"
@@ -6980,15 +7019,15 @@
             },
             {
               "slot": 4,
-              "playerId": "rk5QFvzFve33Nl8dNY6oQMteuzUtjLDl7sbPQTPIyE_w150LS_svc0cmOKwA9WGNDe_DipU3NyRwxQ",
-              "name": "Lodon6",
-              "handle": "sqrtl peek#BONK",
+              "playerId": "7QtSMLXkjFGMddvhWnoEPqh2izbkmK_aFA42fItOXaNp7MVBWWk5FqhARfjjmvQh8O0IdKvaHRfgIA",
+              "name": "zezinhoDasPARTY",
+              "handle": "zezinhoDasPARTY#1111",
               "firstSeenAt": "2026-09-12",
-              "lastSeenAt": "2026-10-18",
-              "matches": 9,
-              "rounds": 193,
-              "profileMatches": 9,
-              "profileConfidence": 36,
+              "lastSeenAt": "2026-12-06",
+              "matches": 13,
+              "rounds": 282,
+              "profileMatches": 13,
+              "profileConfidence": 52,
               "currentTeam": "macklogic_white",
               "teamHistory": [
                 "macklogic_white"
@@ -6996,18 +7035,49 @@
             },
             {
               "slot": 5,
-              "playerId": "7QtSMLXkjFGMddvhWnoEPqh2izbkmK_aFA42fItOXaNp7MVBWWk5FqhARfjjmvQh8O0IdKvaHRfgIA",
-              "name": "zezinhoDasPARTY",
-              "handle": "zezinhoDasPARTY#1111",
+              "playerId": "xnwsMjrtLXb7ClOt2f6OqfRkVkmFjKFyKvDML1tzWdBtxIzLp_ldksLHC1sZ-zxlLoB8OH6ZXRMnzQ",
+              "name": "jungkook67",
+              "handle": "ruyezi#giu",
               "firstSeenAt": "2026-09-12",
-              "lastSeenAt": "2026-10-18",
-              "matches": 9,
-              "rounds": 193,
-              "profileMatches": 9,
-              "profileConfidence": 36,
+              "lastSeenAt": "2026-12-05",
+              "matches": 12,
+              "rounds": 266,
+              "profileMatches": 12,
+              "profileConfidence": 48,
               "currentTeam": "macklogic_white",
               "teamHistory": [
                 "macklogic_white"
+              ]
+            },
+            {
+              "slot": 6,
+              "playerId": "DgRoFzXydtAKcOh2ntoyp6iqGyAOgMG3CWFcXnYTmmoGnijHaKCFS_u8tT47bILJOS8V_0mqSyVw2A",
+              "name": "Rafaelvlr",
+              "handle": "rafaely#luli",
+              "firstSeenAt": "2026-12-06",
+              "lastSeenAt": "2026-12-06",
+              "matches": 2,
+              "rounds": 33,
+              "profileMatches": 2,
+              "profileConfidence": 4,
+              "teamHistory": [
+                "macklogic_white"
+              ]
+            },
+            {
+              "slot": 7,
+              "playerId": "vgkUmrOcSW5Ixdu2reA6OPH84XJHUecBOBsVuWLwo1WEIhp0w0GkwpiJVgCjIjy4bBmXEe-A1wJQ4w",
+              "name": "Gabs",
+              "handle": "LGC gabs cu1ud0#lolo",
+              "firstSeenAt": "2026-12-06",
+              "lastSeenAt": "2026-12-06",
+              "matches": 1,
+              "rounds": 17,
+              "profileMatches": 1,
+              "profileConfidence": 2,
+              "teamHistory": [
+                "macklogic_white",
+                "macklogic_red"
               ]
             }
           ]
@@ -10096,12 +10166,12 @@
       "lineupHistory": [
         {
           "from": "2023-09-09",
-          "to": "2026-10-18",
+          "to": "2026-12-06",
           "firstSeenAt": 1694275974368,
-          "lastSeenAt": 1792345709775,
-          "matches": 167,
+          "lastSeenAt": 1796583017172,
+          "matches": 171,
           "source": "auto-json+players-history",
-          "profileConfidence": 2694,
+          "profileConfidence": 2766,
           "players": [
             {
               "slot": 1,
@@ -10109,11 +10179,11 @@
               "name": "Balalov3",
               "handle": "balalov3#pas",
               "firstSeenAt": "2023-09-09",
-              "lastSeenAt": "2026-10-18",
-              "matches": 167,
-              "rounds": 3285,
-              "profileMatches": 167,
-              "profileConfidence": 668,
+              "lastSeenAt": "2026-12-06",
+              "matches": 171,
+              "rounds": 3359,
+              "profileMatches": 171,
+              "profileConfidence": 684,
               "currentTeam": "ufmt_turuna",
               "teamHistory": [
                 "ufmt_turuna"
@@ -10125,11 +10195,11 @@
               "name": "fafa",
               "handle": "fafa#111",
               "firstSeenAt": "2023-09-09",
-              "lastSeenAt": "2026-10-18",
-              "matches": 161,
-              "rounds": 3175,
-              "profileMatches": 161,
-              "profileConfidence": 644,
+              "lastSeenAt": "2026-12-06",
+              "matches": 165,
+              "rounds": 3249,
+              "profileMatches": 165,
+              "profileConfidence": 660,
               "currentTeam": "ufmt_turuna",
               "teamHistory": [
                 "ufmt_turuna"
@@ -10172,11 +10242,11 @@
               "name": "ddz",
               "handle": "duduziN#chan",
               "firstSeenAt": "2026-05-24",
-              "lastSeenAt": "2026-10-18",
-              "matches": 60,
-              "rounds": 1176,
-              "profileMatches": 60,
-              "profileConfidence": 240,
+              "lastSeenAt": "2026-12-06",
+              "matches": 64,
+              "rounds": 1250,
+              "profileMatches": 64,
+              "profileConfidence": 256,
               "currentTeam": "ufmt_turuna",
               "teamHistory": [
                 "ufmt_turuna"
@@ -10188,11 +10258,11 @@
               "name": "Kaytoh",
               "handle": "Kaytoh#prime",
               "firstSeenAt": "2026-05-24",
-              "lastSeenAt": "2026-10-18",
-              "matches": 60,
-              "rounds": 1176,
-              "profileMatches": 60,
-              "profileConfidence": 240,
+              "lastSeenAt": "2026-12-06",
+              "matches": 64,
+              "rounds": 1250,
+              "profileMatches": 64,
+              "profileConfidence": 256,
               "currentTeam": "ufmt_turuna",
               "teamHistory": [
                 "ufmt_turuna"
@@ -10219,11 +10289,11 @@
               "name": "Vitorunic",
               "handle": "Jesus é Salvação#BKR",
               "firstSeenAt": "2025-06-07",
-              "lastSeenAt": "2025-08-16",
-              "matches": 38,
-              "rounds": 763,
-              "profileMatches": 38,
-              "profileConfidence": 76,
+              "lastSeenAt": "2026-12-06",
+              "matches": 42,
+              "rounds": 837,
+              "profileMatches": 42,
+              "profileConfidence": 84,
               "teamHistory": [
                 "ufmt_turuna"
               ]
@@ -14062,7 +14132,8 @@
             "jubs-2024-playoffs-online",
             "jubs-2024-qualify-1",
             "alianca-2023-2-classificatoria"
-          ]
+          ],
+          "organizacao": "caaso_hogs"
         }
       ]
     },
@@ -14542,6 +14613,97 @@
               "currentTeam": "azure_bears_silver",
               "teamHistory": [
                 "azure_bears_silver"
+              ]
+            }
+          ]
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "firstSeenAt": 1796496312955,
+          "lastSeenAt": 1796501488051,
+          "matches": 2,
+          "source": "auto-json+players-history",
+          "profileConfidence": 32,
+          "players": [
+            {
+              "slot": 1,
+              "playerId": "0lvxTYPpt6l8z1GppazEh4xWVju121andseZ-lSvsICDYXQyv57yJUFrp9gjywbJ8zHvOhg6eKw-dQ",
+              "name": "Arkseiro",
+              "handle": "Arkseiro is back#rumi",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 35,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "azure_bears_silver",
+              "teamHistory": [
+                "azure_bears_silver"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "pyTrR51f-KDj9mqySXL0cXY4nKAifmZnRf8ZQ2xKVWjjwNxkqx6HXAmQCYeaATi2-3I5NB8DZRam0g",
+              "name": "botei",
+              "handle": "botei#6984",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 35,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "azure_bears_silver",
+              "teamHistory": [
+                "azure_bears_silver"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "o-DL9vwbaryzpktJcMPQYfO8boA6Mj7ugB4TOLkGUwJUB-vA-vXfWqX3XDPyEgGtneTpf0UKHx9dmQ",
+              "name": "Flawxin",
+              "handle": "Flawxin#Mjdef",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 35,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "azure_bears_silver",
+              "teamHistory": [
+                "azure_bears_silver"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "1lvLDo-Ay3WKr5BQuXVsz-2wj0ttQD6ENDb2xqZmUd1cxKjGFUIvYQgLuBDbKW5-QHRN5Wna4RUGJA",
+              "name": "Melousa",
+              "handle": "mel#jpb",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 35,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "azure_bears_silver",
+              "teamHistory": [
+                "azure_bears_silver"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "Fv5xgLCpIEM8nwQZIKJ18NyDKAbclR-_5fHKNdC537OIrKdIWcM7BuFuSLhZIxk8rHMQPe_wVH_b8A",
+              "name": "Solium",
+              "handle": "Solium#sdzy",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 35,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "azure_bears_polaris",
+              "teamHistory": [
+                "azure_bears_polaris"
               ]
             }
           ]
@@ -15896,12 +16058,12 @@
       "lineupHistory": [
         {
           "from": "2026-06-27",
-          "to": "2026-09-12",
+          "to": "2026-12-05",
           "firstSeenAt": 1782584519561,
-          "lastSeenAt": 1789246472377,
-          "matches": 6,
+          "lastSeenAt": 1796503266338,
+          "matches": 8,
           "source": "auto-json+players-history",
-          "profileConfidence": 118,
+          "profileConfidence": 158,
           "players": [
             {
               "slot": 1,
@@ -15909,11 +16071,11 @@
               "name": "Dunstere",
               "handle": "Dunstere#GIGI",
               "firstSeenAt": "2026-06-27",
-              "lastSeenAt": "2026-09-12",
-              "matches": 6,
-              "rounds": 140,
-              "profileMatches": 6,
-              "profileConfidence": 24,
+              "lastSeenAt": "2026-12-05",
+              "matches": 8,
+              "rounds": 175,
+              "profileMatches": 8,
+              "profileConfidence": 32,
               "currentTeam": "pucgo_sistematica_academy",
               "teamHistory": [
                 "pucgo_sistematica_academy"
@@ -15925,11 +16087,11 @@
               "name": "Nomino",
               "handle": "nonimo#Jesus",
               "firstSeenAt": "2026-06-27",
-              "lastSeenAt": "2026-09-12",
-              "matches": 6,
-              "rounds": 140,
-              "profileMatches": 6,
-              "profileConfidence": 24,
+              "lastSeenAt": "2026-12-05",
+              "matches": 8,
+              "rounds": 175,
+              "profileMatches": 8,
+              "profileConfidence": 32,
               "currentTeam": "pucgo_sistematica_academy",
               "teamHistory": [
                 "pucgo_sistematica",
@@ -15942,11 +16104,11 @@
               "name": "Victhos",
               "handle": "Victhos#77777",
               "firstSeenAt": "2026-06-27",
-              "lastSeenAt": "2026-09-12",
-              "matches": 6,
-              "rounds": 140,
-              "profileMatches": 6,
-              "profileConfidence": 24,
+              "lastSeenAt": "2026-12-05",
+              "matches": 8,
+              "rounds": 175,
+              "profileMatches": 8,
+              "profileConfidence": 32,
               "currentTeam": "pucgo_sistematica_academy",
               "teamHistory": [
                 "pucgo_sistematica",
@@ -15959,9 +16121,25 @@
               "name": "zwei",
               "handle": "zwei#tatu",
               "firstSeenAt": "2026-08-15",
-              "lastSeenAt": "2026-09-12",
+              "lastSeenAt": "2026-12-05",
+              "matches": 7,
+              "rounds": 159,
+              "profileMatches": 7,
+              "profileConfidence": 28,
+              "currentTeam": "pucgo_sistematica_academy",
+              "teamHistory": [
+                "pucgo_sistematica_academy"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "BpjYOWYzKhnttRP14KsdNU8YPewTyLpMVK0Jd9FlapUqm74T6NvQRcnS69fBqruYY-jDZ-UPH9Cp2w",
+              "name": "Rudini",
+              "handle": "Rudinideus#MAGIC",
+              "firstSeenAt": "2026-08-15",
+              "lastSeenAt": "2026-12-05",
               "matches": 5,
-              "rounds": 124,
+              "rounds": 104,
               "profileMatches": 5,
               "profileConfidence": 20,
               "currentTeam": "pucgo_sistematica_academy",
@@ -15970,7 +16148,7 @@
               ]
             },
             {
-              "slot": 5,
+              "slot": 6,
               "playerId": "r7GOtcIrdfMh0BsMe1Te-fgfVi-FB9rypFTavPtZdW3jcNgc9Rkz9yQiMW5p7K4pTHZYbFnwdReM-Q",
               "name": "Daybreak",
               "handle": "DAYBREAK#0007",
@@ -15978,22 +16156,6 @@
               "lastSeenAt": "2026-09-12",
               "matches": 3,
               "rounds": 71,
-              "profileMatches": 3,
-              "profileConfidence": 12,
-              "currentTeam": "pucgo_sistematica_academy",
-              "teamHistory": [
-                "pucgo_sistematica_academy"
-              ]
-            },
-            {
-              "slot": 6,
-              "playerId": "BpjYOWYzKhnttRP14KsdNU8YPewTyLpMVK0Jd9FlapUqm74T6NvQRcnS69fBqruYY-jDZ-UPH9Cp2w",
-              "name": "Rudini",
-              "handle": "Rudini#MAGIC",
-              "firstSeenAt": "2026-08-15",
-              "lastSeenAt": "2026-08-15",
-              "matches": 3,
-              "rounds": 69,
               "profileMatches": 3,
               "profileConfidence": 12,
               "currentTeam": "pucgo_sistematica_academy",
@@ -17079,15 +17241,47 @@
       "lineupHistory": [
         {
           "from": "2024-09-28",
-          "to": "2026-10-18",
+          "to": "2026-12-05",
           "firstSeenAt": 1727540119105,
-          "lastSeenAt": 1792353563640,
-          "matches": 60,
+          "lastSeenAt": 1796505403198,
+          "matches": 63,
           "source": "auto-json+players-history",
-          "profileConfidence": 792,
+          "profileConfidence": 840,
           "players": [
             {
               "slot": 1,
+              "playerId": "oWfx3r3mw5c4rwejLvhP4N2tKaWTzq-VCH2tBg2NHfC1UfrzP0sdNroNVwkrV3rsDZKvabf3VMJFIQ",
+              "name": "Greed",
+              "handle": "IMT Greed#ORV",
+              "firstSeenAt": "2025-05-24",
+              "lastSeenAt": "2026-12-05",
+              "matches": 48,
+              "rounds": 970,
+              "profileMatches": 48,
+              "profileConfidence": 192,
+              "currentTeam": "maua_blue",
+              "teamHistory": [
+                "maua_blue"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "Pzv38g2r9U3f5kUDjx-3Qy3oV4LhZajJzWf0FYjp2J0Yl-seDKpR7DRmnbDSm5VPynPZOV8ZNRWRAQ",
+              "name": "Krownnl",
+              "handle": "IMT krownnl#ttv",
+              "firstSeenAt": "2025-05-24",
+              "lastSeenAt": "2026-12-05",
+              "matches": 48,
+              "rounds": 970,
+              "profileMatches": 48,
+              "profileConfidence": 192,
+              "currentTeam": "maua_blue",
+              "teamHistory": [
+                "maua_blue"
+              ]
+            },
+            {
+              "slot": 3,
               "playerId": "gaSDlUryf--PXz557skg2GMkc2tLsessde_L76p-ArFgiId0mCbsPSnaDzS-mYuKT3MZiyBRNK_2Hg",
               "name": "Migg",
               "handle": "miglin capudo#zzz",
@@ -17097,38 +17291,6 @@
               "rounds": 948,
               "profileMatches": 46,
               "profileConfidence": 92,
-              "teamHistory": [
-                "maua_blue"
-              ]
-            },
-            {
-              "slot": 2,
-              "playerId": "oWfx3r3mw5c4rwejLvhP4N2tKaWTzq-VCH2tBg2NHfC1UfrzP0sdNroNVwkrV3rsDZKvabf3VMJFIQ",
-              "name": "Greed",
-              "handle": "IMT Greed#ORV",
-              "firstSeenAt": "2025-05-24",
-              "lastSeenAt": "2026-10-18",
-              "matches": 45,
-              "rounds": 909,
-              "profileMatches": 45,
-              "profileConfidence": 180,
-              "currentTeam": "maua_blue",
-              "teamHistory": [
-                "maua_blue"
-              ]
-            },
-            {
-              "slot": 3,
-              "playerId": "Pzv38g2r9U3f5kUDjx-3Qy3oV4LhZajJzWf0FYjp2J0Yl-seDKpR7DRmnbDSm5VPynPZOV8ZNRWRAQ",
-              "name": "Krownnl",
-              "handle": "IMT krownnl#ttv",
-              "firstSeenAt": "2025-05-24",
-              "lastSeenAt": "2026-10-18",
-              "matches": 45,
-              "rounds": 909,
-              "profileMatches": 45,
-              "profileConfidence": 180,
-              "currentTeam": "maua_blue",
               "teamHistory": [
                 "maua_blue"
               ]
@@ -17150,6 +17312,23 @@
             },
             {
               "slot": 5,
+              "playerId": "18Yp7JjZ2tSg-O1SQyKIPrYKef7GkcJpGoPXO-vF5r6k4nbrbDUgrgesl8sjaXxMfyUohkvKZDTl0Q",
+              "name": "Kikito",
+              "handle": "kikito#cfpq",
+              "firstSeenAt": "2026-07-25",
+              "lastSeenAt": "2026-12-05",
+              "matches": 22,
+              "rounds": 435,
+              "profileMatches": 22,
+              "profileConfidence": 88,
+              "currentTeam": "maua_blue",
+              "teamHistory": [
+                "maua_b",
+                "maua_blue"
+              ]
+            },
+            {
+              "slot": 6,
               "playerId": "gp7AeuzFQyZFh2OqL0gsaqOX-5Ey_uoXkzA87J_t6WfwglUVvUE5TPcYT96fJd6ZqtqGEOqNsj6EQw",
               "name": "Choir",
               "handle": "Choir#777",
@@ -17164,33 +17343,16 @@
               ]
             },
             {
-              "slot": 6,
-              "playerId": "18Yp7JjZ2tSg-O1SQyKIPrYKef7GkcJpGoPXO-vF5r6k4nbrbDUgrgesl8sjaXxMfyUohkvKZDTl0Q",
-              "name": "Kikito",
-              "handle": "kikito#cfpq",
-              "firstSeenAt": "2026-07-25",
-              "lastSeenAt": "2026-10-18",
-              "matches": 19,
-              "rounds": 374,
-              "profileMatches": 19,
-              "profileConfidence": 76,
-              "currentTeam": "maua_blue",
-              "teamHistory": [
-                "maua_b",
-                "maua_blue"
-              ]
-            },
-            {
               "slot": 7,
               "playerId": "NB_y4YciusEHADq9X2RjSdhj9jHlTO0ueABfBJY7mdUKCEdfX9juM0mlbI1zY_kfob16IcsgxeJt9Q",
               "name": "Prime",
               "handle": "IMT mXt#new",
               "firstSeenAt": "2026-08-15",
-              "lastSeenAt": "2026-10-18",
-              "matches": 16,
-              "rounds": 317,
-              "profileMatches": 16,
-              "profileConfidence": 64,
+              "lastSeenAt": "2026-12-05",
+              "matches": 19,
+              "rounds": 378,
+              "profileMatches": 19,
+              "profileConfidence": 76,
               "currentTeam": "maua_blue",
               "teamHistory": [
                 "maua_b",
@@ -19950,10 +20112,10 @@
       "lineupHistory": [
         {
           "from": "2026-10-17",
-          "to": "2026-10-17",
+          "to": "2026-12-05",
           "firstSeenAt": 1792260902760,
-          "lastSeenAt": 1792270979246,
-          "matches": 3,
+          "lastSeenAt": 1796502030221,
+          "matches": 5,
           "source": "auto-json+players-history",
           "profileConfidence": 0,
           "players": [
@@ -19963,9 +20125,9 @@
               "name": "iguin",
               "handle": "iguin dos prédio#kaká",
               "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 3,
-              "rounds": 56,
+              "lastSeenAt": "2026-12-05",
+              "matches": 5,
+              "rounds": 92,
               "profileMatches": 0,
               "profileConfidence": 0
             },
@@ -19975,9 +20137,9 @@
               "name": "Leywin",
               "handle": "Leywin#8057",
               "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 3,
-              "rounds": 56,
+              "lastSeenAt": "2026-12-05",
+              "matches": 5,
+              "rounds": 92,
               "profileMatches": 0,
               "profileConfidence": 0,
               "teamHistory": [
@@ -19992,9 +20154,9 @@
               "name": "NICCKK",
               "handle": "NICCKK#uwu",
               "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 3,
-              "rounds": 56,
+              "lastSeenAt": "2026-12-05",
+              "matches": 5,
+              "rounds": 92,
               "profileMatches": 0,
               "profileConfidence": 0
             },
@@ -20002,11 +20164,11 @@
               "slot": 4,
               "playerId": "x2CH5wSlgIpaT7Pe44AXQb6Eb1phYUDI2a7wqfej6p0CdhqbtzCmLyCQ8KPyniuzUjnZ1ACCi87c_Q",
               "name": "Pockaus",
-              "handle": "teletubbies#PCK",
+              "handle": "Pockaus#Luh",
               "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 3,
-              "rounds": 56,
+              "lastSeenAt": "2026-12-05",
+              "matches": 5,
+              "rounds": 92,
               "profileMatches": 0,
               "profileConfidence": 0,
               "teamHistory": [
@@ -20020,9 +20182,9 @@
               "name": "zelax",
               "handle": "britadeira#Klebe",
               "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 3,
-              "rounds": 56,
+              "lastSeenAt": "2026-12-05",
+              "matches": 5,
+              "rounds": 92,
               "profileMatches": 0,
               "profileConfidence": 0
             }
@@ -20129,15 +20291,79 @@
       "lineupHistory": [
         {
           "from": "2026-10-17",
-          "to": "2026-10-17",
+          "to": "2026-12-05",
           "firstSeenAt": 1792260864815,
-          "lastSeenAt": 1792264305844,
-          "matches": 2,
+          "lastSeenAt": 1796502226488,
+          "matches": 4,
           "source": "auto-json+players-history",
-          "profileConfidence": 40,
+          "profileConfidence": 72,
           "players": [
             {
               "slot": 1,
+              "playerId": "yR252lGhTu-ERmZOhn5yLNY9PI0w10zSVboTSu07BHve39ZRzlRkE9Bva7Qx6TWpDCPdzi9VVFcj4Q",
+              "name": "MIRILO",
+              "handle": "MIRILO#NAJA",
+              "firstSeenAt": "2026-10-17",
+              "lastSeenAt": "2026-12-05",
+              "matches": 4,
+              "rounds": 80,
+              "profileMatches": 4,
+              "profileConfidence": 16,
+              "currentTeam": "azure_bears_spotline",
+              "teamHistory": [
+                "azure_bears_spotline"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "CLygvtCeDHAA4oUSTTfVSr8_m1t316Y6JoOSA_NdX7PzXLpQzn-_OaTOg5yWnQeDIfaTe-G3L1vuGQ",
+              "name": "Temmonn",
+              "handle": "AZR Temmonn#New",
+              "firstSeenAt": "2026-10-17",
+              "lastSeenAt": "2026-12-05",
+              "matches": 4,
+              "rounds": 80,
+              "profileMatches": 4,
+              "profileConfidence": 16,
+              "currentTeam": "azure_bears_spotline",
+              "teamHistory": [
+                "azure_bears_spotline"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "LFV9Xqgum-P6oFl1ZL6wIAeAJkzoTkVV987aqo1Rmy6KAjFplCiLvr_dfdeeNz-CefKecLOqqHhGVw",
+              "name": "Cantarelli",
+              "handle": "Cantarelli#1722",
+              "firstSeenAt": "2026-10-17",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 63,
+              "profileMatches": 3,
+              "profileConfidence": 12,
+              "currentTeam": "azure_bears_spotline",
+              "teamHistory": [
+                "azure_bears_spotline"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "vtHoo8ZXrbs-Y_e_YIK8HDnfvyekn_5wEQFvZFbiy6Sd7iTaMQYgAx5kh7alOCIO_tunhoN9Dvk2zg",
+              "name": "GregorySouza",
+              "handle": "AlguemAi#AZR",
+              "firstSeenAt": "2026-10-17",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 58,
+              "profileMatches": 3,
+              "profileConfidence": 12,
+              "currentTeam": "azure_bears_spotline",
+              "teamHistory": [
+                "azure_bears_spotline"
+              ]
+            },
+            {
+              "slot": 5,
               "playerId": "1BuisPlTAWPENS9iDbEzwo9xiArywALoHsc27jLmfUsDKoOuYX7pk8yQF4fAhsbfYfuaTwfslX82nw",
               "name": "Jacare",
               "handle": "Jacare#4638",
@@ -20153,7 +20379,7 @@
               ]
             },
             {
-              "slot": 2,
+              "slot": 6,
               "playerId": "ouJiodE8Muw_axHMln0MybsuW1tGdpflgnx-S-RyPk8b2fA8Kaa0IiyX0XsD7HQzsUfG5e4UMKbyOA",
               "name": "Karbonick",
               "handle": "Karbonick#CO2",
@@ -20169,67 +20395,18 @@
               ]
             },
             {
-              "slot": 3,
-              "playerId": "yR252lGhTu-ERmZOhn5yLNY9PI0w10zSVboTSu07BHve39ZRzlRkE9Bva7Qx6TWpDCPdzi9VVFcj4Q",
-              "name": "MIRILO",
-              "handle": "MIRILO#NAJA",
-              "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
+              "slot": 7,
+              "playerId": "4qtdhze0dht00G3ilnD_MCn9m6MsnfFN2CKxje7A3Zo_ZNqEg1ZnKiUKJoNy8tVnpjulnLVSlrS9ng",
+              "name": "Trovão",
+              "handle": "Trovão#2310",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
               "matches": 2,
-              "rounds": 39,
-              "profileMatches": 2,
-              "profileConfidence": 8,
-              "currentTeam": "azure_bears_spotline",
+              "rounds": 41,
+              "profileMatches": 0,
+              "profileConfidence": 0,
               "teamHistory": [
-                "azure_bears_spotline"
-              ]
-            },
-            {
-              "slot": 4,
-              "playerId": "CLygvtCeDHAA4oUSTTfVSr8_m1t316Y6JoOSA_NdX7PzXLpQzn-_OaTOg5yWnQeDIfaTe-G3L1vuGQ",
-              "name": "Temmonn",
-              "handle": "AZR Temmonn#New",
-              "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 2,
-              "rounds": 39,
-              "profileMatches": 2,
-              "profileConfidence": 8,
-              "currentTeam": "azure_bears_spotline",
-              "teamHistory": [
-                "azure_bears_spotline"
-              ]
-            },
-            {
-              "slot": 5,
-              "playerId": "LFV9Xqgum-P6oFl1ZL6wIAeAJkzoTkVV987aqo1Rmy6KAjFplCiLvr_dfdeeNz-CefKecLOqqHhGVw",
-              "name": "Cantarelli",
-              "handle": "Cantarelli#1722",
-              "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 1,
-              "rounds": 22,
-              "profileMatches": 1,
-              "profileConfidence": 4,
-              "currentTeam": "azure_bears_spotline",
-              "teamHistory": [
-                "azure_bears_spotline"
-              ]
-            },
-            {
-              "slot": 6,
-              "playerId": "vtHoo8ZXrbs-Y_e_YIK8HDnfvyekn_5wEQFvZFbiy6Sd7iTaMQYgAx5kh7alOCIO_tunhoN9Dvk2zg",
-              "name": "GregorySouza",
-              "handle": "AlguemAi#AZR",
-              "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 1,
-              "rounds": 17,
-              "profileMatches": 1,
-              "profileConfidence": 4,
-              "currentTeam": "azure_bears_spotline",
-              "teamHistory": [
-                "azure_bears_spotline"
+                "azure_bears_white"
               ]
             }
           ]
@@ -20440,15 +20617,31 @@
       "lineupHistory": [
         {
           "from": "2024-07-07",
-          "to": "2026-10-17",
+          "to": "2026-12-05",
           "firstSeenAt": 1720378153216,
-          "lastSeenAt": 1792270114456,
-          "matches": 22,
+          "lastSeenAt": 1796505809098,
+          "matches": 26,
           "source": "auto-json+players-history",
-          "profileConfidence": 290,
+          "profileConfidence": 406,
           "players": [
             {
               "slot": 1,
+              "playerId": "ZzEBVKsOy7e5aqbE6mSD0Qp5UULdnk4eOuMv-tqgAC2H5wZFJiwYxWfRfbX6jWYcphGnDJQ_h1tK1Q",
+              "name": "Death Knives",
+              "handle": "Death Knives#dev",
+              "firstSeenAt": "2024-07-14",
+              "lastSeenAt": "2026-12-05",
+              "matches": 24,
+              "rounds": 459,
+              "profileMatches": 24,
+              "profileConfidence": 96,
+              "currentTeam": "incinera_esports",
+              "teamHistory": [
+                "incinera_esports"
+              ]
+            },
+            {
+              "slot": 2,
               "playerId": "YRODS_edHIF7OZo4CIcTSYUoh6KBO1XB4WMi6-e0ou2ND4eICfROz9Vs1h9oaine6gN9J0WqHE1g2w",
               "name": "BielKuma",
               "handle": "Biel 愛#Kuma",
@@ -20458,22 +20651,6 @@
               "rounds": 417,
               "profileMatches": 22,
               "profileConfidence": 88,
-              "currentTeam": "incinera_esports",
-              "teamHistory": [
-                "incinera_esports"
-              ]
-            },
-            {
-              "slot": 2,
-              "playerId": "ZzEBVKsOy7e5aqbE6mSD0Qp5UULdnk4eOuMv-tqgAC2H5wZFJiwYxWfRfbX6jWYcphGnDJQ_h1tK1Q",
-              "name": "Death Knives",
-              "handle": "Death Knives#dev",
-              "firstSeenAt": "2024-07-14",
-              "lastSeenAt": "2026-10-17",
-              "matches": 20,
-              "rounds": 384,
-              "profileMatches": 20,
-              "profileConfidence": 80,
               "currentTeam": "incinera_esports",
               "teamHistory": [
                 "incinera_esports"
@@ -20500,11 +20677,11 @@
               "name": "rektzin",
               "handle": "rektzin#8373",
               "firstSeenAt": "2026-06-06",
-              "lastSeenAt": "2026-10-17",
-              "matches": 11,
-              "rounds": 202,
-              "profileMatches": 11,
-              "profileConfidence": 44,
+              "lastSeenAt": "2026-12-05",
+              "matches": 15,
+              "rounds": 277,
+              "profileMatches": 15,
+              "profileConfidence": 60,
               "currentTeam": "incinera_esports",
               "teamHistory": [
                 "incinera_esports"
@@ -20512,6 +20689,23 @@
             },
             {
               "slot": 5,
+              "playerId": "8ALKf2gZysNQFNXxHELf1RKFh3lvXebi7gnoL6R_NRbp7H0Ed6Es0FeMFxDYsNvnAfupXm3kOcn0Lg",
+              "name": "Nicoboco",
+              "handle": "Nicoboco#Jesus",
+              "firstSeenAt": "2024-07-07",
+              "lastSeenAt": "2026-12-05",
+              "matches": 13,
+              "rounds": 259,
+              "profileMatches": 13,
+              "profileConfidence": 52,
+              "currentTeam": "incinera_esports",
+              "teamHistory": [
+                "uninassau_griffins",
+                "incinera_esports"
+              ]
+            },
+            {
+              "slot": 6,
               "playerId": "ISU4jgZKnfXjyrLY-usgpT13bhZy5xzVYzfcV5mF7ZveGM4B_BWeQ0AFjNTzgwsFbHFX0siMX1fWMA",
               "name": "Pancada Messi",
               "handle": "Pancada Messi#GilS2",
@@ -20519,18 +20713,6 @@
               "lastSeenAt": "2024-08-10",
               "matches": 11,
               "rounds": 215,
-              "profileMatches": 0,
-              "profileConfidence": 0
-            },
-            {
-              "slot": 6,
-              "playerId": "8ALKf2gZysNQFNXxHELf1RKFh3lvXebi7gnoL6R_NRbp7H0Ed6Es0FeMFxDYsNvnAfupXm3kOcn0Lg",
-              "name": "Nicoboco",
-              "handle": "Nicoboco#Jesus",
-              "firstSeenAt": "2024-07-07",
-              "lastSeenAt": "2024-08-10",
-              "matches": 9,
-              "rounds": 184,
               "profileMatches": 0,
               "profileConfidence": 0
             },
@@ -20551,15 +20733,19 @@
             },
             {
               "slot": 8,
-              "playerId": "xfvaiehvWaW_SV2oVaQyuDPg-OTwAUJpAOxFimTgUv5GgaGkSs8bXCLheETvhZnzEOyNoOx38RFNPQ",
-              "name": "レナタエル",
-              "handle": "レナタエル#9999",
-              "firstSeenAt": "2024-07-07",
-              "lastSeenAt": "2024-07-21",
+              "playerId": "bfYg9_Hef_syD3s7TnQxyyy3dlJk-sAAYFwCQJF-rmzIaYPK0VN_DHA8JuRr2NxlV0GA-Thgigop6Q",
+              "name": "bielrd",
+              "handle": "PE 15 AFOGADOS#MBL14",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
               "matches": 4,
-              "rounds": 64,
-              "profileMatches": 0,
-              "profileConfidence": 0
+              "rounds": 75,
+              "profileMatches": 4,
+              "profileConfidence": 16,
+              "currentTeam": "incinera_esports",
+              "teamHistory": [
+                "incinera_esports"
+              ]
             }
           ]
         }
@@ -22830,6 +23016,92 @@
               "lastSeenAt": "2025-10-20",
               "matches": 1,
               "rounds": 26,
+              "profileMatches": 1,
+              "profileConfidence": 2,
+              "teamHistory": [
+                "espm_overbite_misto"
+              ]
+            }
+          ]
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "firstSeenAt": 1796496271894,
+          "lastSeenAt": 1796496271894,
+          "matches": 1,
+          "source": "auto-json+players-history",
+          "profileConfidence": 10,
+          "players": [
+            {
+              "slot": 1,
+              "playerId": "s2yrvdiFxqQYQhlW8KM0Cxy89jWD6rShcGn2faApapF02T3Fn2aEQ0QBgvfsEKRCEroYPOTnF1MPCA",
+              "name": "BRNØ",
+              "handle": "BRNØ#777",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 18,
+              "profileMatches": 1,
+              "profileConfidence": 2,
+              "teamHistory": [
+                "espm_overbite_misto"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "iTpGckZhhQ0jINOESZY3_Wo7h993c2S7rjL6Twvt60eM9cVzJyd_1weTbKq70iSwkVxjf1CVptLX8g",
+              "name": "Elektrofox777",
+              "handle": "Elektrofox777#br1",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 18,
+              "profileMatches": 1,
+              "profileConfidence": 2,
+              "teamHistory": [
+                "espm_overbite_misto"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "7mYpj2NE0-ktBY6SqqsEZ95Qb3pZz4KUwyh2otrgYeOTKaMAy70aL4ZOBf1Hj73M2A0DqsjipqZxxg",
+              "name": "GusTTTrand",
+              "handle": "GusTTTrand#1898",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 18,
+              "profileMatches": 1,
+              "profileConfidence": 2,
+              "teamHistory": [
+                "espm_overbite_misto"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "QEab7qEV6EETXmlUTIzXGn4JJYLum78OmCGRQh_IfCHlnK-wHVqgBUq6O2MRCO3LqMStgLmfJqSbTg",
+              "name": "moreno provocant",
+              "handle": "moreno provocant#vida",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 18,
+              "profileMatches": 1,
+              "profileConfidence": 2,
+              "teamHistory": [
+                "espm_overbite_misto"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "ayFaaNvrF3F69YjENfFXMmSfmWduJtEde8wAiD88JmYYT7kRNNnhmg7JjDWKafMvW5V1qN39T-VkuA",
+              "name": "Ttego",
+              "handle": "Ttego#AMGDM",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 18,
               "profileMatches": 1,
               "profileConfidence": 2,
               "teamHistory": [
@@ -35919,6 +36191,435 @@
               "currentTeam": "vassouras_esports",
               "teamHistory": [
                 "vassouras_esports"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "caaso_hogs": {
+      "lineupHistory": [
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "firstSeenAt": 1796495861304,
+          "lastSeenAt": 1796502378082,
+          "matches": 2,
+          "source": "auto-json+players-history",
+          "profileConfidence": 40,
+          "players": [
+            {
+              "slot": 1,
+              "playerId": "z3kgvjlh7yHDzukwErQqyxNqkCFIXySmkfocUqUbZqvWooqyCbIrTILRIlerRz0VjC6rqeE92SQlng",
+              "name": "Bones2",
+              "handle": "Bones2#9773",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 31,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "caaso_hogs",
+              "teamHistory": [
+                "caaso_hogs"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "kNCPqAWFR10V13fEu9TpXyVnvgifcur6Bg7wIegPIzaVN5AY17hz-TmWhCR3swf55sEnVkOI6LIr-Q",
+              "name": "Lamos1",
+              "handle": "LamosZIN do PNEU#PCJK",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 31,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "caaso_hogs",
+              "teamHistory": [
+                "caaso_hogs"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "vT0nEhhoCjc0TNFFUPj7GVY38_bJaNz_DYY1c0ImMv4alRnuhnFafqJrRatm3RnqqGW-M-U-FLxRcA",
+              "name": "LittleDBr",
+              "handle": "LittleDBr#7673",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 31,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "caaso_hogs",
+              "teamHistory": [
+                "caaso_hogs"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "76lDvihMp-MBZabgsaDMZV_3tvEOtFm8gurrPZi7oTUYpv7CwcDopGPdxdC6Or0D9W7pvZzKMfNmeQ",
+              "name": "pedronsh",
+              "handle": "pedronsh#7418",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 31,
+              "profileMatches": 2,
+              "profileConfidence": 8,
+              "currentTeam": "caaso_hogs",
+              "teamHistory": [
+                "caaso_hogs"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "jilkblZFN4jXRIiW_R9VY0gzii3QVzlgHTrQl64f8OmIWIHcufeuISqL2opXSR_29e3ikwgU_01L-w",
+              "name": "FIVESx5",
+              "handle": "FIVESx5#5555",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 16,
+              "profileMatches": 1,
+              "profileConfidence": 4,
+              "currentTeam": "caaso_hogs",
+              "teamHistory": [
+                "caaso_hogs"
+              ]
+            },
+            {
+              "slot": 6,
+              "playerId": "KFYSFWTTqWThUgW613ydak2u1sULzZV9r4SQFv4S-xq6zmF5dNu8KDdJPUhMinXbxPM9VxRqKmgquQ",
+              "name": "Gabriel Japa",
+              "handle": "Baby DontHurt Me#S2S2",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 15,
+              "profileMatches": 1,
+              "profileConfidence": 4,
+              "currentTeam": "caaso_hogs",
+              "teamHistory": [
+                "caaso_hogs"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "minerva_esports": {
+      "lineupHistory": [
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "firstSeenAt": 1796499022800,
+          "lastSeenAt": 1796506090993,
+          "matches": 3,
+          "source": "auto-json+players-history",
+          "profileConfidence": 0,
+          "players": [
+            {
+              "slot": 1,
+              "playerId": "lpWxQCvw4rkk9GfEF-1WUoiuEhqGc9fXGYLDvnjv-BRasolYpyUlcrULHKHYqwNks8kZIbFPBtiJig",
+              "name": "DG",
+              "handle": "DG  神#Anjo",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 51,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufrj_minerva",
+              "teamHistory": [
+                "ufrj_minerva"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "t08VZ3J89mOM5yLqJpgOe_xyYY5GskO8DAvT18IkG9iMnLESQhAeq-EcnQHSI7T8Z5sNRNO-huvKZQ",
+              "name": "loverman",
+              "handle": "loverman#yzz",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 51,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufrj_minerva",
+              "teamHistory": [
+                "ufrj_minerva"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "z_qoAvIvHa-CwpeH1U78aUpD9dIkw2BHGLEZ9v9MsnkK-EqKgDhf-DtbSAKa4N5td_5Ap7ziFTpSkQ",
+              "name": "stalkz",
+              "handle": "Stalkzin#szz",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 51,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "minerva_thunders",
+              "teamHistory": [
+                "ufrj_canis",
+                "minerva_thunders",
+                "eefd_ufrj"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "1oSx952n8OYck5nR030tMtf5wCaEvdNB9hf1WQkmu3ou_obz9oYdm0WS1_L9eaDRZ_hB3vwr43XROg",
+              "name": "yke",
+              "handle": "yke#7547",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 51,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufrj_canis",
+              "teamHistory": [
+                "ufrj_canis",
+                "ufrj_canis_b"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "wGRcZhCw9ojnNAWI7odWFpj2HQuFp4GygFIJE-XZBKUWfjQmnueUNafbxkF5ejTRQJ77aY284uaoRw",
+              "name": "Toronto",
+              "handle": "TORONTO#lulu",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 2,
+              "rounds": 32,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "minerva_thunders",
+              "teamHistory": [
+                "minerva_thunders"
+              ]
+            },
+            {
+              "slot": 6,
+              "playerId": "mpTLXCmu8rofOXHJctIf_lQkKkRQrW-P6oMxUuRl57lv5MUpV7y693-NkmBQXxbcU8p5fXAenncQ4g",
+              "name": "Kaname",
+              "handle": "Kaname#omg",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 1,
+              "rounds": 19,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufrj_minerva",
+              "teamHistory": [
+                "ufrj_minerva",
+                "minerva_artemis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "saints_ufu": {
+      "lineupHistory": [
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "firstSeenAt": 1796495861304,
+          "lastSeenAt": 1796508260785,
+          "matches": 4,
+          "source": "auto-json+players-history",
+          "profileConfidence": 0,
+          "players": [
+            {
+              "slot": 1,
+              "playerId": "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg",
+              "name": "Fijora",
+              "handle": "fijora77#bKIND",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 4,
+              "rounds": 73,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufu_saints",
+              "teamHistory": [
+                "ufu_saints",
+                "ufu_insane"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "MWJ3s1VKjcaCElCgjhkHkPNPKxRP2QuapVaIvA3LZV5jeg3dT0AoYsTdSEpt6p_Z2PvPWYftcW7A1A",
+              "name": "gsN",
+              "handle": "gsN#TASR",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 4,
+              "rounds": 73,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufu_saints_onyx",
+              "teamHistory": [
+                "ufu_saints",
+                "ufu_saints_onyx"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "uwObXP9JIdx78uTcF_WkL9b7xMEQXfjibTxnI0CBWha4UdHSORQRZv6vPrLD0Z_8satUmYkBsAv8-Q",
+              "name": "DgzN",
+              "handle": "DgzN#beast",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 59,
+              "profileMatches": 0,
+              "profileConfidence": 0
+            },
+            {
+              "slot": 4,
+              "playerId": "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ",
+              "name": "Gutoso",
+              "handle": "Gutoso#Lara",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 58,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufu_saints_onyx",
+              "teamHistory": [
+                "ufu_saints",
+                "ufu_saints_onyx"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "W2PKpN-JzNrW48uv-plldpeSgcLtKJsI30vUCExwyoKKlx9hvLZro-r_1Wi0y1Wl5DkCdGxzSzHIZg",
+              "name": "cesinhas",
+              "handle": "caesar#mago",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 57,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "ufu_saints_onyx",
+              "teamHistory": [
+                "ufu_saints_onyx"
+              ]
+            },
+            {
+              "slot": 6,
+              "playerId": "xZaXUgT4VuoAxromDDu6CVqo66PPc0Cf_C4m4EPpAjg5UEcuiTMTlKE5SqyalCRuEzQEjqTOcH49xA",
+              "name": "Søno楽",
+              "handle": "Søno楽#Jesus",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-05",
+              "matches": 3,
+              "rounds": 45,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "teamHistory": [
+                "ufu_insane"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "uniao": {
+      "lineupHistory": [
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-06",
+          "firstSeenAt": 1796501923117,
+          "lastSeenAt": 1796580804668,
+          "matches": 3,
+          "source": "auto-json+players-history",
+          "profileConfidence": 0,
+          "players": [
+            {
+              "slot": 1,
+              "playerId": "s_smSLBfGMdCnHDxwP0T0RFjRniaOr__qw72D73JzF7p4GXYPQx2qwbD2ILlrDsXPipLSplt3taL5Q",
+              "name": "Coutinho",
+              "handle": "coutinho#iwnl",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 3,
+              "rounds": 63,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "teamHistory": [
+                "caap_hellhounds"
+              ]
+            },
+            {
+              "slot": 2,
+              "playerId": "Luwdzl6If_p6HuMEYJDqoeDj-z-fCTPfrkv6MpWQg5TD2hQmGtR0T3fqrro7fet5BJeQms8EVwuk7A",
+              "name": "Klouzz",
+              "handle": "klouzz#ezhs",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 3,
+              "rounds": 63,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "currentTeam": "caap_momentum",
+              "teamHistory": [
+                "caap_hellhounds",
+                "caap_momentum"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "_IMaT7l5138--TeO3kpZ_7ejIV_w32dNUnEmeJKzvNzh5KmslemzFZTQbydqibFW5ZHhifd-lcz54A",
+              "name": "Lopes",
+              "handle": "CAAP lopes#bella",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 3,
+              "rounds": 63,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "teamHistory": [
+                "caap_hellhounds"
+              ]
+            },
+            {
+              "slot": 4,
+              "playerId": "zAT_mHW05M2iZJSDq5C-I_etMhb9ZeiwG4ta24EwMFCFd0egxLIRYWu3vzPc_Szi4TctQP1OiK6uGQ",
+              "name": "pegadinhas",
+              "handle": "pegadinhas#nana",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 3,
+              "rounds": 63,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "teamHistory": [
+                "axis_blossom"
+              ]
+            },
+            {
+              "slot": 5,
+              "playerId": "E3ivYGaicB2XlnMhnolVgM0wf7s-1z7f3Xq8YCQtFgMsBw-I8ZFrfKmDgEeh7kD_k7P_AdfFuR20kg",
+              "name": "Ric",
+              "handle": "ricw#scant",
+              "firstSeenAt": "2026-12-05",
+              "lastSeenAt": "2026-12-06",
+              "matches": 3,
+              "rounds": 63,
+              "profileMatches": 0,
+              "profileConfidence": 0,
+              "teamHistory": [
+                "caap_hellhounds",
+                "caap_momentum",
+                "caap_malditos"
               ]
             }
           ]

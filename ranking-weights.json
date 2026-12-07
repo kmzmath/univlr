@@ -1331,6 +1331,30 @@
         "3": 2,
         "4": 0
       }
+    },
+    "rush-series-ferias": {
+      "defaultPhase": "regular",
+      "phaseRules": [
+        {
+          "phase": "final",
+          "seriesCodeMin": 62
+        }
+      ],
+      "name": "Rush Series Férias",
+      "logo": "assets/tournament-icons/rushSeries.png",
+      "teams": 23,
+      "endAt": "2026-12-07T00:00:00.000Z",
+      "placementPoints": {
+        "1": 35,
+        "2": 30,
+        "3": 25,
+        "4": 20,
+        "5-6": 15,
+        "7-8": 10,
+        "9-12": 5,
+        "13-16": 0,
+        "17-23": 0
+      }
     }
   }
 }

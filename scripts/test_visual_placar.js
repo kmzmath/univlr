@@ -477,6 +477,15 @@ assert(context.teamFasesNav(comFases, fases, null, "resumo").includes(`href="#/t
 const perfilAntigo = context.teamPerfilDaFase(comFases, { ...fases[0], cores: ["#5c59c5", "#fafbfc"], tag: "ANT" }, []);
 assert.strictEqual(`${perfilAntigo.name}|${perfilAntigo.sourceTag}|${perfilAntigo.colors[0]}|${perfilAntigo.currentLineup.length}|${perfilAntigo.matches}`, "Nome Antigo|ANT|#5c59c5|0|0", "o perfil da fase antiga troca nome, sigla e cores, sem elenco atual e com a ficha so da fase");
 assert.strictEqual(context.teamFasesNav(azr, context.teamFases(azr, []), null, "resumo"), "", "sem nomes antigos, sem linha do tempo");
+// Fase que mora em outra equipe e e desta organizacao (CAASO Hogs de 2023-24 na USP Stars).
+vm.runInContext(`state.db.teams.push({ id: "hospede", name: "Hospede", profile: { nomes: [{ id: "da_org", nome: "Nome da Org", eventos: ["e-org"], desde: "2023-09-09", ate: "2024-08-10", organizacao: ${JSON.stringify(azr.id)} }] } })`, context);
+const fasesOrg = context.teamFases(azr, []);
+assert(context.teamFasesNav(azr, fasesOrg, null, "matches").includes('href="#/teams/hospede/matches?fase=da_org"'), "a fase da organizacao em outra equipe leva para la, com a aba");
+context.location.hash = `#/teams/${azr.id}?fase=da_org`;
+assert.strictEqual(context.teamFaseAtiva(fasesOrg, azr), null, "e nunca abre como fase desta equipe");
+context.location.hash = "";
+vm.runInContext("state.db.teams.pop()", context);
+assert.strictEqual(context.teamFasesNav(azr, context.teamFases(azr, []), null, "resumo"), "", "sem a outra equipe, sem linha do tempo de novo");
 
 // ---------------------------------------------------------------- Tarefa 9
 // Pagina de jogador: seis numeros em destaque e o resto em tabelas por assunto, a

@@ -452,6 +452,7 @@ const SERIES_DE_CAMPEONATOS = [
       { id: "rush-series-inclusivo", rotulo: "Inclusivo" },
       { id: "rush-series-3", rotulo: "3ª Edição" },
       { id: "rush-series-inclusivo-2", rotulo: "Inclusivo 2" },
+      { id: "rush-series-ferias", rotulo: "Férias" },
     ],
   },
 ];
@@ -20487,6 +20488,214 @@ const TOURNAMENT_OVERRIDES = {
       ],
     },
   },
+  "rush-series-ferias": {
+    organizer: "AcadArena",
+    organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
+    banner: "assets/tournament-banners/banner_rushseries.webp",
+    logo: "assets/tournament-icons/rushSeries.png",
+    prizePool: "R$1.000",
+    tier: "A",
+    type: "Online",
+    teamCount: 23,
+    mapPool: ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
+    teams: [
+      "minerva_esports",
+      "espm_overbite_misto",
+      "axis_anteaters",
+      "atletica_sustenta",
+      "pucgo_sistematica_academy",
+      "macklogic_white",
+      "caaso_hogs",
+      "saints_ufu",
+      "ufmt_turuna",
+      "azure_bears_silver",
+      "incinera_esports",
+      "ceub_octopus",
+      "azure_bears_spotline",
+      "azure_bears_black",
+      "ceub_octopus_vulgaris",
+      "maua_blue",
+      "ufmg_fenix_b",
+      "caap_hellhounds",
+      "macklogic_red",
+      "encriptada",
+      "inatel_gray",
+      "panterao_gaming",
+      "uniao",
+    ],
+    placements: [
+      { range: "1", id: "ceub_octopus" },
+      { range: "2", id: "caap_hellhounds" },
+      { range: "3", id: "macklogic_white" },
+      { range: "4", id: "axis_anteaters" },
+      { range: "5-6", id: "ceub_octopus_vulgaris" },
+      { range: "5-6", id: "ufmt_turuna" },
+      { range: "7-8", id: "uniao" },
+      { range: "7-8", id: "atletica_sustenta" },
+      { range: "9-12", id: "minerva_esports" },
+      { range: "9-12", id: "saints_ufu" },
+      { range: "9-12", id: "azure_bears_black" },
+      { range: "9-12", id: "macklogic_red" },
+      { range: "13-16", id: "pucgo_sistematica_academy" },
+      { range: "13-16", id: "incinera_esports" },
+      { range: "13-16", id: "maua_blue" },
+      { range: "13-16", id: "inatel_gray" },
+      { range: "17-23", id: "panterao_gaming" },
+      { range: "17-23", id: "encriptada" },
+      { range: "17-23", id: "ufmg_fenix_b" },
+      { range: "17-23", id: "azure_bears_spotline" },
+      { range: "17-23", id: "azure_bears_silver" },
+      { range: "17-23", id: "caaso_hogs" },
+      { range: "17-23", id: "espm_overbite_misto" },
+    ],
+    format: {
+      summary: "Elimina\u00e7\u00e3o dupla",
+      details: ["Todos os jogos MD1", "Grande final MD3"],
+      standings: "Coloca\u00e7\u00e3o oficial do campeonato",
+    },
+    bracket: {
+      title: "Elimina\u00e7\u00e3o dupla",
+      regions: [
+        {
+          name: "Grande final",
+          className: "grand-final",
+          columns: [
+            {
+              title: "Grande final",
+              matches: [
+                { code: "Partida 62", bestOf: "MD3", a: "ceub_octopus", scoreA: 2, b: "caap_hellhounds", scoreB: 1, winner: "ceub_octopus" },
+              ],
+            },
+          ],
+        },
+        {
+          name: "Chave superior",
+          className: "upper-bracket",
+          columns: [
+            {
+              title: "Rodada de 32 superior",
+              matches: [
+                { code: "Partida 1", a: "minerva_esports", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "minerva_esports" },
+                { code: "Partida 2", a: "espm_overbite_misto", scoreA: 5, b: "axis_anteaters", scoreB: 13, winner: "axis_anteaters" },
+                { code: "Partida 3", a: "atletica_sustenta", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "atletica_sustenta" },
+                { code: "Partida 4", a: "pucgo_sistematica_academy", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "pucgo_sistematica_academy" },
+                { code: "Partida 5", a: "macklogic_white", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "macklogic_white" },
+                { code: "Partida 6", a: "caaso_hogs", scoreA: 3, b: "saints_ufu", scoreB: 13, winner: "saints_ufu" },
+                { code: "Partida 7", a: "ufmt_turuna", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "ufmt_turuna" },
+                { code: "Partida 8", a: "azure_bears_silver", scoreA: 8, b: "incinera_esports", scoreB: 13, winner: "incinera_esports" },
+                { code: "Partida 9", a: "ceub_octopus", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "ceub_octopus" },
+                { code: "Partida 10", a: "azure_bears_spotline", scoreA: 2, b: "azure_bears_black", scoreB: 13, winner: "azure_bears_black" },
+                { code: "Partida 11", a: "ceub_octopus_vulgaris", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "ceub_octopus_vulgaris" },
+                { code: "Partida 12", a: "maua_blue", scoreA: 1, b: "ufmg_fenix_b", scoreB: 0, winner: "maua_blue", status: "W.O." },
+                { code: "Partida 13", a: "caap_hellhounds", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "caap_hellhounds" },
+                { code: "Partida 14", a: "macklogic_red", scoreA: 1, b: "encriptada", scoreB: 0, winner: "macklogic_red", status: "W.O." },
+                { code: "Partida 15", a: "inatel_gray", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "inatel_gray" },
+                { code: "Partida 16", a: "panterao_gaming", scoreA: 0, b: "uniao", scoreB: 1, winner: "uniao", status: "W.O." },
+              ],
+            },
+            {
+              title: "Rodada de 16 superior",
+              matches: [
+                { code: "Partida 17", a: "minerva_esports", scoreA: 6, b: "axis_anteaters", scoreB: 13, winner: "axis_anteaters" },
+                { code: "Partida 18", a: "atletica_sustenta", scoreA: 13, b: "pucgo_sistematica_academy", scoreB: 9, winner: "atletica_sustenta" },
+                { code: "Partida 19", a: "macklogic_white", scoreA: 15, b: "saints_ufu", scoreB: 13, winner: "macklogic_white" },
+                { code: "Partida 20", a: "ufmt_turuna", scoreA: 13, b: "incinera_esports", scoreB: 1, winner: "ufmt_turuna" },
+                { code: "Partida 21", a: "ceub_octopus", scoreA: 13, b: "azure_bears_black", scoreB: 5, winner: "ceub_octopus" },
+                { code: "Partida 22", a: "ceub_octopus_vulgaris", scoreA: 13, b: "maua_blue", scoreB: 9, winner: "ceub_octopus_vulgaris" },
+                { code: "Partida 23", a: "caap_hellhounds", scoreA: 18, b: "macklogic_red", scoreB: 16, winner: "caap_hellhounds" },
+                { code: "Partida 24", a: "inatel_gray", scoreA: 0, b: "uniao", scoreB: 1, winner: "uniao", status: "W.O." },
+              ],
+            },
+            {
+              title: "Quartas de final superior",
+              matches: [
+                { code: "Partida 25", a: "axis_anteaters", scoreA: 13, b: "atletica_sustenta", scoreB: 1, winner: "axis_anteaters" },
+                { code: "Partida 26", a: "macklogic_white", scoreA: 13, b: "ufmt_turuna", scoreB: 9, winner: "macklogic_white" },
+                { code: "Partida 27", a: "ceub_octopus", scoreA: 13, b: "ceub_octopus_vulgaris", scoreB: 4, winner: "ceub_octopus" },
+                { code: "Partida 28", a: "caap_hellhounds", scoreA: 13, b: "uniao", scoreB: 11, winner: "caap_hellhounds" },
+              ],
+            },
+            {
+              title: "Semifinais superior",
+              matches: [
+                { code: "Partida 29", a: "axis_anteaters", scoreA: 10, b: "macklogic_white", scoreB: 13, winner: "macklogic_white" },
+                { code: "Partida 30", a: "ceub_octopus", scoreA: 13, b: "caap_hellhounds", scoreB: 7, winner: "ceub_octopus" },
+              ],
+            },
+            {
+              title: "Final superior",
+              matches: [
+                { code: "Partida 31", a: "macklogic_white", scoreA: 4, b: "ceub_octopus", scoreB: 13, winner: "ceub_octopus" },
+              ],
+            },
+          ],
+        },
+        {
+          name: "Chave inferior",
+          className: "lower-bracket",
+          columns: [
+            {
+              title: "Rodada de 16 inferior",
+              matches: [
+                { code: "Partida 40", a: "minerva_esports", scoreA: 1, b: "panterao_gaming", scoreB: 0, winner: "minerva_esports", status: "W.O." },
+                { code: "Partida 41", a: "pucgo_sistematica_academy", scoreA: 1, b: "encriptada", scoreB: 0, winner: "pucgo_sistematica_academy", status: "W.O." },
+                { code: "Partida 42", a: "saints_ufu", scoreA: 1, b: "ufmg_fenix_b", scoreB: 0, winner: "saints_ufu", status: "W.O." },
+                { code: "Partida 43", a: "incinera_esports", scoreA: 14, b: "azure_bears_spotline", scoreB: 12, winner: "incinera_esports" },
+                { code: "Partida 44", a: "azure_bears_black", scoreA: 13, b: "azure_bears_silver", scoreB: 1, winner: "azure_bears_black" },
+                { code: "Partida 45", a: "maua_blue", scoreA: 13, b: "caaso_hogs", scoreB: 2, winner: "maua_blue" },
+                { code: "Partida 46", a: "macklogic_red", scoreA: 1, bLabel: "Sem advers\u00e1rio", scoreB: 0, winner: "macklogic_red" },
+                { code: "Partida 47", a: "inatel_gray", scoreA: 1, b: "espm_overbite_misto", scoreB: 0, winner: "inatel_gray", status: "W.O." },
+              ],
+            },
+            {
+              title: "Rodada de 8 inferior",
+              matches: [
+                { code: "Partida 48", a: "minerva_esports", scoreA: 13, b: "pucgo_sistematica_academy", scoreB: 0, winner: "minerva_esports" },
+                { code: "Partida 49", a: "saints_ufu", scoreA: 13, b: "incinera_esports", scoreB: 1, winner: "saints_ufu" },
+                { code: "Partida 50", a: "azure_bears_black", scoreA: 13, b: "maua_blue", scoreB: 11, winner: "azure_bears_black" },
+                { code: "Partida 51", a: "macklogic_red", scoreA: 1, b: "inatel_gray", scoreB: 0, winner: "macklogic_red", status: "W.O." },
+              ],
+            },
+            {
+              title: "Rodada de 8 inferior",
+              matches: [
+                { code: "Partida 52", a: "uniao", scoreA: 13, b: "minerva_esports", scoreB: 6, winner: "uniao" },
+                { code: "Partida 53", a: "ceub_octopus_vulgaris", scoreA: 13, b: "saints_ufu", scoreB: 2, winner: "ceub_octopus_vulgaris" },
+                { code: "Partida 54", a: "ufmt_turuna", scoreA: 13, b: "azure_bears_black", scoreB: 9, winner: "ufmt_turuna" },
+                { code: "Partida 55", a: "atletica_sustenta", scoreA: 1, b: "macklogic_red", scoreB: 0, winner: "atletica_sustenta", status: "W.O." },
+              ],
+            },
+            {
+              title: "Rodada de 4 inferior",
+              matches: [
+                { code: "Partida 56", a: "uniao", scoreA: 7, b: "ceub_octopus_vulgaris", scoreB: 13, winner: "ceub_octopus_vulgaris" },
+                { code: "Partida 57", a: "ufmt_turuna", scoreA: 1, b: "atletica_sustenta", scoreB: 0, winner: "ufmt_turuna", status: "W.O." },
+              ],
+            },
+            {
+              title: "Quartas de final inferior",
+              matches: [
+                { code: "Partida 58", a: "axis_anteaters", scoreA: 13, b: "ceub_octopus_vulgaris", scoreB: 8, winner: "axis_anteaters" },
+                { code: "Partida 59", a: "caap_hellhounds", scoreA: 13, b: "ufmt_turuna", scoreB: 3, winner: "caap_hellhounds" },
+              ],
+            },
+            {
+              title: "Semifinal inferior",
+              matches: [
+                { code: "Partida 60", a: "axis_anteaters", scoreA: 8, b: "caap_hellhounds", scoreB: 13, winner: "caap_hellhounds" },
+              ],
+            },
+            {
+              title: "Final inferior",
+              matches: [
+                { code: "Partida 61", a: "macklogic_white", scoreA: 3, b: "caap_hellhounds", scoreB: 13, winner: "caap_hellhounds" },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
   "totale-inters": {
     name: "TOTALE Inters",
     organizer: "TOTALE",
@@ -37495,7 +37704,14 @@ function teamTabLink(team, tab, label, activeTab, fase = null) {
 // aquele nome, e o resto é da fase atual. Equipe que nunca trocou de nome não tem fase.
 function teamFases(team, matches) {
   const antigas = (team.profile?.nomes || []).filter((fase) => fase?.id && fase.nome);
-  if (!antigas.length) return [];
+  // Fase que mora em outra equipe (a que herdou a line) mas e desta organizacao: a
+  // CAASO Hogs de 2023-24 esta na USP Stars, e a Hogs de hoje mostra o nome e leva la.
+  const daOrganizacao = (state.db?.teams || [])
+    .filter((outra) => outra.id !== team.id)
+    .flatMap((outra) => (outra.profile?.nomes || [])
+      .filter((fase) => fase?.id && fase.nome && fase.organizacao === team.id)
+      .map((fase) => ({ ...fase, externa: outra.id })));
+  if (!antigas.length && !daOrganizacao.length) return [];
   const dasAntigas = new Set(antigas.flatMap((fase) => fase.eventos || []));
   const atuais = matches.filter((series) => !dasAntigas.has(series.eventId));
   const quando = (lista) => lista.map((series) => Number(series.sortAt || series.startedAt || 0)).filter(Boolean);
@@ -37504,8 +37720,9 @@ function teamFases(team, matches) {
   // anterior: o dia gravado e lido ao meio-dia local.
   const dia = (texto) => (/^\d{4}-\d{2}-\d{2}$/.test(String(texto || "")) ? Date.parse(`${texto}T12:00:00`) : Date.parse(texto));
   return [
-    ...antigas.map((fase) => ({
+    ...[...antigas, ...daOrganizacao].map((fase) => ({
       id: fase.id,
+      externa: fase.externa || null,
       nome: fase.nome,
       tag: fase.tag || "",
       logo: fase.logo || "",
@@ -37583,9 +37800,9 @@ function teamPerfilDaFase(team, fase, series = []) {
 function teamFaseAtiva(fases, team = null) {
   const query = routeQuery();
   const pedida = query.get("fase");
-  if (pedida) return fases.find((fase) => fase.id === pedida) || null;
+  if (pedida) return fases.find((fase) => fase.id === pedida && !fase.externa) || null;
   const naRota = decodeURIComponent(route().id || "");
-  const daRota = team && naRota !== team.id ? fases.find((fase) => !fase.atual && fase.id === naRota) : null;
+  const daRota = team && naRota !== team.id ? fases.find((fase) => !fase.atual && !fase.externa && fase.id === naRota) : null;
   if (daRota && typeof history !== "undefined" && typeof history.replaceState === "function") {
     query.set("fase", daRota.id);
     const aba = route().tab ? `/${route().tab}` : "";
@@ -37618,7 +37835,9 @@ function teamFasesNav(team, fases, ativa, activeTab) {
     <nav class="vp-camp-etapas vp-equipe-fases" aria-label="${escapeHtml(`Nomes de ${team.name}`)}">
       ${fases.map((fase, indice) => {
         const marcada = fase.atual ? !ativa : ativa?.id === fase.id;
-        const href = `#/teams/${team.id}${aba}${fase.atual ? "" : `?fase=${encodeURIComponent(fase.id)}`}`;
+        const href = fase.externa
+          ? `#/teams/${encodeURIComponent(fase.externa)}${aba}?fase=${encodeURIComponent(fase.id)}`
+          : `#/teams/${team.id}${aba}${fase.atual ? "" : `?fase=${encodeURIComponent(fase.id)}`}`;
         const src = assetPath(fase.logo);
         const logo = src ? `<span class="team-logo clean-logo vp-fase-logo"><img src="${escapeHtml(src)}" alt="" loading="lazy" onerror="this.closest('.team-logo').remove()" /></span>` : "";
         return `${indice ? `<span class="vp-fase-seta" aria-hidden="true">&rarr;</span>` : ""}<a href="${escapeHtml(href)}"${marcada ? ` aria-current="page"` : ""}>${logo}<span>${escapeHtml(fase.nome)}</span><small>${escapeHtml(teamFasePeriodo(fase))}</small></a>`;

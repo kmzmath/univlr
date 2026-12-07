@@ -211,14 +211,14 @@ const renderiza = (hash) => {
 // ---------------------------------------------------------------- Tarefa 3
 {
   const lista = context.listaDeCampeonatos(context.sortedEvents("end"));
-  assert.strictEqual(lista.length, 30, "30 linhas em Eventos");
+  assert.strictEqual(lista.length, 31, "31 linhas em Eventos");
   context.location.hash = "#/events";
   vm.runInContext("state.eventFilters = {}; state.eventTableSort = {};", context);
   appElement.innerHTML = "";
   context.renderEventsPage();
   const pagina = appElement.innerHTML;
-  assert((pagina.match(/class="event-row event-row-rich/g) || []).length === 30, "30 linhas desenhadas");
-  assert(pagina.includes("30 campeonatos"), "a contagem diz 30 campeonatos");
+  assert((pagina.match(/class="event-row event-row-rich/g) || []).length === 31, "31 linhas desenhadas");
+  assert(pagina.includes("31 campeonatos"), "a contagem diz 31 campeonatos");
   const linhaUnivava = pagina.split('href="#/events/univava"')[1].split("</div>")[0];
   assert.strictEqual((linhaUnivava.match(/href="#\/events\/univava-/g) || []).length, 6, "as 6 etapas escritas na linha do UNIVAVA");
   assert(linhaUnivava.includes('class="event-cell event-cell-etapas" data-rotulo="Etapas"'), "as etapas ficam na coluna do formato");
@@ -475,8 +475,9 @@ for (const camp of cadastro) {
 
   // Evento sozinho como edicao: o Rush Series, inclusivas junto.
   const rush = renderiza("#/events/rush-series-3/jogos").match(/<nav class="vp-camp-edicoes"[\s\S]*?<\/nav>/)?.[0] || "";
-  assert.strictEqual((rush.match(/<a /g) || []).length, 5, "cinco edicoes do Rush Series");
+  assert.strictEqual((rush.match(/<a /g) || []).length, 6, "seis edicoes do Rush Series");
   assert(rush.includes('href="#/events/rush-series-inclusivo-2/jogos"'), "Rush: aba vai junto");
+  assert(rush.includes('href="#/events/rush-series-ferias/jogos"'), "Rush: Ferias na serie");
   assert(/aria-current="page">3ª Edição</.test(rush), "Rush: edicao aberta marcada");
 }
 

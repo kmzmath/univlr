@@ -37,3 +37,4 @@ ferramentas/riot/__pycache__/
 # somavam ~6 MB ao historico por commit. O build local segue gravando os dois.
 /database.json
 /home.json
+/scripts/estudos/premios_mvp_evp/*.json

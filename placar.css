@@ -3611,16 +3611,22 @@ a.vp-col-equipe:hover .vp-col-nome > span:last-child {
   margin-top: 9px;
 }
 
+/* O EVP vem logo abaixo do MVP, no vao normal entre os lugares: os premios sao um bloco so. */
+.vp-col-mvp + .vp-col-evp {
+  margin-top: 0;
+}
+
 .vp-col-grupo > b {
   min-height: 36px;
 }
 
+/* A equipe quebra linha quando nao cabe (celular): nome cortado esconde informacao. */
 .vp-col-mvp .vp-col-equipe small {
   grid-column: 2 / -1;
+  min-width: 0;
   color: var(--muted);
   font-size: 12px;
   text-align: right;
-  white-space: nowrap;
 }
 
 /* ---- equipes: a Camisa em pe; o elenco abre no menu ---- */
@@ -12217,6 +12223,15 @@ a.vp-cj-equipe:hover span {
   gap: 4px;
 }
 
+/* EVP nao tem arte (decisao do dono em 15/12/2026): o selo e so o texto, sem
+   moldura, como a letra do tier. */
+.vp-cp-evp {
+  align-self: center;
+  color: var(--muted);
+  font: 600 11px/1 var(--font-text);
+  letter-spacing: 0.04em;
+}
+
 /* ---- aba Estatisticas ---- */
 .vp-resumo-bloco:has(.vp-cm, .vp-mk) {
   padding: 12px 14px;
@@ -14990,7 +15005,8 @@ html[data-tema="claro"] .vp-st-funcoes dt img {
   --ouro: #f4cb45;
   --prata: #c4cad4;
   --bronze: #bb7440;
-  --tr-colunas: 28px minmax(200px, 280px) repeat(3, minmax(0, 1fr)) 52px;
+  /* MVP e EVP so com o numero; jogador em 220px para ouro, prata e bronze nao quebrarem linha. */
+  --tr-colunas: 28px minmax(200px, 220px) repeat(3, minmax(0, 1fr)) 52px 48px 48px;
 }
 
 .vp-st-tr-cabeca,
@@ -15022,7 +15038,8 @@ html[data-tema="claro"] .vp-st-funcoes dt img {
   white-space: nowrap;
 }
 
-.vp-st-tr-cabeca .tournament-stat-sort:last-child {
+/* O Total, centrado como o numero dele; MVP e EVP vem depois e alinham como as cores. */
+.vp-st-tr-cabeca .tournament-stat-sort:nth-child(6) {
   justify-content: center;
 }
 
@@ -15090,11 +15107,11 @@ html[data-tema="claro"] .vp-st-funcoes dt img {
   min-width: 0;
 }
 
+/* O nome quebra linha em vez de cortar: a coluna tem 220px desde as colunas MVP e EVP
+   e nome cortado esconde informacao. Cabe em duas linhas sem passar dos 68px. */
 .vp-st-tr-nome strong,
 .vp-st-tr-nome small {
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
 .vp-st-tr-nome strong {
@@ -15175,6 +15192,7 @@ html[data-tema="claro"] .vp-st-funcoes dt img {
   height: 18px;
 }
 
+
 .vp-st-taca:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 1px;
@@ -15182,7 +15200,7 @@ html[data-tema="claro"] .vp-st-funcoes dt img {
 
 @media (max-width: 1180px) {
   .vp-st-trofeus {
-    --tr-colunas: 24px minmax(170px, 220px) repeat(3, minmax(0, 1fr)) 40px;
+    --tr-colunas: 24px minmax(170px, 220px) repeat(3, minmax(0, 1fr)) 40px 40px 40px;
   }
 
   .vp-st-tr-cabeca,

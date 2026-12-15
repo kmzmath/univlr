@@ -3140,6 +3140,12 @@ const TOURNAMENT_OVERRIDES = {
     }
   },
   "e-jia-2023": {
+    mvp: "HEpYKhhB7H5IiBwnoytzVNSGCbPPr3JbKtobe9VOkixCsj2Kkh1h-Hf4FM5JMSw0cYpnSauNThU8ZA",
+    evps: [
+      "MkIGbWwpuZe6A1CBTtbfHXWC4xBKqDIk-sK3FePM0CBTTdp2J2nAJZoXITsDbC3LJqImZuCK7Mc8Bw", // pHzera
+      "pHsn3vg2hACNurf9nvccGPwwotp53EwnXW4YUO1ds9rQc2Y-11Wy9PQfekAtEwFwD4ZAnVjK6qp6qA", // AsianJack
+      "NIg2lEgg6LdqwQ7m5RrFsCzNCX4-e___KYfTwZOZMljhoh5Oj-NtndBeVNPiTfMfueIAjt-vKsBNpA", // CALISES
+    ],
     "name": "E-JIA 2023",
     "organizer": "JIA",
     "logo": "assets/tournament-icons/jia_2023.png",
@@ -4872,6 +4878,15 @@ const TOURNAMENT_OVERRIDES = {
     "endAt": "2023-10-08T17:54:53"
   },
   "alianca-2023-2-playoffs": {
+    mvp: "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw",
+    evps: [
+      "6xV0apkfkc8FWSRuZ9XmNXH7IoKO5mJsgAgsVhexX0sUtceNEsJVMqsEcDOyQn_wRAlVkdvlVhQh7Q", // Medina
+      "d-aD7TK0VaBcNpC3vKoclMHr3kbleNHYLgVbLPhz_-0AluXqNh-YjCfiAC2N588R12aXmmpvYO-FvA", // anp4
+      "fh_JuWDYr4FUDdJOisYegEyzEN0u8K9q0Y8qDT2naeGogTJ2APJ60e88uPll_E3EhK7z5KjGZvWwZg", // Docas
+      "mcRBO58-iRZlsw335zIKMtjmc4Q7qarZaH4o_tYfcjjFfi7W7Rzeyncn9SGZ8Pkeu7lpvUOSWNymdw", // RPS guedeszz
+      "jOrGHZe64mzkdeddQ5eEuRcY915R1jakMof8msaU1w-E5tyBYTbaPBDF847fhAZa9ECTuVQYyI6TmA", // Ñefry was here
+      "Oj0WGnOzydLcxOwcSzJdjxmDuxilnU3a0zcm-QMSQepCvn2_PWmo_AQEg-HQ36X6xYWBkgU53hfjFQ", // Pagode
+    ],
     "name": "Copa Aliança 2023.2 - Playoffs",
     "organizer": "AcadArena",
     "organizerLogo": "assets/organizers-logos/logo_AcadArena.png",
@@ -8897,6 +8912,15 @@ const TOURNAMENT_OVERRIDES = {
     }
   },
   "alianca-2024-playoffs": {
+    mvp: "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A",
+    evps: [
+      "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw", // sobrunin
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "9RC7tkp-JebW_pAJ--JgBEnv9AqneDAXYHUdsBVSyJyKZVur3lJCEAGhdeAVRbnDQhsejkKxlGeRQQ", // taek
+      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // leo
+      "fh_JuWDYr4FUDdJOisYegEyzEN0u8K9q0Y8qDT2naeGogTJ2APJ60e88uPll_E3EhK7z5KjGZvWwZg", // Docas
+      "M32QkHUYeU6tBfxQc1TAZ1dyhZYdEUriiFA7HG7-6qka5_zoqdTU5Ha-VcQOwJi5HNv_FelNe7nEKQ", // daguin
+    ],
     "name": "Copa Aliança 2024.1 - Playoffs",
     "organizer": "AcadArena",
     "organizerLogo": "assets/organizers-logos/logo_AcadArena.png",
@@ -11010,6 +11034,15 @@ const TOURNAMENT_OVERRIDES = {
     }
   },
   "alianca-2024-2-playoffs": {
+    mvp: "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw",
+    evps: [
+      "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A", // Mendes
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+      "ueI47yX4jqXD8-zJ0dzXqGHQqS0J2GeKhLshfLxBWpQksT5RB-ZxTCyx-xFeRFyJJWz3MSE6-qsvfg", // luu
+      "IYl8GKBrusPmJTn2ygy6KMtkstFfNzp7BJwFZqQqzZkmExb2UPutVzpDEcKp8Rgl_tWfqsebnBKu5Q", // JV
+      "3ejSg4VXYIjghamJO8KyV-M1F5Hyku_PkGbRMQRbojRHuT1Gjm-ulQZurVFYu2At8arcp-4zVYcmVQ", // Halt
+    ],
     "name": "Copa Aliança 2024.2 - Playoffs",
     "organizer": "AcadArena",
     "organizerLogo": "assets/organizers-logos/logo_AcadArena.png",
@@ -13277,6 +13310,15 @@ const TOURNAMENT_OVERRIDES = {
     }
   },
   "jubs-2024-presencial": {
+    mvp: "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ",
+    evps: [
+      "wZIKwsRBgI9o_-ujDvsXw3WsXczwPgC6-yUJKDQkl2d8hp916fRfTTXp6l_YWd6lncnUdp1wd3w4JQ", // spMM
+      "IYl8GKBrusPmJTn2ygy6KMtkstFfNzp7BJwFZqQqzZkmExb2UPutVzpDEcKp8Rgl_tWfqsebnBKu5Q", // JV
+      "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw", // sobrunin
+      "i3aicKYbd7ACS0VMHleipcbPYOc2o3iCMx359INgLc2zdwcRHrmVPQKw3PtUUwXb8rWmp8SRiiCdFg", // Suflah
+      "RJHhPNGMbTPLfvbdI1R99u8n0V1dqVqmTL4MfmfxzmBLKPKuNFkvu-6kyqYfE5MOJHwVIks0VocLtg", // Rabelo
+      "3ejSg4VXYIjghamJO8KyV-M1F5Hyku_PkGbRMQRbojRHuT1Gjm-ulQZurVFYu2At8arcp-4zVYcmVQ", // Halt
+    ],
     "name": "JUBS 2024 - Etapa presencial",
     "organizer": "CBDU",
     "organizerLogo": "assets/organizers-logos/logo_CBDU.png",
@@ -13671,6 +13713,13 @@ const TOURNAMENT_OVERRIDES = {
     }
   },
   "cpue-2025": {
+    mvp: "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ",
+    evps: [
+      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // leo
+      "9edCRwvelp9Ko7rrbtTbk86da6un1VgQVZ7HFf0x3G8hmQbpGxGkY1D9QBQOYECuAHROjMACZxeW-g", // Finisher
+      "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw", // lule
+      "E3ivYGaicB2XlnMhnolVgM0wf7s-1z7f3Xq8YCQtFgMsBw-I8ZFrfKmDgEeh7kD_k7P_AdfFuR20kg", // Ric
+    ],
     "name": "CPUE 2025",
     "organizer": "FUPE-SP",
     "tier": "B",
@@ -14059,6 +14108,15 @@ const TOURNAMENT_OVERRIDES = {
     }
   },
   "copa-alianca-2025-playoffs": {
+    mvp: "qv0Yl9INw0nfgwNs9TrLe558jPgKjZngAzcqDiMa80Hf5zBRPAU0Mu7NyYVYrfZjz-HeCoOzaznmQA",
+    evps: [
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+      "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ", // Katojin
+      "zHSSIy9_cfLOQu-6x44NZP0gyheTKwWprEcHF_nfT60zFSaC9TCFmMiczxiqKvPaImVDPrIpK_u6_A", // dntDan
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // Gutoso
+      "ADKR6jiuI7yTfk3UP4H0DPkVrE2ZlLaGDCAGpoH5b2W06dyyp6AoKbbhBkbtevyfvAXS843D9i5oqA", // falcomer
+    ],
     "name": "Copa Aliança 2025 - Playoffs",
     "organizer": "AcadArena",
     "organizerLogo": "assets/organizers-logos/logo_AcadArena.png",
@@ -16189,6 +16247,15 @@ const TOURNAMENT_OVERRIDES = {
     "endAt": "2025-08-19T02:57:58.027Z"
   },
   "jubs-2025-etapa-presencial": {
+    mvp: "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A",
+    evps: [
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // Bielmonster
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // Gutoso
+      "9SjVMoViYDrykn-9mAvMXUfFtI5HSn_t9wB8GGtbxgIxskIi5v7y22uzTTBM_7-wo8o7lEQmBgR2NQ", // Peso
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+      "dhZG1J2Fpx_6Q-4RAKkaJUk_KKT0yPiZsZvVXzmfPxZBoXymvMvr22mSG1fRMKq1w3KH8nzo1Itrxw", // Balalov3
+    ],
     "name": "JUBS RN 2025 - Etapa Presencial",
     "organizer": "CBDU",
     "organizerLogo": "assets/organizers-logos/logo_CBDU.png",
@@ -16863,6 +16930,14 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "lbeu-2025-1-split-championship": {
+    mvp: "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ",
+    evps: [
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // Gutoso
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+      "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg", // Fijora
+      "emNOxX2iAzbqp5ZFOJ-zM2_bK1DhTkfvLznkgLN1CPoBF_TIgLxRpYWIdF580PS-gkHX4KBJX17wHg", // menace
+      "wnvACS4SPr5Ssx3wSUtAxQ9AuWq0K7phbSkUeoYHec-pe3qZ06Pm7IxInEblHdS3au37hT0aYEnW1w", // Stockão
+    ],
     name: "LBEU 2025 - 1\u00ba Split - Championship",
     organizer: "LigaGG",
     prizePool: "-",
@@ -17122,6 +17197,11 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "copa-xv-6-2025": {
+    mvp: "RjUPadFORFz-B2aqGch8sTK1V4kNjdVt3Ui5qFv6vsvDBsu_u9LgmeWZuS-phwU-AZ0G-N04VJEwEg",
+    evps: [
+      "x-y5AYHGUScgFDk26uzoHB9gnk_XzsVLUDbcDRO6BSoNPPGkS6-ntZQkGyqyeGabIopq3iPnAfnDaQ", // SuperPedrin
+      "62epj42SdaWcLcviNlpA_RQu24VlC2AiCqoB5WOYWP8jGZWbHD3wudtmEA1uiPy35_xU66Gyz1R5bg", // Aldeath
+    ],
     name: "Copa XV - 6ª edição (2025)",
     organizer: "XV Buzzards",
     type: "Online",
@@ -17196,6 +17276,14 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   aoc: {
+    mvp: "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA",
+    evps: [
+      "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ", // Katojin
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+      "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q", // kzr
+      "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A", // Mendes
+      "kVLPGLd0abwlSX6VkHzmWiuJtUe20TCvMaGG4R9bT6SezSyfhLjdcYO3gwzFMQciHDqNwOzQcfYkFg", // Fillip1n
+    ],
     organizerLogo: "assets/organizers-logos/logo_aoc.png",
     prizePool: "5x Monitores AGON CS24A/P",
     tier: "A",
@@ -17301,6 +17389,11 @@ const TOURNAMENT_OVERRIDES = {
   // a partir do Challengermode (d4de85fc-2938-4cd9-3f6a-08df086b80e0). Capa e
   // trofeu genericos, por escolha do dono.
   "astra-cup": {
+    mvp: "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw",
+    evps: [
+      "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw", // SeaOfWaves
+      "zcRFQ5ldWqETHkJqN0L6meOnVAOE8d1KKueLCWOILAT5olCXgImIJdZmPlFKQTbFpXEYsW6LotWmdw", // Violetx
+    ],
     name: "Astra Cup Inclusivo",
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
@@ -17374,6 +17467,11 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "cia-2026": {
+    mvp: "gKTqyqnZ6udzOD8v_tp48YQX3yuuXtuXyR29UltuRZ4e1Acsz2o9tggIa29cdFv1hJNI0fz8JvE5bg",
+    evps: [
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // Gutoso
+      "cLomaH7SMefKPc6omHnpisyFMtU9FzF9J8RNSBrXZG42l7fYnqk6cn4slM1pRIZ_O3fgrDBTVNXBGA", // oh4ta
+    ],
     organizerLogo: "assets/tournament-icons/cia.png",
     prizePool: "-",
     tier: "C",
@@ -17445,6 +17543,13 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "copa-luce-inters": {
+    mvp: "ZcRjUIryFTHy7JRaX_FfzupEboZcHHEk4WDg8Sny0KqW5AbbCe3m_QJA18kltt4kNqDwSIscBp-6WQ",
+    evps: [
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // Bielmonster
+      "T75ztVI_IBuAJdP71_o1WZmmZgjgl2kR5tiNibzqk9vE8lfHKekIOrAdW4RX1Fzls13FZ7FM9EQfkg", // daviZao
+      "JaI5Y_5_brBBnIfwV_cTgCSBnDL_yoKnMf0VU4WQXT4PTE3EX1S_vtef_JBkFTYNfxzrPS4s5ZqzDA", // spx
+      "pdRsfXh651uh4CZQd0fw9odXzapO0ncZnyXfwybzgMFl8XMthzJWeXl33l0k6by9eb85rmaRvFnDtg", // zuw
+    ],
     name: "Copa LUCE Inters",
     seriesResults: {
       "6": { a: "sheriff_iff", b: "minerva_artemis", scoreA: 2, scoreB: 0, note: "Placar oficial. O mapa 2, 13x1 para a Sheriff, foi jogado em sala privada e não tem estatísticas." },
@@ -17639,6 +17744,11 @@ const TOURNAMENT_OVERRIDES = {
   // A fase suica de 2 rodadas tem a forma de uma chave dupla de 4 (vencedores
   // contra vencedores na 2a rodada), entao vai desenhada como a da CIA 2026.
   "e-tusca": {
+    mvp: "zJrNp3c8nrAcJavdQYlVoTtBK044xLkDz-Nh-5xP6FuUckyPLLqyr8oYw3B-m0HRT5PsbxYJUOs6Pg",
+    evps: [
+      "Wgb1LZNq3IJVap91nkhic0ruF-Jyh_Ew0p0bZpBzJngYZ9eD257iZ7Hsx5wX0RDZq8dEkDOASxCinA", // Duduka
+      "W6PWu2QLZLVd7m48FXH3vY2Y9i3slF_v9s9Yf2QD_SCLZu5zyI3sSQzf-k65O7XFadAKhSCHiOceLw", // Nacaguma
+    ],
     name: "E-Tusca 2026",
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
@@ -19286,6 +19396,14 @@ const TOURNAMENT_OVERRIDES = {
     // nick: nick muda (tres mudaram so em 09/09/2026) e o vinculo se perderia
     // em silencio, que e o pior jeito de um premio sumir.
     mvp: "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q",
+    evps: [
+      "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A", // Mendes
+      "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA", // seki
+      "MaRTslbOb5OTgvj39OwEs8RYppk3v7fkkc0TrfSfS3CsBIc7BbOhu5mPwvWLikxBAlgJectauj1Sqw", // Gubert
+      "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ", // Katojin
+      "T75ztVI_IBuAJdP71_o1WZmmZgjgl2kR5tiNibzqk9vE8lfHKekIOrAdW4RX1Fzls13FZ7FM9EQfkg", // daviZao
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // Gutoso
+    ],
     startAt: "2026-08-30T00:00:00",
     endAt: "2026-09-05T23:00:00",
     teamCount: 8,
@@ -19537,6 +19655,13 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   rivvalsgg: {
+    mvp: "YGfh-g2eH66I0R6KQ9813-g4bMngIRtmCJk8d2iexN40HtWkt9MJc4ZJ0rsHi493kSTqSk1IO8Mj7Q",
+    evps: [
+      "Oj0WGnOzydLcxOwcSzJdjxmDuxilnU3a0zcm-QMSQepCvn2_PWmo_AQEg-HQ36X6xYWBkgU53hfjFQ", // Pagode
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "duzBsgor9yRAGH_uoEjTtL4JKf9VDt5mPHXU3WfXyUw5QAVLj_84-CxkcSP2X2x6h0KFiEfZ_zA4bg", // GalloBill
+      "r8N78Cn0w7NWVx8AFN1CFKRsaYk0Anj4f2X6ik8334lNei2_XFu0re5yNM8KoD4oBqAmGb5ckKUqCg", // Skydvjj
+    ],
     organizerLogo: "assets/organizers-logos/logo_rivvalsGG.jpg",
     banner: "assets/tournament-banners/banner_rivalsGG.jpg",
     prizePool: "-",
@@ -19558,6 +19683,14 @@ const TOURNAMENT_OVERRIDES = {
     ],
   },
   "rush-series-esquenta": {
+    mvp: "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A",
+    evps: [
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // Kick
+      "yKOJaoTc-2NZaO7S-9nascHATOsM4Jyv1wK6fIdT7A1XNzsS-NSAFvj56O4r01rUz13UH_Rh41VWVA", // xerp
+      "dhZG1J2Fpx_6Q-4RAKkaJUk_KKT0yPiZsZvVXzmfPxZBoXymvMvr22mSG1fRMKq1w3KH8nzo1Itrxw", // Balalov3
+      "KJ6FeYnH8RqbZHU-b0PJ3HlIsQD332VvNy9l29N9UV8XUmcZCZxrrh2k7TP9t7H0QRgxlMsYzPVd2g", // piM
+    ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
     banner: "assets/tournament-banners/banner_rushseries.webp",
@@ -19717,6 +19850,11 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "marica-games-2026": {
+    mvp: "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA",
+    evps: [
+      "I4CpbLvcogPOGbYG7yTzrsOf1ZA3QU-PNcIXKyTePkABpwQ_B3uFIlbAWvUWO571RpN3dpzoZyS1Xg", // Nizk
+      "mhUL_Fn0WJcLpLYtjzvnF2zVpyxhkZAPX0ljZpHbQeU25c8SzH-iu8arXjuyMcH7N48AHDXp2sgFEA", // salem
+    ],
     name: "Maricá Games 2026",
     organizer: "FERJEE",
     organizerLogo: "assets/organizers-logos/logo_ferjee.webp",
@@ -19788,6 +19926,12 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "jums-2026": {
+    mvp: "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ",
+    evps: [
+      "tSaFJT_JLz5jbwCRHVTcFto7ifeSEAY7atskMMHhL8mBfxy4e1jMGvAFV7IbViCgUVi_6EaB7Xqaow", // Marelo
+      "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg", // Fijora
+      "ZSViQUohmL_SYIBeMKxv62F4juuaRwBtUv9kQylbVctx8yxNkOkOC777n7cSCi08_zkyXXA2JZsvTw", // cks
+    ],
     name: "JUMS 2026",
     organizer: "FMDU",
     logo: "assets/tournament-icons/jums.png",
@@ -19909,6 +20053,12 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "rush-series-inclusivo-2": {
+    mvp: "xd_aIw-aJY33L7jzNXUAaq7otV2awvJEpEIH4mY03yeRmQBMOdkIRCINQOp1S8olkclt46jse7IybQ",
+    evps: [
+      "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw", // lule
+      "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ", // JubsAzvd
+      "zcRFQ5ldWqETHkJqN0L6meOnVAOE8d1KKueLCWOILAT5olCXgImIJdZmPlFKQTbFpXEYsW6LotWmdw", // Violetx
+    ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
     banner: "assets/tournament-banners/banner_rushseries_inclusivo.jpg",
@@ -20019,6 +20169,12 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "rush-series-inclusivo": {
+    mvp: "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw",
+    evps: [
+      "92Ej2gzONcUNrMVuzL0V6Q05sV5qNnHBAJ-kQa8hsxVe3XcPNIWB5vDOuk1QA28KPduBjptdZCU-EA", // manuMist
+      "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ", // JubsAzvd
+      "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA", // InstinctSoneca
+    ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
     banner: "assets/tournament-banners/banner_rushseries_inclusivo.jpg",
@@ -20129,6 +20285,14 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "rush-series-esquenta-2": {
+    mvp: "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A",
+    evps: [
+      "f8hEkQ9pP_KxFUebzJa_Z4o18k0SKRQu7Embzd91LoCU4VnpDdYd0TEcEK3zC4N18eQ8xmNTFHLruQ", // Kaytoh
+      "4wezTDnog__5RjL-bfrPOSFleD2NHUPWG6FzJHDXOyDO9KvsnHeM9bhcBWbGwfnU9Ur279cN2anKUQ", // xpk (xiter)
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // André
+      "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // Kick
+      "hLGP5oKZpW9tigd3e42H6o3N3lMa8lPqwx8EpehJcj2ndvxTLsT2H2lrlt2vDsmmcAbPJhX47fGtyQ", // Leoexe
+    ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
     banner: "assets/tournament-banners/banner_rushseries.webp",
@@ -20285,6 +20449,14 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "rush-series-3": {
+    mvp: "n3COjILgyLe7YZclY7krI-eQ8hsis4BJkkhxGbQlzLtMWmtRFqZJAqySEgPCwseGWFU2f9Vw0vc6WQ",
+    evps: [
+      "62epj42SdaWcLcviNlpA_RQu24VlC2AiCqoB5WOYWP8jGZWbHD3wudtmEA1uiPy35_xU66Gyz1R5bg", // Aldeath
+      "7QtSMLXkjFGMddvhWnoEPqh2izbkmK_aFA42fItOXaNp7MVBWWk5FqhARfjjmvQh8O0IdKvaHRfgIA", // zezinhoDasPARTY
+      "oWfx3r3mw5c4rwejLvhP4N2tKaWTzq-VCH2tBg2NHfC1UfrzP0sdNroNVwkrV3rsDZKvabf3VMJFIQ", // Greed
+      "r8N78Cn0w7NWVx8AFN1CFKRsaYk0Anj4f2X6ik8334lNei2_XFu0re5yNM8KoD4oBqAmGb5ckKUqCg", // Skydvjj
+      "KodyjvJAbUcZ8bJGFJy2v4awUwC0cyUBy7v-ZlwPbp-WJhNryAXT72wej9spAqsGH1df9vqNrrLaXQ", // migzzz69
+    ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
     banner: "assets/tournament-banners/banner_rushseries.webp",
@@ -20489,6 +20661,14 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "rush-series-ferias": {
+    mvp: "dsUDB7RGqdpVQg2f9bE8kKdEjkvK734PTW650lVHStgXWL4onVHvK3FVXPFZnUCIwJDdFHSGwk_HeQ",
+    evps: [
+      "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q", // kzr
+      "H12pckbkNnpJiUS5h9AhhHRTP1c_S30dXLfWm2sWdxmlmH6qCcw9UuiS_61TNYTnFj5fETRyLamb_Q", // gbzz
+      "BocJJl38nmMIV5WkkNHV1eKyWJeHc7wHYEcReOpWSlBSd82LcwjUms23R9HpU5NND6IBeQdxPRmYXg", // Anzy
+      "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA", // seki
+      "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg", // Fijora
+    ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
     banner: "assets/tournament-banners/banner_rushseries.webp",
@@ -20697,6 +20877,13 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "totale-inters": {
+    mvp: "x-y5AYHGUScgFDk26uzoHB9gnk_XzsVLUDbcDRO6BSoNPPGkS6-ntZQkGyqyeGabIopq3iPnAfnDaQ",
+    evps: [
+      "E3ivYGaicB2XlnMhnolVgM0wf7s-1z7f3Xq8YCQtFgMsBw-I8ZFrfKmDgEeh7kD_k7P_AdfFuR20kg", // Ric
+      "BocJJl38nmMIV5WkkNHV1eKyWJeHc7wHYEcReOpWSlBSd82LcwjUms23R9HpU5NND6IBeQdxPRmYXg", // Anzy
+      "AWNQ_CNOeyRjpXJEZk3h2mEoZqU1xAAXlDiv3ilDZ249Ot4BMF--jyHQE4Jq6TQlFCjafLzD0wdD4g", // Oni
+      "BLRGEQ9NUFJm_uP11o5tVKldOd_81USjFxFCTn3xaBzXCgRGrabMIkkDiN9aX7_q9oWOfnqU-qIa7A", // Bodo Glimt
+    ],
     name: "TOTALE Inters",
     organizer: "TOTALE",
     organizerLogo: "assets/team-logos/totale_umc.png",
@@ -20879,6 +21066,14 @@ const TOURNAMENT_OVERRIDES = {
     // conta principal do chadu. Fica na etapa que decide o campeonato, como o
     // "univava" com etapas espera. Formula na materia de 14/11/2026.
     mvp: "dsUDB7RGqdpVQg2f9bE8kKdEjkvK734PTW650lVHStgXWL4onVHvK3FVXPFZnUCIwJDdFHSGwk_HeQ",
+    evps: [
+      "H12pckbkNnpJiUS5h9AhhHRTP1c_S30dXLfWm2sWdxmlmH6qCcw9UuiS_61TNYTnFj5fETRyLamb_Q", // gbzz
+      "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q", // kzr
+      "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw", // sobrunin
+      "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA", // seki
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // Bielmonster
+      "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ", // Katojin
+    ],
     // Quartas em 17 e 18/10/2026, semifinais em 24/10 e final presencial em 14/11.
     status: "Finalizado",
     startAt: "2026-10-17T00:00:00",
@@ -24655,6 +24850,14 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "lbeu-2025-2-split-championship": {
+    mvp: "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg",
+    evps: [
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // Gutoso
+      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // leo
+      "ZSViQUohmL_SYIBeMKxv62F4juuaRwBtUv9kQylbVctx8yxNkOkOC777n7cSCi08_zkyXXA2JZsvTw", // cks
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // Bielmonster
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+    ],
     name: "LBEU 2025 - 2\u00ba Split - Championship",
     organizer: "LigaGG",
     prizePool: "-",
@@ -24984,6 +25187,13 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "uni-ascension": {
+    mvp: "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ",
+    evps: [
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // Bielmonster
+      "ZSViQUohmL_SYIBeMKxv62F4juuaRwBtUv9kQylbVctx8yxNkOkOC777n7cSCi08_zkyXXA2JZsvTw", // cks
+      "Rdq_GqNPqfdqLbfG31Rm59jFEGXJBZwO2nTjCgdZl6hvd5UeBLXgT4hcFH9jzUapRj6LkX8VfiKRpg", // oBigZe
+      "wnvACS4SPr5Ssx3wSUtAxQ9AuWq0K7phbSkUeoYHec-pe3qZ06Pm7IxInEblHdS3au37hT0aYEnW1w", // Stockão
+    ],
     name: "VAL | UNI Ascension | Inters",
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
@@ -25136,6 +25346,13 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "unicup-rj": {
+    mvp: "JaI5Y_5_brBBnIfwV_cTgCSBnDL_yoKnMf0VU4WQXT4PTE3EX1S_vtef_JBkFTYNfxzrPS4s5ZqzDA",
+    evps: [
+      "wGRcZhCw9ojnNAWI7odWFpj2HQuFp4GygFIJE-XZBKUWfjQmnueUNafbxkF5ejTRQJ77aY284uaoRw", // Toronto
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // Bielmonster
+      "Lrz8JrMGV289q6Y-h7WmmFEmPRQpN605_evaJdPkprJHngtw1dRD8McS2bcAR2eaEDyb8nh12Cy5NQ", // dark
+      "T75ztVI_IBuAJdP71_o1WZmmZgjgl2kR5tiNibzqk9vE8lfHKekIOrAdW4RX1Fzls13FZ7FM9EQfkg", // daviZao
+    ],
     organizer: "FERJEE",
     organizerLogo: "assets/organizers-logos/logo_ferjee.webp",
     banner: "assets/tournament-banners/acadarena_banner_generic.jpeg",
@@ -25210,6 +25427,13 @@ const TOURNAMENT_OVERRIDES = {
     },
   },
   "uni-kickoff-inters": {
+    mvp: "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q",
+    evps: [
+      "1C3PML8GceP1vxyPMgbBRh2h2FLvKPmfnDp8fWo4zCBabnhU74Y2gjnqd9dFFc3iPAqALGFw6VvOdQ", // reyblock
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // greinzera
+      "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw", // sobrunin
+      "dsUDB7RGqdpVQg2f9bE8kKdEjkvK734PTW650lVHStgXWL4onVHvK3FVXPFZnUCIwJDdFHSGwk_HeQ", // chadu
+    ],
     name: "VAL | Uni Kick-OFF | Inters",
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
@@ -25460,7 +25684,7 @@ const cacheDosMapas = { db: null, series: [], eventos: new Map(), ultimos: new M
 // #/stats e a entrada unica (11/11/2026, pedido dele): quatro quadrados que levam a
 // Jogadores, Equipes, Mapas (o painel #/maps) e Agentes.
 const STATS_ABAS = ["geral", "lideres", "tabela", "recordes", "trofeus"];
-const STATS_ABA_ROTULOS = { geral: "Visão Geral", lideres: "Líderes", tabela: "Tabela", recordes: "Recordes", trofeus: "Troféus" };
+const STATS_ABA_ROTULOS = { geral: "Visão Geral", lideres: "Líderes", tabela: "Tabela", recordes: "Recordes", trofeus: "Hall da Fama" };
 // `mapas` e o minimo da aba Lideres, em mapas como nos Melhores da semana.
 const STATS_FILTROS = ["ano", "de", "ate", "evento", "tier", "formato", "top", "mapa", "agente", "funcao", "patch", "equipe", "atual", "rounds", "minimo", "mapas"];
 // Os filtros que cada pagina mostra e aplica. Agentes usa `agente` para destacar uma
@@ -25477,6 +25701,7 @@ const STATS_FILTROS_DA_PAGINA = {
 const STATS_TROFEUS_PAGINA = 25;
 const STATS_FORMATOS_DA_SERIE = ["md3", "md5"];
 const cacheDasMedalhas = { db: null, porJogador: new Map() };
+const cacheDosPremiados = { db: null, porChave: new Map() };
 const STATS_RECORDES_PAGINA = 20;
 const cacheDasEstatisticas = { db: null, linhas: [], chave: "", recorte: null };
 // Filtro "contra Top X" (11/11/2026, cortes da HLTV): Estatisticas, perfil e equipe.
@@ -34104,25 +34329,64 @@ function tournamentColocacaoLinha(team, campanhas, dados) {
     : `<a class="vp-col-equipe" href="#/teams/${escapeHtml(team.id)}" aria-label="${escapeHtml(rotulo)}">${miolo}</a>`;
 }
 
-// O MVP e prêmio individual: fecha a tabela, em linha propria. Vai por PUUID, como o
-// resto do prêmio.
-function tournamentMvpGrupo(event) {
-  const premiado = String(event.mvp || "").trim();
-  if (!premiado || !eventIsDone(event)) return "";
-  const player = (state.db?.players || []).find((item) => {
-    const chaves = playerMvpKeys(item);
-    return chaves.has(premiado) || chaves.has(normalizeNameKey(premiado));
+// Premios individuais (MVP e EVP, 15/12/2026): o override guarda o id do jogador.
+// Ordem como a de playerById: id e puuid de todos, depois as contas (conta emprestada
+// entra nas contas de quem jogou nela) e por ultimo o nick.
+function jogadorPremiado(chave) {
+  const texto = String(chave || "").trim();
+  if (!texto) return null;
+  if (cacheDosPremiados.db !== state.db) {
+    const porChave = new Map();
+    const guarda = (valor, player) => typeof valor === "string" && valor && !porChave.has(valor) && porChave.set(valor, player);
+    const jogadores = state.db?.players || [];
+    jogadores.forEach((player) => [player.id, player.puuid].forEach((valor) => guarda(valor, player)));
+    jogadores.forEach((player) => (player.accounts || []).forEach((conta) => guarda(conta?.puuid || conta, player)));
+    jogadores.forEach((player) => playerLookupKeys(player).forEach((valor) => guarda(valor, player)));
+    Object.assign(cacheDosPremiados, { db: state.db, porChave });
+  }
+  return cacheDosPremiados.porChave.get(texto) || cacheDosPremiados.porChave.get(normalizeNameKey(texto)) || null;
+}
+
+function eventEvps(event) {
+  return (event?.evps || []).map((id) => String(id ?? "").trim()).filter(Boolean);
+}
+
+// A equipe do jogador no campeonato e a com mais series dele ali, como nas medalhas,
+// e nao a de hoje: os premios vao ate 2023. A linha do mapa leva o id do jogador
+// (conta emprestada traria as partidas de outro).
+function equipeNoEvento(player, series) {
+  const porEquipe = new Map();
+  series.forEach((item) => {
+    const daSerie = new Set();
+    (item.maps || []).forEach((match) => (match.players || []).forEach((row) => {
+      if (row.id !== player.id) return;
+      const teamId = match.teamA?.color === row.teamColor ? match.teamA?.id : match.teamB?.id;
+      if (teamId) daSerie.add(teamId);
+    }));
+    daSerie.forEach((teamId) => porEquipe.set(teamId, (porEquipe.get(teamId) || 0) + 1));
   });
-  if (!player) return "";
-  const team = teamById(player.teamId);
-  return `
-    <div class="vp-col-grupo vp-col-mvp">
-      <b>MVP</b>
-      <div class="vp-col-equipes">
-        <a class="vp-col-equipe" href="${playerHref(player)}"><span class="vp-col-nome">${team ? teamLogo(team.id, "tiny") : `<span class="team-logo clean-logo tiny logo-empty"></span>`}<span>${escapeHtml(player.nick)}</span></span><small>${escapeHtml(team?.name || "")}</small></a>
-      </div>
+  return [...porEquipe.entries()].sort(([a, na], [b, nb]) => nb - na || a.localeCompare(b))[0]?.[0] || "";
+}
+
+// MVP e EVP fecham a tabela, cada um em linha propria, o EVP logo abaixo do MVP.
+// O Geral usa a etapa que decide para a equipe e o nome da epoca, como o Hall da Fama.
+function tournamentPremiosGrupo(event) {
+  if (!eventIsDone(event)) return "";
+  const alvo = event.isGeral ? event.campeonato?.decide || event : event;
+  const series = matchSeriesForEvent(alvo.id);
+  const linha = (player) => {
+    const team = teamById(equipeNoEvento(player, series));
+    return `<a class="vp-col-equipe" href="${playerHref(player)}"><span class="vp-col-nome">${team ? teamLogo(team.id, "tiny") : `<span class="team-logo clean-logo tiny logo-empty"></span>`}<span>${escapeHtml(player.nick)}</span></span><small>${escapeHtml(team ? nomeNaEpoca(team.id, alvo) : "")}</small></a>`;
+  };
+  const grupo = (rotulo, classe, jogadores) => jogadores.length ? `
+    <div class="vp-col-grupo ${classe}">
+      <b>${rotulo}</b>
+      <div class="vp-col-equipes">${jogadores.map(linha).join("")}</div>
     </div>
-  `;
+  ` : "";
+  const mvp = jogadorPremiado(event.mvp);
+  const evps = eventEvps(event).map(jogadorPremiado).filter(Boolean);
+  return grupo("MVP", "vp-col-mvp", mvp ? [mvp] : []) + grupo("EVP", "vp-col-mvp vp-col-evp", evps);
 }
 
 // Uma tabela com uma linha por equipe, como a de premiacao da Liquipedia: a coluna
@@ -34132,7 +34396,7 @@ function tournamentColocacaoSection(event, matches, standings) {
   const campanhas = tournamentCampanhas(event, matches);
   const dados = new Map(standings.map((row) => [row.id, row]));
   const colunas = tournamentColocacaoColunas(tournamentColocacaoGrupos(event, matches, standings));
-  const mvp = tournamentMvpGrupo(event);
+  const mvp = tournamentPremiosGrupo(event);
   return `
     <section class="vp-s-colocacao">
       ${sectionHead("Colocação")}
@@ -38651,6 +38915,7 @@ function teamCampanhaAno(event) {
 function teamCampanhaPassa(linha, filtro, ignorar = "") {
   const classe = linha.trofeu ? String(Math.floor(linha.trofeu.placement)) : "";
   if (ignorar !== "colocacao" && filtro.colocacao === "mvp") return Boolean(linha.mvp) && teamCampanhaPassa(linha, filtro, "colocacao");
+  if (ignorar !== "colocacao" && filtro.colocacao === "evp") return Boolean(linha.evp) && teamCampanhaPassa(linha, filtro, "colocacao");
   if (ignorar !== "colocacao" && filtro.colocacao === "podio" && !classe) return false;
   if (ignorar !== "colocacao" && filtro.colocacao && filtro.colocacao !== "podio" && classe !== filtro.colocacao) return false;
   if (ignorar !== "tier" && filtro.tier && teamCampanhaTier(linha.event) !== filtro.tier) return false;
@@ -38688,8 +38953,8 @@ function teamCampanhaLinha(team, { event, trofeu, campaign, colocacao, estado })
 // Os trofeus sao o filtro: cada linha mostra quantos e, ao clicar, deixa so aqueles.
 function teamCampeonatosResumo(linhas, filtro) {
   const paraColocacao = linhas.filter((linha) => teamCampanhaPassa(linha, filtro, "colocacao"));
-  const quantos = (classe) => paraColocacao.filter((linha) => (classe === "mvp" ? linha.mvp : linha.trofeu && String(Math.floor(linha.trofeu.placement)) === classe)).length;
-  const opcoes = [["mvp", "MVP"], ["1", "Campeão"], ["2", "Vice-campeão"], ["3", "3º lugar"]].filter(([classe]) => quantos(classe));
+  const quantos = (classe) => paraColocacao.filter((linha) => (classe === "mvp" || classe === "evp" ? linha[classe] : linha.trofeu && String(Math.floor(linha.trofeu.placement)) === classe)).length;
+  const opcoes = [["mvp", "MVP"], ["evp", "EVP"], ["1", "Campeão"], ["2", "Vice-campeão"], ["3", "3º lugar"]].filter(([classe]) => quantos(classe));
   const tiers = [...new Set(linhas.filter((linha) => teamCampanhaPassa(linha, filtro, "tier")).map((linha) => teamCampanhaTier(linha.event)).filter(Boolean))].sort();
   const anos = [...new Set(linhas.filter((linha) => teamCampanhaPassa(linha, filtro, "ano")).map((linha) => teamCampanhaAno(linha.event)).filter(Boolean))].sort().reverse();
   const ativo = filtro.colocacao || filtro.tier || filtro.ano;
@@ -40170,7 +40435,7 @@ function renderPlayerDetail(id) {
         </nav>
       </div>
       <section class="team-tab-panel">
-        ${renderPlayerTab(activeTab, player, { matches, team, jogos, teamRows, tournamentRows, trophies })}
+        ${renderPlayerTab(activeTab, player, { matches, team, jogos, teamRows, tournamentRows, trophies, evps: playerEvpAwards(player, tournamentRows) })}
       </section>
       ${window.Comments ? window.Comments.shell("player", playerRouteId(player.id)) : ""}
     </section>
@@ -40276,7 +40541,7 @@ function playerSecaoComLink(titulo, player, aba, rotulo, temMais) {
 function playerSummaryTab(player, context) {
   const { jogos, team } = context;
   const proximos = playerProximos(team);
-  const campanhas = playerCampanhas(context.tournamentRows, context.trophies);
+  const campanhas = playerCampanhas(context.tournamentRows, context.trophies, context.evps);
   const soma = aggregateMatchPlayers(playerEstMapas(player, context.matches, {}))[0];
   return `
     <div class="vp-equipe-corpo">
@@ -40931,8 +41196,8 @@ function playerPartidasTab(player, jogos) {
 }
 
 // As campanhas do jogador, no formato das da equipe: o trofeu fica na linha do
-// campeonato, e o premio de MVP, que e so dele, ao lado.
-function playerCampanhas(tournamentRows, trophies) {
+// campeonato, e os premios de MVP e EVP, que sao so dele, ao lado.
+function playerCampanhas(tournamentRows, trophies, evps = []) {
   const ordem = { live: 0, scheduled: 1, done: 2 };
   return tournamentRows
     .map((row) => {
@@ -40943,19 +41208,20 @@ function playerCampanhas(tournamentRows, trophies) {
         estado: estado in ordem ? estado : "live",
         trofeu: doCampeonato.find((trophy) => trophy.trophyKey !== "mvp") || null,
         mvp: doCampeonato.find((trophy) => trophy.trophyKey === "mvp") || null,
+        evp: evps.some((premio) => premio.event.id === row.event.id && (!premio.teamId || premio.teamId === row.teamId)),
         colocacao: teamTournamentPlacementBlock(row.event, row.campaign),
       };
     })
     .sort((a, b) => ordem[a.estado] - ordem[b.estado]);
 }
 
-function playerCampanhaLinha({ event, team, trofeu, mvp, colocacao, series, maps, rating, acs }) {
+function playerCampanhaLinha({ event, team, trofeu, mvp, evp, colocacao, series, maps, rating, acs }) {
   return `
     <a class="vp-cp vp-cp-jog" href="#/tournaments/${escapeHtml(event.id)}">
       ${eventLogo(event, "vp-cp-logo")}
       <span class="vp-cp-nome"><strong title="${escapeHtml(event.name)}"><span class="nome-rolante">${escapeHtml(event.name)}</span></strong><small>${escapeHtml([eventTimeRange(event), team?.id ? nomeNaEpoca(team.id, event) : team?.name].filter(Boolean).join(", "))}</small></span>
       <span class="vp-cp-tier" data-rotulo="Tier">${event.tier ? eventTierBadge(event) : ""}</span>
-      <span class="vp-cp-lugar" data-rotulo="Colocação"><span class="team-placement-badge ${escapeHtml(colocacao.tom)}"><strong>${escapeHtml(colocacao.valor)}</strong><small>${escapeHtml(colocacao.rotulo)}</small></span><span class="vp-cp-premios">${trofeu ? trophyVisual(trofeu) : ""}${mvp ? trophyVisual(mvp) : ""}</span></span>
+      <span class="vp-cp-lugar" data-rotulo="Colocação"><span class="team-placement-badge ${escapeHtml(colocacao.tom)}"><strong>${escapeHtml(colocacao.valor)}</strong><small>${escapeHtml(colocacao.rotulo)}</small></span><span class="vp-cp-premios">${trofeu ? trophyVisual(trofeu) : ""}${mvp ? trophyVisual(mvp) : ""}${evp ? `<span class="vp-cp-evp">EVP</span>` : ""}</span></span>
       <span class="vp-cp-n" data-rotulo="Séries">${series}</span>
       <span class="vp-cp-n" data-rotulo="Mapas">${maps}</span>
       <span class="vp-cp-n" data-rotulo="rAAting">${rating ? escapeHtml(fmt(rating)) : "-"}</span>
@@ -40972,9 +41238,9 @@ function playerCampanhasLista(linhas) {
   return `${playerCampanhasCabeca()}<div class="vp-cp-lista">${linhas.map(playerCampanhaLinha).join("")}</div>`;
 }
 
-function playerCampeonatosTab({ tournamentRows, trophies }) {
+function playerCampeonatosTab({ tournamentRows, trophies, evps }) {
   const filtro = teamCampeonatosFiltro();
-  const linhas = playerCampanhas(tournamentRows, trophies);
+  const linhas = playerCampanhas(tournamentRows, trophies, evps);
   const visiveis = linhas.filter((linha) => teamCampanhaPassa(linha, filtro));
   const distintos = (rows) => new Set(rows.map((linha) => linha.event.id)).size;
   const total = distintos(linhas);
@@ -41478,6 +41744,15 @@ function playerMvpAwards(player, tournamentRows = playerTournamentRows(player)) 
     });
   }
   return rows;
+}
+
+// EVP (15/12/2026): a mesma regra do MVP, mas fora da capa; aparece em Campanhas e
+// no Hall da Fama. O jogador e o que jogadorPremiado acha, para valer a mesma busca
+// da Colocacao.
+function playerEvpAwards(player, tournamentRows = playerTournamentRows(player)) {
+  return visibleTournaments()
+    .filter((event) => eventIsDone(event) && eventEvps(event).some((id) => jogadorPremiado(id)?.id === player.id))
+    .map((event) => ({ event, teamId: tournamentRows.find((row) => row.principal && row.event?.id === event.id)?.teamId || "" }));
 }
 
 function playerTrophyAchievements(player, tournamentRows = playerTournamentRows(player)) {
@@ -43129,6 +43404,39 @@ function medalhasDosJogadores(series, trofeus) {
   return porJogador;
 }
 
+// MVP e EVP de todos, para o Hall da Fama (15/12/2026). A equipe e a da epoca, a mesma
+// da Colocacao, e os filtros do quadro valem para eles como para as tacas.
+function premiosDosJogadores(eventos, series) {
+  const doEvento = new Map();
+  series.forEach((item) => doEvento.set(item.eventId, [...(doEvento.get(item.eventId) || []), item]));
+  const porJogador = new Map();
+  eventos.forEach((event) => {
+    if (!eventIsDone(event)) return;
+    [["mvp", "MVP", jogadorPremiado(event.mvp)], ...eventEvps(event).map((id) => ["evp", "EVP", jogadorPremiado(id)])].forEach(([trophyKey, placementLabel, player]) => {
+      if (!player) return;
+      if (!porJogador.has(player.id)) porJogador.set(player.id, []);
+      porJogador.get(player.id).push({
+        event,
+        trophyKey,
+        placementLabel,
+        podiumClass: trophyKey === "mvp" ? "place-mvp" : "",
+        placement: 0,
+        date: Number(event.end || event.start || 0),
+        teamId: equipeNoEvento(player, doEvento.get(event.id) || []),
+      });
+    });
+  });
+  porJogador.forEach((lista) => lista.sort((a, b) => b.date - a.date));
+  return porJogador;
+}
+
+function premiosIndice() {
+  if (cacheDasMedalhas.premiosDb !== state.db) {
+    Object.assign(cacheDasMedalhas, { premiosDb: state.db, premios: premiosDosJogadores(visibleTournaments(), mapaSeriesBase()) });
+  }
+  return cacheDasMedalhas.premios;
+}
+
 function medalhasIndice() {
   if (cacheDasMedalhas.db !== state.db) {
     Object.assign(cacheDasMedalhas, { db: state.db, porJogador: medalhasDosJogadores(mapaSeriesBase(), medalhasDasEquipes(visibleTournaments())) });
@@ -43147,23 +43455,27 @@ function medalhaPassa(trofeu, f, ignorar = "") {
 }
 
 // Ordem olimpica: ouro, depois prata, depois bronze; o empate fica em ordem alfabetica.
-// So perfis do site, como no hall do perfil.
-function medalhasQuadro(porJogador, f = {}) {
+// So perfis do site, como no hall do perfil. MVP e EVP entram em colunas proprias: o
+// total segue so com as tacas, e eles so desempatam quem tem as mesmas tacas.
+function medalhasQuadro(porJogador, f = {}, premios = new Map()) {
   const linhas = [];
-  porJogador.forEach((trofeus, id) => {
+  new Set([...porJogador.keys(), ...premios.keys()]).forEach((id) => {
     const player = playerById(id);
     if (!player || player.id !== id || !playerTemPerfil(player)) return;
-    const validos = trofeus.filter((trofeu) => medalhaPassa(trofeu, f));
-    if (!validos.length) return;
+    const validos = (porJogador.get(id) || []).filter((trofeu) => medalhaPassa(trofeu, f));
+    const deles = (premios.get(id) || []).filter((premio) => medalhaPassa(premio, f));
+    if (!validos.length && !deles.length) return;
     linhas.push({
       player,
       ouro: validos.filter((trofeu) => trofeu.placement === 1),
       prata: validos.filter((trofeu) => trofeu.placement === 2),
       bronze: validos.filter((trofeu) => trofeu.placement >= 3),
+      mvp: deles.filter((premio) => premio.trophyKey === "mvp"),
+      evp: deles.filter((premio) => premio.trophyKey === "evp"),
       total: validos.length,
     });
   });
-  return linhas.sort((a, b) => b.ouro.length - a.ouro.length || b.prata.length - a.prata.length || b.bronze.length - a.bronze.length || String(a.player.nick || "").localeCompare(String(b.player.nick || ""), "pt-BR"));
+  return linhas.sort((a, b) => b.ouro.length - a.ouro.length || b.prata.length - a.prata.length || b.bronze.length - a.bronze.length || b.mvp.length - a.mvp.length || b.evp.length - a.evp.length || String(a.player.nick || "").localeCompare(String(b.player.nick || ""), "pt-BR"));
 }
 
 // Mesmo ouro, prata e bronze dividem a posicao.
@@ -43178,14 +43490,14 @@ function medalhasPosicao(lista, indice) {
 function medalhasFacetas(filtro, f) {
   const conta = (chave, valorDe) => {
     const total = new Map();
-    medalhasIndice().forEach((trofeus, id) => {
+    [medalhasIndice(), premiosIndice()].forEach((indice) => indice.forEach((trofeus, id) => {
       const player = playerById(id);
       if (!player || player.id !== id || !playerTemPerfil(player)) return;
       trofeus.forEach((trofeu) => {
         const valor = medalhaPassa(trofeu, f, chave) && valorDe(trofeu);
         if (valor) total.set(valor, (total.get(valor) || 0) + 1);
       });
-    });
+    }));
     if (filtro[chave] && !total.has(filtro[chave])) total.set(filtro[chave], 0);
     return [...total.entries()].map(([id, n]) => ({ id, n }));
   };
@@ -43205,15 +43517,17 @@ function medalhaTaca(trofeu) {
 // Uma linha do quadro: cada cor e uma coluna com o numero e as tacas daquela cor
 // (escolha do dono em 16/11/2026), e a foto entre a logo e o nick (pedido dele).
 // Quem esta sem equipe veste a ultima, com "Ultima:", como na lista de Jogadores.
+// MVP e EVP so com o numero (escolha do dono em 15/12/2026): taca ou icone ali
+// estreitava ouro, prata e bronze e dobrava a altura da linha.
 function medalhasLinha(linha, posicao) {
   const { player } = linha;
   const atual = playerPrimaryTeam(player);
   const team = atual || teamById(player.teamId);
   const nomeDaEquipe = atual?.name || (team ? `Última: ${team.name}` : "Sem equipe");
-  const coluna = (cor, rotulo, trofeus) => `
+  const coluna = (cor, rotulo, trofeus, comTacas = true) => `
       <span class="vp-st-tr-medalha ${cor}${trofeus.length ? "" : " vazia"}" data-rotulo="${rotulo}">
         <b class="vp-st-tr-n">${trofeus.length}</b>
-        <span class="vp-st-tr-tacas">${trofeus.map(medalhaTaca).join("")}</span>
+        ${comTacas ? `<span class="vp-st-tr-tacas">${trofeus.map(medalhaTaca).join("")}</span>` : ""}
       </span>`;
   return `
     <div class="vp-st-tr">
@@ -43227,6 +43541,8 @@ function medalhasLinha(linha, posicao) {
       ${coluna("prata", "Prata", linha.prata)}
       ${coluna("bronze", "Bronze", linha.bronze)}
       <b class="vp-st-tr-total" data-rotulo="Total">${linha.total}</b>
+      ${coluna("mvp", "MVP", linha.mvp, false)}
+      ${coluna("evp", "EVP", linha.evp, false)}
     </div>
   `;
 }
@@ -43243,6 +43559,8 @@ function medalhasColunas() {
     { key: "prata", label: "Prata", value: (linha) => linha.prata.length },
     { key: "bronze", label: "Bronze", value: (linha) => linha.bronze.length },
     { key: "total", label: "Total", value: (linha) => linha.total },
+    { key: "mvp", label: "MVP", value: (linha) => linha.mvp.length },
+    { key: "evp", label: "EVP", value: (linha) => linha.evp.length },
   ];
 }
 
@@ -43267,7 +43585,7 @@ function medalhasCabecalho() {
 }
 
 function statsTrofeusAba(filtro) {
-  const quadro = medalhasOrdenadas(medalhasQuadro(medalhasIndice(), statsPreparaFiltro(filtro)));
+  const quadro = medalhasOrdenadas(medalhasQuadro(medalhasIndice(), statsPreparaFiltro(filtro), premiosIndice()));
   if (!quadro.length) return `<p class="vp-est-vazio">Nenhuma medalha com esses filtros.</p>`;
   const query = routeQuery();
   const paginas = Math.max(1, Math.ceil(quadro.length / STATS_TROFEUS_PAGINA));
@@ -43277,7 +43595,7 @@ function statsTrofeusAba(filtro) {
   return `
     <section class="vp-st-trofeus">
       <article class="vp-est-bloco">
-        <h3>Troféus<span>${escapeHtml(`${quadro.length} ${quadro.length === 1 ? "jogador" : "jogadores"}`)}</span></h3>
+        <h3>Hall da Fama<span>${escapeHtml(`${quadro.length} ${quadro.length === 1 ? "jogador" : "jogadores"}`)}</span></h3>
         ${medalhasCabecalho()}
         <div class="vp-st-trs">${quadro.slice(inicio, inicio + STATS_TROFEUS_PAGINA).map((linha) => medalhasLinha(linha, linha.posicao)).join("")}</div>
         ${paginacaoDaLista(routePath().slice(2), pagina, paginas, query)}
@@ -43872,6 +44190,7 @@ function eventoDoGeral(campeonato) {
     placements: colocacaoFinal(campeonato),
     prizePool: decide.prizePool,
     mvp: decide.mvp,
+    evps: decide.evps,
     format: { summary: `${campeonato.etapas.length} etapas`, details: [] },
   };
 }

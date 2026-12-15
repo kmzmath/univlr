@@ -126,7 +126,7 @@ assert.deepStrictEqual(valor(context.medalhasQuadro(porJogador, { ano: "2026" })
 assert.deepStrictEqual(valor(context.medalhasQuadro(porJogador, { equipe: "C" }).map((l) => l.player.nick)), ["Quatro"], "a equipe e a da medalha");
 
 // ---------------------------------------------------------------- Aba Trofeus
-assert(rodar("STATS_ABAS").includes("trofeus") && rodar("STATS_ABA_ROTULOS.trofeus") === "Troféus", "aba Troféus em Estatísticas > Jogadores");
+assert(rodar("STATS_ABAS").includes("trofeus") && rodar("STATS_ABA_ROTULOS.trofeus") === "Hall da Fama", "aba Hall da Fama (era Troféus) em Estatísticas > Jogadores");
 assert.strictEqual(rodar("STATS_ABAS").indexOf("trofeus"), rodar("STATS_ABAS").indexOf("recordes") + 1, "depois de Recordes");
 rodar(`state.db.players[2].teamId = "B"; state.db.players[2].currentTeam = "B";`);
 const tres = quadro[0];
@@ -156,10 +156,10 @@ assert.deepStrictEqual(ordem("prata", "asc"), ["Dois:2", "Um:2", "Quatro:4", "Tr
 assert.deepStrictEqual(ordem("jogador", "asc"), ["Dois:2", "Quatro:4", "Tres:1", "Um:2"], "jogador em ordem alfabetica");
 assert.deepStrictEqual(ordem("total", "desc"), ["Tres:1", "Dois:2", "Um:2", "Quatro:4"], "total, com o empate na ordem olimpica");
 const colunasDoQuadro = valor(context.medalhasColunas().map((c) => [c.key, c.direction || "desc"]));
-assert.deepStrictEqual(colunasDoQuadro, [["posicao", "asc"], ["jogador", "asc"], ["ouro", "desc"], ["prata", "desc"], ["bronze", "desc"], ["total", "desc"]], "as seis colunas e a direcao do primeiro clique");
+assert.deepStrictEqual(colunasDoQuadro, [["posicao", "asc"], ["jogador", "asc"], ["ouro", "desc"], ["prata", "desc"], ["bronze", "desc"], ["total", "desc"], ["mvp", "desc"], ["evp", "desc"]], "as oito colunas e a direcao do primeiro clique");
 rodar(`state.tournamentStatsSort = { trofeus: { key: "prata", direction: "desc" } };`);
 const cabeca = context.medalhasCabecalho();
-["posicao", "jogador", "ouro", "prata", "bronze", "total"].forEach((key) => assert(cabeca.includes(`data-tournament-stat-sort="trofeus:${key}"`), `cabecalho ordena por ${key}`));
+["posicao", "jogador", "ouro", "prata", "bronze", "total", "mvp", "evp"].forEach((key) => assert(cabeca.includes(`data-tournament-stat-sort="trofeus:${key}"`), `cabecalho ordena por ${key}`));
 assert(/data-tournament-stat-sort="trofeus:prata"[^>]*aria-pressed="true"/.test(cabeca) && cabeca.includes("▼"), "a coluna ativa marcada, com a seta");
 assert((cabeca.match(/aria-pressed="true"/g) || []).length === 1, "so uma coluna ativa");
 rodar("state.tournamentStatsSort = {};");

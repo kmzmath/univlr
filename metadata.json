@@ -29114,200 +29114,200 @@
       "state": "1v1",
       "allies": 1,
       "enemies": 1,
-      "occurrences": "18266",
-      "wins": "9133",
+      "occurrences": "18280",
+      "wins": "9140",
       "winRate": 0.5
     },
     {
       "state": "1v2",
       "allies": 1,
       "enemies": 2,
-      "occurrences": "22643",
-      "wins": "3632",
-      "winRate": 0.160402773484079
+      "occurrences": "22660",
+      "wins": "3634",
+      "winRate": 0.1603706972639012
     },
     {
       "state": "1v3",
       "allies": 1,
       "enemies": 3,
-      "occurrences": "23681",
+      "occurrences": "23695",
       "wins": "892",
-      "winRate": 0.03766732823782779
+      "winRate": 0.03764507280016881
     },
     {
       "state": "1v4",
       "allies": 1,
       "enemies": 4,
-      "occurrences": "18802",
+      "occurrences": "18820",
       "wins": "152",
-      "winRate": 0.008084246356770556
+      "winRate": 0.008076514346439958
     },
     {
       "state": "1v5",
       "allies": 1,
       "enemies": 5,
-      "occurrences": "8701",
+      "occurrences": "8708",
       "wins": "19",
-      "winRate": 0.002183657050913688
+      "winRate": 0.002181901699586587
     },
     {
       "state": "2v1",
       "allies": 2,
       "enemies": 1,
-      "occurrences": "22643",
-      "wins": "19011",
-      "winRate": 0.8395972265159211
+      "occurrences": "22660",
+      "wins": "19026",
+      "winRate": 0.8396293027360988
     },
     {
       "state": "2v2",
       "allies": 2,
       "enemies": 2,
-      "occurrences": "27566",
-      "wins": "13783",
+      "occurrences": "27592",
+      "wins": "13796",
       "winRate": 0.5
     },
     {
       "state": "2v3",
       "allies": 2,
       "enemies": 3,
-      "occurrences": "30538",
-      "wins": "6594",
-      "winRate": 0.2159276966402515
+      "occurrences": "30556",
+      "wins": "6598",
+      "winRate": 0.2159314046341144
     },
     {
       "state": "2v4",
       "allies": 2,
       "enemies": 4,
-      "occurrences": "27529",
-      "wins": "2103",
-      "winRate": 0.07639216825892695
+      "occurrences": "27547",
+      "wins": "2104",
+      "winRate": 0.07637855301847751
     },
     {
       "state": "2v5",
       "allies": 2,
       "enemies": 5,
-      "occurrences": "15433",
-      "wins": "355",
-      "winRate": 0.02300265664485194
+      "occurrences": "15444",
+      "wins": "356",
+      "winRate": 0.02305102305102305
     },
     {
       "state": "3v1",
       "allies": 3,
       "enemies": 1,
-      "occurrences": "23681",
-      "wins": "22789",
-      "winRate": 0.9623326717621722
+      "occurrences": "23695",
+      "wins": "22803",
+      "winRate": 0.9623549271998312
     },
     {
       "state": "3v2",
       "allies": 3,
       "enemies": 2,
-      "occurrences": "30538",
-      "wins": "23944",
-      "winRate": 0.7840723033597485
+      "occurrences": "30556",
+      "wins": "23958",
+      "winRate": 0.7840685953658856
     },
     {
       "state": "3v3",
       "allies": 3,
       "enemies": 3,
-      "occurrences": "37374",
-      "wins": "18687",
+      "occurrences": "37398",
+      "wins": "18699",
       "winRate": 0.5
     },
     {
       "state": "3v4",
       "allies": 3,
       "enemies": 4,
-      "occurrences": "39705",
-      "wins": "10246",
-      "winRate": 0.2580531419216723
+      "occurrences": "39731",
+      "wins": "10251",
+      "winRate": 0.2580101180438449
     },
     {
       "state": "3v5",
       "allies": 3,
       "enemies": 5,
-      "occurrences": "28547",
-      "wins": "3163",
-      "winRate": 0.1107997337723754
+      "occurrences": "28568",
+      "wins": "3167",
+      "winRate": 0.1108583029963596
     },
     {
       "state": "4v1",
       "allies": 4,
       "enemies": 1,
-      "occurrences": "18802",
-      "wins": "18650",
-      "winRate": 0.9919157536432295
+      "occurrences": "18820",
+      "wins": "18668",
+      "winRate": 0.99192348565356
     },
     {
       "state": "4v2",
       "allies": 4,
       "enemies": 2,
-      "occurrences": "27529",
-      "wins": "25426",
-      "winRate": 0.9236078317410731
+      "occurrences": "27547",
+      "wins": "25443",
+      "winRate": 0.9236214469815225
     },
     {
       "state": "4v3",
       "allies": 4,
       "enemies": 3,
-      "occurrences": "39705",
-      "wins": "29459",
-      "winRate": 0.7419468580783277
+      "occurrences": "39731",
+      "wins": "29480",
+      "winRate": 0.7419898819561551
     },
     {
       "state": "4v4",
       "allies": 4,
       "enemies": 4,
-      "occurrences": "53386",
-      "wins": "26693",
+      "occurrences": "53418",
+      "wins": "26709",
       "winRate": 0.5
     },
     {
       "state": "4v5",
       "allies": 4,
       "enemies": 5,
-      "occurrences": "55246",
-      "wins": "15745",
-      "winRate": 0.2849980089056221
+      "occurrences": "55283",
+      "wins": "15758",
+      "winRate": 0.2850424181032143
     },
     {
       "state": "5v1",
       "allies": 5,
       "enemies": 1,
-      "occurrences": "8701",
-      "wins": "8682",
-      "winRate": 0.9978163429490863
+      "occurrences": "8708",
+      "wins": "8689",
+      "winRate": 0.9978180983004135
     },
     {
       "state": "5v2",
       "allies": 5,
       "enemies": 2,
-      "occurrences": "15433",
-      "wins": "15078",
-      "winRate": 0.9769973433551481
+      "occurrences": "15444",
+      "wins": "15088",
+      "winRate": 0.976948976948977
     },
     {
       "state": "5v3",
       "allies": 5,
       "enemies": 3,
-      "occurrences": "28547",
-      "wins": "25384",
-      "winRate": 0.8892002662276246
+      "occurrences": "28568",
+      "wins": "25401",
+      "winRate": 0.8891416970036404
     },
     {
       "state": "5v4",
       "allies": 5,
       "enemies": 4,
-      "occurrences": "55246",
-      "wins": "39501",
-      "winRate": 0.7150019910943779
+      "occurrences": "55283",
+      "wins": "39525",
+      "winRate": 0.7149575818967856
     },
     {
       "state": "5v5",
       "allies": 5,
       "enemies": 5,
-      "occurrences": "110512",
-      "wins": "55256",
+      "occurrences": "110586",
+      "wins": "55293",
       "winRate": 0.5
     }
   ],

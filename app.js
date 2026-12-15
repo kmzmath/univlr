@@ -17455,11 +17455,10 @@ const TOURNAMENT_OVERRIDES = {
     prizePool: "-",
     tier: "B",
     type: "Online - Inters",
-    // A final estava marcada para 07/11 e nao aconteceu (dono, 11/11/2026); ainda
-    // sem data nova. Com a final: status "Finalizado", endAt (aqui e no
-    // campeonato.json da pasta), placar na Partida 31 e as colocacoes 1 e 2.
-    status: "Em andamento",
+    // A final, marcada para 07/11, foi adiada e jogada em 18/11/2026 (dono, 15/12).
+    status: "Finalizado",
     startAt: "2026-09-06T13:00:00",
+    endAt: "2026-11-18T23:22:56",
     teamCount: 8,
     format: {
       summary: "Pontos corridos + playoffs",
@@ -17468,6 +17467,7 @@ const TOURNAMENT_OVERRIDES = {
         "Etapa 2: eliminação simples com as 4 primeiras da Etapa 1",
         "Etapa 1 em MD3",
         "Semifinais em MD3 em 01/11",
+        "Final em MD3 em 18/11",
       ],
       standings: "Classificação da Etapa 1",
     },
@@ -17589,9 +17589,10 @@ const TOURNAMENT_OVERRIDES = {
         { id: "minerva_artemis", wins: 0, losses: 7, range: "8º" },
       ],
     },
-    // Os eliminados na Etapa 1 ja tem colocacao (rotulos de ranking-weights.json).
-    // 1o e 2o depois da final.
+    // Rotulos iguais aos de ranking-weights.json.
     placements: [
+      { range: "1", id: "minerva_thunders", note: "Campeão" },
+      { range: "2", id: "wolf_gaming", note: "Vice" },
       { range: "3-4", id: "ufrj_minerva", note: "Semifinal" },
       { range: "3-4", id: "a2e_uff", note: "Semifinal" },
       { range: "5", id: "a2e_uff_shadows", note: "3-4 na Etapa 1" },
@@ -17601,7 +17602,6 @@ const TOURNAMENT_OVERRIDES = {
     ],
     // Etapa 2. As partidas seguem a numeracao da Etapa 1 (29 a 31), que e a dos
     // arquivos LUCE_ e a das `phaseRules` do ranking-weights.json.
-    // Com a final: placar na Partida 31 e as colocacoes 1 e 2.
     bracket: {
       title: "Pontos corridos + eliminação simples",
       regions: [
@@ -17612,7 +17612,7 @@ const TOURNAMENT_OVERRIDES = {
             {
               title: "Final",
               matches: [
-                { code: "Partida 31", a: "wolf_gaming", b: "minerva_thunders" },
+                { code: "Partida 31", bestOf: "MD3", a: "wolf_gaming", scoreA: 0, b: "minerva_thunders", scoreB: 2, winner: "minerva_thunders" },
               ],
             },
           ],

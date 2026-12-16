@@ -308,7 +308,8 @@ async function main() {
 
   // Mais recente primeiro; empate desempata pelo slug, para a ordem nao mudar
   // sozinha entre dois builds.
-  artigos.sort((a, b) => (a.data < b.data ? 1 : a.data > b.data ? -1 : a.slug.localeCompare(b.slug)));
+  // mesmo dia: o endereço que vem depois no alfabeto fica em cima (top-25-...-2025 antes do -2024, pedido do dono 16/12/2026)
+  artigos.sort((a, b) => (a.data < b.data ? 1 : a.data > b.data ? -1 : b.slug.localeCompare(a.slug)));
   artigos.forEach((a) => delete a.avisos);
 
   fs.writeFileSync(

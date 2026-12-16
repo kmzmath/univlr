@@ -37734,6 +37734,7 @@ function rotuloDoTrofeu(trophy) {
 }
 
 function rotuloDoTrofeuEmTexto(trophy) {
+  if (trophy.trophyKey === "top20") return trophy.rotulo;
   const { titulo, campeonato } = rotuloDoTrofeu(trophy);
   return `${titulo}, ${campeonato}`;
 }
@@ -37742,7 +37743,8 @@ function teamCapaTrofeus(trophies) {
   if (!trophies.length) return "";
   const item = (trophy, copia) => {
     const rotulo = escapeHtml(rotuloDoTrofeuEmTexto(trophy));
-    return `<a class="vp-capa-trofeu" href="#/tournaments/${escapeHtml(trophy.event.id)}" title="${rotulo}" aria-label="${rotulo}"${copia ? ` data-copia aria-hidden="true" tabindex="-1"` : ""}>${trophyVisual(trophy)}</a>`;
+    const destino = trophy.href || `#/tournaments/${trophy.event.id}`;
+    return `<a class="vp-capa-trofeu" href="${escapeHtml(destino)}" title="${rotulo}" aria-label="${rotulo}"${copia ? ` data-copia aria-hidden="true" tabindex="-1"` : ""}>${trophyVisual(trophy)}</a>`;
   };
   const copias = trophies.map((trophy) => item(trophy, true)).join("");
   return `
@@ -40038,6 +40040,10 @@ function trophyPlacementInfo(row, index) {
 }
 
 function trophyVisual(trophy) {
+  // O selo do Top 20 nao tem campeonato: a imagem ja traz o ano e a posicao.
+  if (trophy.trophyKey === "top20") {
+    return `<span class="trophy-visual top20-trophy" aria-hidden="true"><img class="trophy-image" src="${escapeHtml(assetPath(trophy.imagem))}" alt="" loading="lazy" /></span>`;
+  }
   const candidates = trophyImageCandidates(trophy.event, trophy.trophyKey).map(assetPath).filter(Boolean);
   const src = candidates[0] || assetPath(TROPHY_GENERIC_ASSETS[trophy.trophyKey] || TROPHY_GENERIC_ASSETS.third);
   const fallbacks = candidates.slice(1).join("|");
@@ -40429,7 +40435,7 @@ function renderPlayerDetail(id) {
   Shell(`
     <section class="team-page vp-perfil" ${playerAccentStyle(cor)}>
       <div class="vp-capa-cabeca">
-        ${playerCapa(player, team, cor, trophies)}
+        ${playerCapa(player, team, cor, trofeusDaCapa(trophies, playerSelosTop20(player)))}
         <nav class="team-tabs" aria-label="Abas do jogador">
           ${abas.map((tab) => playerTabLink(player, tab, PLAYER_TAB_ROTULOS[tab], activeTab)).join("")}
         </nav>
@@ -41753,6 +41759,100 @@ function playerEvpAwards(player, tournamentRows = playerTournamentRows(player)) 
   return visibleTournaments()
     .filter((event) => eventIsDone(event) && eventEvps(event).some((id) => jogadorPremiado(id)?.id === player.id))
     .map((event) => ({ event, teamId: tournamentRows.find((row) => row.principal && row.event?.id === event.id)?.teamId || "" }));
+}
+
+// Top 25 do ano (16/12/2026; era Top 20): ano -> slug da materia e os 25 PUUIDs em ordem (o indice
+// e a posicao). Cada ano so entra aqui junto com a materia dele: este arquivo e publico.
+// O selo fica so na fila de trofeus da capa do perfil. Desenho em
+// docs/superpowers/specs/2026-12-16-insignia-top20-design.md; imagens por
+// scripts/gerar_selos_top20.py.
+const TOP20_DO_ANO = {
+  2024: {
+    noticia: "top-25-jogadores-de-2024",
+    jogadores: [
+      "Ooyd2fmsuTKNlPuaSst_wj2dOq9fDXIHQ6EfmTcaeIkOAMXhszH_sXrXHRGohxFCKrdKuJnktwwxfw", // 1 sobrunin
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // 2 André
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // 3 greinzera
+      "IYl8GKBrusPmJTn2ygy6KMtkstFfNzp7BJwFZqQqzZkmExb2UPutVzpDEcKp8Rgl_tWfqsebnBKu5Q", // 4 JV
+      "9RC7tkp-JebW_pAJ--JgBEnv9AqneDAXYHUdsBVSyJyKZVur3lJCEAGhdeAVRbnDQhsejkKxlGeRQQ", // 5 taek
+      "i3aicKYbd7ACS0VMHleipcbPYOc2o3iCMx359INgLc2zdwcRHrmVPQKw3PtUUwXb8rWmp8SRiiCdFg", // 6 Suflah
+      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // 7 leo
+      "wZIKwsRBgI9o_-ujDvsXw3WsXczwPgC6-yUJKDQkl2d8hp916fRfTTXp6l_YWd6lncnUdp1wd3w4JQ", // 8 spMM
+      "3ejSg4VXYIjghamJO8KyV-M1F5Hyku_PkGbRMQRbojRHuT1Gjm-ulQZurVFYu2At8arcp-4zVYcmVQ", // 9 Halt
+      "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A", // 10 Mendes
+      "YGfh-g2eH66I0R6KQ9813-g4bMngIRtmCJk8d2iexN40HtWkt9MJc4ZJ0rsHi493kSTqSk1IO8Mj7Q", // 11 Dagn1
+      "ueI47yX4jqXD8-zJ0dzXqGHQqS0J2GeKhLshfLxBWpQksT5RB-ZxTCyx-xFeRFyJJWz3MSE6-qsvfg", // 12 luu
+      "Oj0WGnOzydLcxOwcSzJdjxmDuxilnU3a0zcm-QMSQepCvn2_PWmo_AQEg-HQ36X6xYWBkgU53hfjFQ", // 13 Pagode
+      "7xYuPSxsEyu5f-0tmOMXM_IMWczEXGUevLaVmONcm31pR7ysm6Ag1KbgnyETQEFlwfiGUYEq8EDy_w", // 14 Metal
+      "fh_JuWDYr4FUDdJOisYegEyzEN0u8K9q0Y8qDT2naeGogTJ2APJ60e88uPll_E3EhK7z5KjGZvWwZg", // 15 Docas
+      "M32QkHUYeU6tBfxQc1TAZ1dyhZYdEUriiFA7HG7-6qka5_zoqdTU5Ha-VcQOwJi5HNv_FelNe7nEKQ", // 16 daguin
+      "m58uOh1gavDg1jOGvlIEhwshoOOs7CAscUBR5SzSCgKNLD6yBG6Dkiqg1_rYdk-iyX27uYRfnRhBVw", // 17 kyouko
+      "gKTqyqnZ6udzOD8v_tp48YQX3yuuXtuXyR29UltuRZ4e1Acsz2o9tggIa29cdFv1hJNI0fz8JvE5bg", // 18 Burrito
+      "RJHhPNGMbTPLfvbdI1R99u8n0V1dqVqmTL4MfmfxzmBLKPKuNFkvu-6kyqYfE5MOJHwVIks0VocLtg", // 19 Rabelo
+      "k-s9XVS3NbRY6c5_b_7ClHk9ahgzyzVeJ-_QD_31xR3B53rSx5S0mb2X4cmcD2e4rReViAQwik4mWA", // 20 pvS
+      "61uYaFX0inQKBMuyydkhsi7e881WDRn7wlkTjaXVjJ894yess4zMgK1nHrwUvAk_XPNVcUmzoZPXLQ", // 21 llenn
+      "zHSSIy9_cfLOQu-6x44NZP0gyheTKwWprEcHF_nfT60zFSaC9TCFmMiczxiqKvPaImVDPrIpK_u6_A", // 22 dntDan
+      "N14Unw3R7nEcNIQYclr1Ex8S0YcI4arwWSW2cl-x6lQAx8xKK1jc_nqGewlEqPZxQ25HWUdQV73xHA", // 23 naio
+      "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // 24 Kick
+      "to1KFh-90dPnCpqdqcfMWZQeClyWUtfLBvUDCxxZ_5A8ZcrYpt2iNlnAqdH-lWxJ07PlQKiNzbzAzA", // 25 LUCASLUCASLUCASL
+    ],
+  },
+  2025: {
+    noticia: "top-25-jogadores-de-2025",
+    jogadores: [
+      "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A", // 1 Mendes
+      "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // 2 Gutoso
+      "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ", // 3 Katojin
+      "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // 4 greinzera
+      "qv0Yl9INw0nfgwNs9TrLe558jPgKjZngAzcqDiMa80Hf5zBRPAU0Mu7NyYVYrfZjz-HeCoOzaznmQA", // 5 darnubra
+      "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // 6 André
+      "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg", // 7 Fijora
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // 8 Bielmonster
+      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // 9 leo
+      "ADKR6jiuI7yTfk3UP4H0DPkVrE2ZlLaGDCAGpoH5b2W06dyyp6AoKbbhBkbtevyfvAXS843D9i5oqA", // 10 falcomer
+      "zHSSIy9_cfLOQu-6x44NZP0gyheTKwWprEcHF_nfT60zFSaC9TCFmMiczxiqKvPaImVDPrIpK_u6_A", // 11 dntDan
+      "ZSViQUohmL_SYIBeMKxv62F4juuaRwBtUv9kQylbVctx8yxNkOkOC777n7cSCi08_zkyXXA2JZsvTw", // 12 cks
+      "9SjVMoViYDrykn-9mAvMXUfFtI5HSn_t9wB8GGtbxgIxskIi5v7y22uzTTBM_7-wo8o7lEQmBgR2NQ", // 13 Peso
+      "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q", // 14 kzr
+      "S1LNPNUF5EFQnsmZOi2IJcR8cXZx0FFieBQ7ejMsRrpNcUPY_Z0hkqxFLpjBza7Q9SN_SXg5f0NplQ", // 15 void
+      "dhZG1J2Fpx_6Q-4RAKkaJUk_KKT0yPiZsZvVXzmfPxZBoXymvMvr22mSG1fRMKq1w3KH8nzo1Itrxw", // 16 Balalov3
+      "1C3PML8GceP1vxyPMgbBRh2h2FLvKPmfnDp8fWo4zCBabnhU74Y2gjnqd9dFFc3iPAqALGFw6VvOdQ", // 17 reyblock
+      "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // 18 Kick
+      "wnvACS4SPr5Ssx3wSUtAxQ9AuWq0K7phbSkUeoYHec-pe3qZ06Pm7IxInEblHdS3au37hT0aYEnW1w", // 19 Stockão
+      "Oj0WGnOzydLcxOwcSzJdjxmDuxilnU3a0zcm-QMSQepCvn2_PWmo_AQEg-HQ36X6xYWBkgU53hfjFQ", // 20 Pagode
+      "fh_JuWDYr4FUDdJOisYegEyzEN0u8K9q0Y8qDT2naeGogTJ2APJ60e88uPll_E3EhK7z5KjGZvWwZg", // 21 Docas
+      "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw", // 22 lule
+      "wZIKwsRBgI9o_-ujDvsXw3WsXczwPgC6-yUJKDQkl2d8hp916fRfTTXp6l_YWd6lncnUdp1wd3w4JQ", // 23 spMM
+      "9RC7tkp-JebW_pAJ--JgBEnv9AqneDAXYHUdsBVSyJyKZVur3lJCEAGhdeAVRbnDQhsejkKxlGeRQQ", // 24 taek
+      "emNOxX2iAzbqp5ZFOJ-zM2_bK1DhTkfvLznkgLN1CPoBF_TIgLxRpYWIdF580PS-gkHX4KBJX17wHg", // 25 menace
+    ],
+  },
+};
+
+// O dono e o que jogadorPremiado acha, como no EVP: a busca do MVP casaria uma conta
+// emprestada e poria o mesmo selo em dois perfis.
+function playerSelosTop20(player) {
+  return Object.entries(TOP20_DO_ANO).flatMap(([ano, { noticia, jogadores }]) => {
+    const indice = jogadores.findIndex((id) => jogadorPremiado(id)?.id === player.id);
+    if (indice < 0) return [];
+    const posicao = indice + 1;
+    return [{
+      trophyKey: "top20",
+      ano: Number(ano),
+      posicao,
+      placement: posicao,
+      date: Date.UTC(Number(ano), 11, 31),
+      rotulo: `${posicao}º no Top 25 de ${ano}`,
+      href: `#/news/${noticia}`,
+      imagem: `assets/trofeus-top20/${ano}-${String(posicao).padStart(2, "0")}.png`,
+    }];
+  });
+}
+
+// So a fila da capa recebe os selos: Campanhas le trophy.event, que o selo nao tem.
+// O sort e estavel, entao os trofeus mantem a ordem que ja tinham entre si.
+function trofeusDaCapa(trophies, selos) {
+  return [...trophies, ...selos].sort((a, b) => b.date - a.date);
 }
 
 function playerTrophyAchievements(player, tournamentRows = playerTournamentRows(player)) {

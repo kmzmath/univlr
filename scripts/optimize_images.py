@@ -21,6 +21,7 @@ FOLDER_RULES = [
     ("assets/tournament-icons", 256, 256),
     ("assets/organizers-logos", 256, 256),
     ("assets/trofeus-campeonatos", 320, 256),
+    ("assets/trofeus-top20", 320, 256),
     ("assets/agent-icons", 128, 256),
     ("assets/maps", 1600, 256),
     ("assets/tournament-banners", 1600, 256),

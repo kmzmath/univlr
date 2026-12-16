@@ -136,18 +136,28 @@
     return m ? m[1] : null;
   }
 
-  function logoDaMencao(tipo, id) {
+  function logoDaMencao(tipo, id, query = new URLSearchParams()) {
     try {
       if (typeof state === "undefined" || !state.db) return "";
 
       if (tipo === "teams") {
-        return typeof window.teamLogo === "function" ? window.teamLogo(id, "news-ent-logo") : "";
+        // ?fase=<id da fase> (a forma que o site usa para nome antigo): o escudo daquela fase.
+        const fase = query.get("fase") && typeof window.teamById === "function"
+          ? (window.teamById(id)?.profile?.nomes || []).find((n) => n.id === query.get("fase"))
+          : null;
+        return typeof window.teamLogo === "function" ? window.teamLogo(id, "news-ent-logo", fase?.eventos?.[0] || "") : "";
       }
 
       if (tipo === "players") {
         // A pedido: jogador mostra o escudo da EQUIPE, nao a foto. So 9,6% dos
         // jogadores tem foto, entao a silhueta apareceria na maioria das
         // mencoes - e o escudo diz mais sobre quem e a pessoa no texto.
+        // ?equipe=<id>[&evento=<id>] no link: o escudo da equipe da epoca (e da fase dela
+        // no evento), para materia sobre um ano passado. Equipe que nao existe cai no de hoje.
+        const daEpoca = query.get("equipe");
+        if (daEpoca && typeof window.teamById === "function" && window.teamById(daEpoca) && typeof window.teamLogo === "function") {
+          return window.teamLogo(daEpoca, "news-ent-logo", query.get("evento") || "");
+        }
         const j = typeof window.playerById === "function" ? window.playerById(id) : null;
         const t = j && typeof window.playerPrimaryTeam === "function" ? window.playerPrimaryTeam(j) : null;
         return t && typeof window.teamLogo === "function" ? window.teamLogo(t.id, "news-ent-logo") : "";
@@ -183,7 +193,7 @@
       // O bloco de placar ja monta os proprios links COM escudo. Sem esta
       // guarda, o enriquecimento passa depois e cola um segundo escudo neles.
       if (a.querySelector(".news-ent-logo")) return;
-      const logo = logoDaMencao(tipo, decodeURIComponent(id));
+      const logo = logoDaMencao(tipo, decodeURIComponent(id), new URLSearchParams(hash.split("?")[1] || ""));
       // Sem logo o link continua funcionando e so nao ganha o simbolo - melhor
       // que uma caixa vazia no meio da frase.
       if (logo) a.insertAdjacentHTML("afterbegin", logo);
@@ -885,5 +895,5 @@
   // caminho por onde um visitante ponha conteudo aqui - o que o publico escreve
   // vive em comments, e la tudo passa por esc().
 
-  window.News = { carregar, lista, porSlug, blocoTrilho, renderNews, dataLonga };
+  window.News = { carregar, lista, porSlug, blocoTrilho, renderNews, dataLonga, logoDaMencao };
 })();

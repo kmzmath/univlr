@@ -308,10 +308,11 @@
   // ------------------------------------------------------------------- conta
 
   // Roda na carga e a cada mudanca de conta. A renovacao do token tambem avisa,
-  // e nao pode apagar o que a pessoa esta fazendo: so conta nova recomeca.
+  // e nao pode apagar o que a pessoa esta fazendo: so conta nova recomeca (ou a
+  // mesma, se antes nao deu para carregar).
   async function carregaConta(forca) {
     const uid = quem();
-    if (!forca && s.pronto && uid === s.uid) return;
+    if (!forca && uid === s.uid && !(s.falhou && Conta.logado())) return;
     Object.assign(s, { uid, pronto: false, falhou: false, enviando: false, aviso: "", enviado: null, votos: {} });
     let enviado = null;
     let falhou = Boolean(uid) && !Conta.logado(); // ha sessao, mas o perfil nao carregou
@@ -329,7 +330,7 @@
       Object.assign(s, { pronto: true, falhou, enviado, misto: novo(), inclusivo: novo() });
       if (!falhou) retoma(rascunho);
     });
-    if (uid && s.comecar) {
+    if (uid && s.comecar && !falhou) {
       s.comecar = false;
       await (ativa?.updateCallbackDone ?? Promise.resolve());
       if (podeAbrir()) abre();

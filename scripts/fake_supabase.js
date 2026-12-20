@@ -370,10 +370,10 @@
             // O Supabase nao diz que o e-mail ja existe (devolve usuario sem
             // identidades), e nao muda nada de uma tentativa sem confirmar.
             const ja = usuarios.find((x) => x.email === email);
-            if (ja) return { data: { session: null, user: { email, identities: ja.pendente ? [{ id: ja.id }] : [] } }, error: null };
+            if (ja) return { data: { session: null, user: { email, identities: ja.pendente ? [{ id: ja.id }] : [], created_at: "2026-12-19T12:00:00Z", confirmation_sent_at: agora() } }, error: null };
             const u = { id: novoId(), email, senha: password, username: options.data.username, pendente: true };
             usuarios.push(u);
-            return { data: { session: null, user: { id: u.id, email, identities: [{ id: u.id }] } }, error: null };
+            return { data: { session: null, user: { id: u.id, email, identities: [{ id: u.id }], created_at: agora(), confirmation_sent_at: agora() } }, error: null };
           },
           async resend({ email }) {
             await espera();
@@ -392,6 +392,8 @@
           },
           async resetPasswordForEmail() { return { error: null }; },
           async updateUser({ password }) {
+            anota("updateUser");
+            if (window.__FAKE_FALHA__?.("updateUser")) throw new TypeError("Failed to fetch");
             const u = usuarios.find((x) => x.id === sessao?.user.id);
             if (u && u.senha === password) return { error: { message: "New password should be different from the old password." } };
             if (u) u.senha = password;

@@ -510,7 +510,7 @@
             // Senha certa, e-mail nunca confirmado: volta para o codigo. O
             // reenvio pode cair no limite de um por minuto, e ai vale o ultimo.
             if (!/not confirmed/i.test(e.message || "")) throw e;
-            pendente = { email: dados.email, password: dados.senha };
+            pendente = { email: dados.email };
             await window.Community.reenviarCodigo(dados.email).catch(() => {});
             pinta("codigo");
             return;
@@ -527,7 +527,7 @@
           // Sem sessao aqui significa que "Confirm email" esta ligado no
           // painel: a conta existe, mas so vale depois do codigo do e-mail.
           if (!r.session) {
-            pendente = { email: dados.email, username: dados.username, password: dados.senha };
+            pendente = { email: dados.email, username: dados.username, password: dados.senha, repetida: r.repetida };
             pinta("codigo");
             return;
           }

@@ -239,7 +239,8 @@ const cenarios = {
   // ja tinha comecado um cadastro com o e-mail dela, com outra senha e outro nome.
   async contaNova() {
     const antes = { id: "33333333-3333-4333-8333-333333333333", email: "carla@teste.univlr", senha: "senha-de-outro", username: "nome_de_outro", pendente: true };
-    const { pagina, fecha } = await abre(dados({ confirmaEmail: true, usuarios: [...usuarios, antes] }));
+    const antes2 = { ...antes, id: "44444444-4444-4444-8444-444444444444", email: "eva@teste.univlr" };
+    const { pagina, fecha } = await abre(dados({ confirmaEmail: true, usuarios: [...usuarios, antes, antes2] }));
     const erro = async (re) => { await pagina.waitForFunction((r) => new RegExp(r).test([...document.querySelectorAll(".auth-erro:not([hidden])")].map((e) => e.textContent).join()), re.source); };
     const cadastra = async (nome, email) => {
       await pagina.fill('[name="username"]', nome);
@@ -289,9 +290,23 @@ const cenarios = {
     await pagina.fill('.auth-corpo [name="senha"]', "senha-de-teste");
     await pagina.click('.auth-corpo button[type="submit"]');
     await pagina.waitForSelector('[name="codigo"]');
+    const trocas = () => pagina.evaluate(() => window.__FAKE_SUPABASE_LOG__.filter((x) => x === "updateUser").length);
+    const ate = await trocas();
     await pagina.fill('[name="codigo"]', "123456");
     await pagina.click('.auth-corpo button[type="submit"]');
     await pagina.waitForSelector(`.vt-grade[aria-label="${cedula.misto[0].nome}"]`);
+    assert.strictEqual(await trocas(), ate, "primeira tentativa nao regrava a senha");
+
+    // E-mail ja tentado por outro, e a senha nao grava: ninguem fica dentro.
+    await pagina.evaluate(() => window.Community.sair());
+    await pagina.click(".vt-porta .vt-botao");
+    await cadastra("eva_teste", "eva@teste.univlr");
+    await pagina.waitForSelector('[name="codigo"]');
+    await pagina.evaluate(() => { window.__FAKE_FALHA__ = (x) => x === "updateUser"; });
+    await pagina.fill('[name="codigo"]', "123456");
+    await pagina.click('.auth-corpo button[type="submit"]');
+    await erro(/a senha não foi gravada/);
+    assert.strictEqual(await pagina.evaluate(() => window.Community.logado()), false);
     await fecha();
   },
 
@@ -412,6 +427,19 @@ const cenarios = {
     await pagina.evaluate(() => window.__solta());
     await pagina.waitForTimeout(700);
     assert.match(await texto(pagina, ".vt-envio"), /ainda não foram enviados/);
+    await fecha();
+  },
+
+  // A conta avisa mais de uma vez enquanto os votos carregam (nome acertado logo
+  // depois do codigo, token renovado): a primeira porta abre e continua aberta.
+  async avisoRepetido() {
+    const { pagina, fecha } = await abre(dados({ atraso: [80, 120] }));
+    await pagina.click(".vt-porta .vt-botao");
+    await pagina.evaluate(() => { const i = setInterval(() => window.render(), 25); setTimeout(() => clearInterval(i), 4000); });
+    await entra(pagina, "alice@teste.univlr", "senha-da-alice");
+    await pagina.waitForSelector(`.vt-grade[aria-label="${cedula.misto[0].nome}"]`);
+    await pagina.waitForTimeout(1500);
+    assert.strictEqual(await pagina.locator(".vt-grade").count(), 1);
     await fecha();
   },
 

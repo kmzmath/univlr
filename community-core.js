@@ -196,24 +196,35 @@
     // Com a confirmacao ligada, o Supabase nao diz que o e-mail ja tem conta:
     // devolve um usuario sem identidades, e nenhum codigo chega.
     if (!data.session && !data.user?.identities?.length) throw new Error("User already registered");
-    if (data.session) await assumeConta(data.session, { username, password });
-    return data;
+    // O Supabase guarda a senha e o nome da PRIMEIRA tentativa com um e-mail, que
+    // pode nem ter sido desta pessoa. Ele recusa repetir em menos de um minuto,
+    // entao conta criada bem antes deste pedido e tentativa repetida.
+    const u = data.user;
+    const repetida = !(Date.parse(u.last_sign_in_at || u.confirmation_sent_at) - Date.parse(u.created_at) < 30000);
+    if (data.session) await assumeConta(data.session, { username, password, repetida });
+    return { session: data.session, repetida };
   }
 
   // O codigo do e-mail de cadastro. Certo, ja entra com a conta.
-  async function confirmarCodigo({ email, codigo, username, password }) {
+  async function confirmarCodigo({ email, codigo, username, password, repetida }) {
     const { data, error } = await api().auth.verifyOtp({ email, token: codigo, type: "email" });
     if (error) throw error;
-    await assumeConta(data.session, { username, password });
+    await assumeConta(data.session, { username, password, repetida });
   }
 
-  // O Supabase guarda a senha e o nome da primeira tentativa com aquele e-mail,
-  // que pode nem ter sido desta pessoa: quem confirmou fica com os que digitou.
-  // Falhar aqui nao desfaz a entrada (senha igual, o caso comum, tambem e erro).
-  async function assumeConta(nova, { username, password }) {
+  // Quem confirmou fica com a senha e o nome que digitou.
+  async function assumeConta(nova, { username, password, repetida }) {
     sessao = nova;
+    if (repetida) {
+      const { error } = await api().auth.updateUser({ password }).catch((erro) => ({ error: erro }));
+      // Sem gravar, a senha da outra tentativa ainda abriria a conta: sai, e a
+      // senha nova vem pelo e-mail. Senha igual tambem chega como erro, e serve.
+      if (error && !/different from the old password/i.test(error.message || "")) {
+        await sair();
+        throw new Error("Conta confirmada, mas a senha não foi gravada. Para entrar, use \"Esqueci a senha\".");
+      }
+    }
     await carregaPerfil();
-    if (password) await api().auth.updateUser({ password }).catch(() => {});
     if (username && perfil && perfil.username !== username) {
       const { error } = await api().rpc("set_username", { p_username: username });
       if (error) return;

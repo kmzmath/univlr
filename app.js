@@ -29346,6 +29346,10 @@ function Shell(content, options = {}) {
     key: section,
     order: navItems.map(([key]) => key),
   });
+  const menu = navItems.map(([key, label]) => `<a class="nav-link ${secaoDoMenu(section) === key ? "active" : ""}"${secaoDoMenu(section) === key ? ` aria-current="page"` : ""} href="#/${key}">${label}</a>`);
+  // Votacao 2026 logo depois de Inicial: no celular o fim do menu fica fora da
+  // tela. Sai no fim de janeiro de 2027, aqui e em cartas/index.html.
+  menu.splice(1, 0, `<a class="nav-link" href="/votacao/">Votação</a>`);
   app.innerHTML = `
     <div class="app-shell">
       <header class="topbar">
@@ -29356,7 +29360,7 @@ function Shell(content, options = {}) {
             <span class="sr-only">${SITE_NAME}</span>
           </a>
           <nav class="nav" aria-label="Navegação principal">
-            ${navItems.map(([key, label]) => `<a class="nav-link ${secaoDoMenu(section) === key ? "active" : ""}"${secaoDoMenu(section) === key ? ` aria-current="page"` : ""} href="#/${key}">${label}</a>`).join("")}
+            ${menu.join("")}
             <a class="nav-link" href="/cartas/">Cartinhas</a>
             <span class="nav-indicator" aria-hidden="true"></span>
           </nav>

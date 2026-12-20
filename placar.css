@@ -40,10 +40,12 @@ body {
    numa linha a 1440px. Com 460px faltavam 21px e Cartinhas descia. Dez desde
    Mapas (11/11/2026): mais 40px, pelo mesmo motivo. Estatisticas no lugar de
    Mapas (11/11/2026): o item e 34px mais largo e sobravam 19, entao o vao do
-   menu cai de 16 para 12 e a busca fica nos 380px. */
+   menu cai de 16 para 12 e a busca fica nos 380px. Com Votacao (19/12/2026,
+   ate o fim de janeiro) faltam 80 a 1440px: a busca encolhe ate 300 e volta
+   aos 380 a partir de 1520. */
 @media (min-width: 1181px) {
   .topbar-inner {
-    grid-template-columns: auto minmax(0, 1fr) minmax(300px, 380px) auto;
+    grid-template-columns: auto minmax(0, 1fr) clamp(300px, 100vw - 1140px, 380px) auto;
   }
 
   .topbar-inner .nav {

@@ -1,0 +1,184 @@
+/* Votacao 2026. Topo, rodape, fundo, tokens e conta vem das folhas do site
+   (/styles.css e /placar.css); aqui fica so o que e desta pagina. */
+
+:where(.vt) button { font: inherit; color: inherit; }
+.vt h2:focus { outline: none; }
+
+/* No site quem marca a aba e o indicador animado pelo app.js, que nao roda aqui. */
+.nav-link.active { position: relative; }
+.nav-link.active::after { content: ""; position: absolute; inset: auto 0 0; height: 2px; background: var(--brand); }
+
+/* Sem busca: o topo tem logo, menu e conta. */
+@media (min-width: 1080px) { .topbar-inner { grid-template-columns: auto minmax(0, 1fr) auto; } }
+@media (max-width: 760px) {
+  .topbar { top: calc((var(--topo-logo) + var(--topo-vao) * 2) * -1); }
+  .topbar-inner { grid-template-rows: var(--topo-logo) auto; }
+}
+
+/* ---- topo da pagina ---- */
+.vt { width: 100%; max-width: 1294px; margin: 0 auto; }
+.vt-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; margin-bottom: 12px; padding: 12px 14px; background: var(--surface); }
+.vt-topo h1 { margin: 0; font: 600 32px/1 var(--font-display); text-transform: none; letter-spacing: 0; color: var(--ink); }
+.vt-prazo { margin: 5px 0 0; color: var(--muted); font-size: 13px; }
+.vt-prazo b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.vt-listas { display: flex; }
+.vt-listas button { min-width: 168px; min-height: 44px; padding: 0 24px; border: 0; background: var(--surface-2); color: var(--muted); cursor: pointer; font: 600 18px/1 "Oswald", var(--font-display); }
+.vt-listas button:first-child { clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
+.vt-listas button:last-child { margin-left: -13px; clip-path: polygon(16px 0, 100% 0, 100% 100%, 0 100%); }
+.vt-listas button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.vt-listas span { margin-left: 6px; font-size: 14px; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* ---- os votos dados: so o que ja foi revelado, sempre com a categoria em cima ---- */
+.vt-votos { --lean: 16px; display: flex; height: 138px; margin-bottom: 12px; }
+.vt-fatia { position: relative; display: grid; grid-template-rows: 36px minmax(0, 1fr) auto; flex: 0 0 calc(100% / var(--q)); min-width: 0; padding: 0; overflow: hidden; border: 0; background: var(--placa-campo, var(--surface-2)); color: var(--placa-campo-tinta, var(--ink)); cursor: pointer; text-align: center; clip-path: polygon(calc(var(--lean) / 2 + 1px) 0, calc(100% + var(--lean) / 2 - 1px) 0, calc(100% - var(--lean) / 2 - 1px) 100%, calc(1px - var(--lean) / 2) 100%); }
+.vt-fatia:first-child { clip-path: polygon(0 0, calc(100% + var(--lean) / 2 - 1px) 0, calc(100% - var(--lean) / 2 - 1px) 100%, 0 100%); }
+.vt-fatia em { display: grid; place-content: center; padding: 0 6px 0 14px; background: var(--placa-peca, var(--surface)); color: var(--placa-tinta, var(--ink)); font: 600 13px/1.15 "Oswald", var(--font-display); font-style: normal; }
+.vt-fatia:first-child em { padding-left: 6px; }
+.vt-fatia .vt-arte { margin-top: 4px; }
+.vt-fatia .vt-arte img, .vt-fatia .vt-arte .vt-sombra { bottom: -4%; height: 100%; filter: none; }
+.vt-fatia strong { position: relative; padding: 2px 14px 7px 4px; background: var(--placa-campo, transparent); font: 600 15px/1.15 "Oswald", var(--font-display); overflow-wrap: anywhere; }
+.vt-fatia.vazia strong { grid-row: 2 / 4; align-self: center; color: var(--brand-text); font: 600 14px/1.2 var(--font-text); }
+.vt-fatia.vao { visibility: hidden; }
+.vt-fatia:hover { filter: brightness(1.12); }
+
+/* ---- a porta: fechada com o simbolo do site, abre na emenda e mostra a categoria ---- */
+.vt-porta { position: relative; height: clamp(320px, 56vh, 560px); overflow: hidden; background: var(--surface); cursor: pointer; }
+.vt-anuncio { position: absolute; inset: 0; background: var(--brand); display: grid; place-content: center; justify-items: center; gap: 14px; padding: 0 24px; color: var(--on-brand); text-align: center; }
+/* Fechada, o vermelho de baixo vazaria como um fio na borda. */
+.vt-porta:not(.aberta) .vt-anuncio { visibility: hidden; }
+.vt-anuncio img { width: 72px; height: 72px; object-fit: contain; filter: brightness(0); }
+.vt-anuncio h2 { margin: 0; font: 600 clamp(46px, 9vw, 124px)/1 var(--font-display); text-transform: none; letter-spacing: 0; color: inherit; }
+.vt-anuncio p { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.35; }
+.vt-folha { position: absolute; inset: -2px; background: var(--surface-2) url("/assets/logo_univlr.png") center 36% / auto 34% no-repeat; clip-path: polygon(0 0, 57% 0, 43% 100%, 0 100%); transition: transform .42s cubic-bezier(.7, 0, .2, 1); }
+.vt-folha + .vt-folha { background-color: var(--surface); clip-path: polygon(56.9% 0, 100% 0, 100% 100%, 42.9% 100%); }
+.vt-lacre { position: absolute; inset: 60% 0 auto; display: grid; justify-items: center; gap: 18px; transition: opacity .14s; }
+.vt-lacre p { margin: 0; color: var(--ink); font: 600 30px/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.vt-lacre .vt-botao { min-height: 48px; padding: 0 32px; font-size: 16px; }
+html[data-tema="claro"] .vt-folha { background-image: url("/assets/logo_univlr_claro.png"); }
+.vt-porta.aberta .vt-folha { transform: translateX(-60%); }
+.vt-porta.aberta .vt-folha + .vt-folha { transform: translateX(60%); }
+.vt-porta.aberta .vt-lacre { opacity: 0; pointer-events: none; }
+@keyframes sobe { from { transform: translateY(16px); opacity: 0; } }
+.vt-grade.nova .vt-peca { animation: sobe .24s ease-out both; animation-delay: calc(var(--k) * 14ms); }
+
+/* ---- a pergunta da vez: fica presa no topo enquanto a lista rola ---- */
+.vt-cat-topo { position: sticky; z-index: 10; top: var(--vt-fixo, 57px); display: flex; align-items: center; gap: 4px 12px; margin-bottom: 8px; padding: 10px 14px; background: var(--surface); }
+.vt-cat-topo img { width: 26px; height: 26px; object-fit: contain; }
+.vt-cat-topo h2 { margin: 0; font: 600 32px/1.05 var(--font-display); text-transform: none; letter-spacing: 0; color: var(--ink); }
+.vt-cat-topo p { margin: 0; color: var(--muted); font-size: 13px; }
+.vt-passo { color: var(--muted); font: 600 20px/1 var(--font-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.vt-anda { display: flex; gap: 4px; margin-left: auto; }
+.vt-botao { min-height: 40px; padding: 0 16px; border: 0; background: var(--surface-2); color: var(--ink); cursor: pointer; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.vt-botao:hover { background: var(--surface-menu); }
+.vt-botao:disabled { color: #5b5e69; cursor: default; }
+.vt-botao.forte { background: var(--brand); color: var(--on-brand); }
+.vt-botao.forte:hover { filter: brightness(1.1); }
+
+/* ---- a peca do candidato ---- */
+.vt-grade { display: grid; grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 8px; }
+.vt-peca { container-type: inline-size; position: relative; isolation: isolate; display: grid; grid-template-rows: minmax(0, 1fr) auto; width: 100%; aspect-ratio: 1 / 1.14; padding: 0; overflow: hidden; border: 0; background: var(--placa-peca, var(--surface)); color: var(--placa-tinta, var(--ink)); cursor: pointer; text-align: left; outline-offset: 2px; }
+.vt-campo { position: absolute; z-index: -1; inset: -2px; background: var(--placa-campo, var(--surface-2)); clip-path: polygon(0 0, 94% 0, 58% 100%, 0 100%); transition: background-color .22s; }
+.vt-campo i { position: absolute; top: -18%; left: -34%; width: 140%; aspect-ratio: 1; opacity: .18; background: var(--placa-logo, none) center / contain no-repeat; }
+.vt-arte { position: relative; min-height: 0; overflow: hidden; }
+.vt-arte img { position: absolute; bottom: -7%; left: 50%; width: auto; max-width: none; height: 103%; aspect-ratio: 1; object-fit: contain; object-position: center bottom; transform: translateX(-50%); filter: drop-shadow(4px 0 0 var(--placa-campo)); transition: filter .22s; }
+.vt-arte .vt-sombra { position: absolute; bottom: -9%; left: 50%; height: 98%; aspect-ratio: 1; transform: translateX(-50%); background: var(--placa-silhueta); -webkit-mask: url("/assets/user-silhouette.png") center bottom / contain no-repeat; mask: url("/assets/user-silhouette.png") center bottom / contain no-repeat; }
+.vt-arte img.vt-logo { --b: var(--placa-campo-tinta); bottom: 7%; width: 80%; height: 84%; aspect-ratio: auto; object-position: center; filter: drop-shadow(1.5px 0 0 var(--b)) drop-shadow(-1.5px 0 0 var(--b)) drop-shadow(0 1.5px 0 var(--b)) drop-shadow(0 -1.5px 0 var(--b)) drop-shadow(4px 0 0 var(--placa-campo)); }
+.vt-txt { position: relative; display: grid; gap: 1px; min-width: 0; padding: 5px 9px 7px; background: var(--placa-peca); transition: background-color .22s; }
+.vt-txt em { font: 500 13px/1.2 "Oswald", var(--font-display); font-style: normal; }
+.vt-txt strong { font: 600 clamp(14px, 11.5cqw, 23px)/1.14 "Oswald", var(--font-display); overflow-wrap: anywhere; }
+.vt-txt small { font-size: 12px; line-height: 1.2; overflow-wrap: anywhere; }
+.vt-seu { position: absolute; z-index: 2; top: 0; right: 0; padding: 4px 8px 4px 16px; background: #f5f1f2; color: #040306; clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%); font: 600 13px/1.2 "Oswald", var(--font-display); }
+.vt-grade.votada .vt-peca[aria-pressed="false"]:not(:hover, :focus-visible) { --placa-campo: #20232e !important; --placa-peca: #171a23 !important; --placa-tinta: #a3a5af !important; --placa-silhueta: #3a3e4b !important; --placa-campo-tinta: #20232e !important; }
+.vt-grade.votada .vt-peca[aria-pressed="false"]:not(:hover, :focus-visible) .vt-arte img { filter: grayscale(1) brightness(.55); }
+.vt-grade.votada .vt-peca[aria-pressed="false"]:not(:hover, :focus-visible) .vt-campo i { filter: grayscale(1); opacity: .1; }
+
+/* ---- a cedula: um retangulo fechado, que cabe num print ---- */
+.vt-poster { display: grid; grid-template-columns: repeat(60, minmax(0, 1fr)); grid-template-rows: 190px 190px 158px; gap: 6px; }
+.vt-poster .vt-peca { grid-column: span 12; height: 100%; aspect-ratio: auto; }
+.vt-poster .vt-peca:nth-child(1) { grid-column: span 24; grid-row: span 2; }
+.vt-poster .vt-peca:nth-child(n + 8) { grid-column: span 20; }
+.vt-poster.inclusivo { grid-template-rows: 230px 230px; }
+.vt-poster.inclusivo .vt-peca:nth-child(6) { grid-column: 49 / 61; grid-row: 1 / 3; }
+.vt-poster .vt-peca:nth-child(1) .vt-txt { padding: 8px 16px 12px; }
+.vt-poster .vt-peca:nth-child(1) em { font-size: 18px; }
+.vt-poster .vt-peca:nth-child(1) strong { font-size: clamp(30px, 10cqw, 50px); }
+.vt-poster .vt-peca:nth-child(1) small { font-size: 14px; }
+.vt-poster .vt-seu { opacity: 0; background: #040306; color: #f5f1f2; }
+.vt-poster.mudar .vt-seu, .vt-poster .vt-peca:is(:hover, :focus-visible) .vt-seu { opacity: 1; }
+/* Empate no resultado: os dois no mesmo quadrado. */
+.vt-par { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); min-height: 0; }
+.vt-parte { position: static; }
+.vt-parte p { color: var(--ink); font-size: 15px; }
+.vt-nulo[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* ---- conferir e enviar: as duas cedulas lado a lado, com as mesmas fileiras ---- */
+.vt-duas { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px 20px; align-items: start; }
+.vt-duas .vt-poster.misto, .vt-duas .vt-poster.inclusivo { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: 196px; grid-auto-rows: 140px; }
+.vt-duas .vt-poster .vt-peca:nth-child(n) { grid-column: span 2; grid-row: auto; }
+.vt-duas .vt-poster.inclusivo .vt-peca:nth-child(n) { grid-column: span 3; grid-row: auto; }
+.vt-duas .vt-poster .vt-peca:nth-child(1):nth-child(1), .vt-duas .vt-poster.inclusivo .vt-peca:is(:nth-child(1), :nth-child(6)):nth-child(n) { grid-column: span 6; }
+.vt-envio { position: sticky; z-index: 10; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; margin-top: 12px; padding: 12px 14px; background: var(--surface-menu); }
+.vt-envio p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.35; }
+.vt-envio b { color: var(--ink); font-weight: 600; }
+.vt-envio.ok b { color: var(--win); }
+.vt-envio b.ruim { color: var(--brand-text); }
+.vt-lacre p.menor { padding: 0 16px; font: 600 18px/1.3 var(--font-text); text-align: center; }
+.vt-falha { margin: 0; padding: 24px 14px; color: var(--muted); }
+.vt-envio .vt-botao { min-height: 48px; padding: 0 28px; font-size: 16px; }
+/* Ate aqui a engrenagem do tema (.vp-ajustes) para em cima da barra, e nao ao lado. */
+@media (max-width: 1440px) { .vt-envio { padding-right: 80px; } }
+@media (min-width: 761px) {
+  .vt-duas .vt-poster .vt-peca:nth-child(1) { grid-template: minmax(0, 1fr) / 56% 44%; }
+  .vt-duas .vt-poster .vt-peca:nth-child(1) .vt-campo { clip-path: polygon(0 0, 62% 0, 50% 100%, 0 100%); }
+  .vt-duas .vt-poster .vt-peca:nth-child(1) .vt-txt { align-content: end; background: none; text-align: right; }
+  /* --l = letras da maior palavra do nome: ela cabe na coluna sem quebrar no meio. */
+  .vt-duas .vt-poster .vt-peca:nth-child(1) strong { font-size: clamp(16px, (44cqw - 32px) / (var(--l) * .54), min(8cqw, 50px)); }
+}
+
+/* ---- movimento: o voto voa para o topo, e no fim os votos crescem ate virar a cedula ---- */
+/* O topo do site fica por cima do que se move embaixo dele. */
+.topbar { view-transition-name: topo; }
+.vt-palco { view-transition-name: palco; }
+@keyframes entra { from { transform: translateX(18px); opacity: 0; } }
+@keyframes some { to { opacity: 0; } }
+/* O clique passa pela animacao em vez de se perder nela. */
+::view-transition { pointer-events: none; }
+/* A peca nova ja entra inteira por cima da antiga: as duas meio apagadas duplicavam o texto. */
+::view-transition-old(*), ::view-transition-new(*) { height: 100%; object-fit: cover; object-position: top; mix-blend-mode: normal; }
+::view-transition-old(*) { animation: some .12s ease-out both; }
+::view-transition-new(*) { animation: none; }
+::view-transition-old(topo) { display: none; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
+::view-transition-group(*) { animation-duration: .32s; animation-timing-function: cubic-bezier(.2, .7, .2, 1); }
+::view-transition-old(palco) { animation: some .16s ease-out both; }
+::view-transition-new(palco) { animation: entra .22s ease-out both; }
+html.vira::view-transition-group(*) { animation-duration: .6s; }
+::view-transition-old(palco), ::view-transition-new(palco) { height: auto; }
+::view-transition-old(titulo), ::view-transition-new(titulo) { object-fit: contain; object-position: left; }
+
+@media (max-width: 1180px) { .vt-grade { --n: min(var(--m), 7) !important; } .vt-grade.n10 { --n: 7 !important; } .vt-grade.n8 { --n: 5 !important; } }
+@media (max-width: 940px) { .vt-duas { grid-template-columns: minmax(0, 1fr); } .vt-grade, .vt-grade.n10, .vt-grade.n8 { --n: 5 !important; } }
+@media (max-width: 760px) {
+  .vt-topo { padding: 12px; } .vt-topo h1 { font-size: 28px; }
+  .vt-listas { width: 100%; } .vt-listas button { flex: 1; min-width: 0; padding: 0 12px; font-size: 16px; }
+  .vt-votos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; height: auto; }
+  .vt-fatia, .vt-fatia:first-child { grid-template-rows: auto auto; clip-path: none; }
+  .vt-fatia em, .vt-fatia:first-child em { padding: 2px 3px 3px; font-size: 11px; }
+  .vt-fatia .vt-arte { display: none; }
+  .vt-fatia strong { padding: 2px 3px 4px; font-size: 14px; }
+  .vt-fatia.vazia strong { grid-row: auto; font-size: 13px; }
+  .vt-porta { height: clamp(300px, 46vh, 400px); } .vt-anuncio img { width: 52px; height: 52px; } .vt-anuncio p { font-size: 15px; }
+  .vt-grade, .vt-grade.n10, .vt-grade.n8 { --n: 3 !important; gap: 6px; }
+  .vt-txt { padding: 4px 7px 6px; } .vt-txt small { font-size: 11px; } .vt-txt em { font-size: 12px; }
+  .vt-seu { padding: 3px 6px 3px 13px; font-size: 12px; }
+  .vt-cat-topo { flex-wrap: wrap; padding: 8px 12px; } .vt-cat-topo:not(.vt-parte) h2 { width: 100%; } .vt-cat-topo:not(.vt-parte):has(> img) h2 { width: calc(100% - 34px); } .vt-cat-topo h2 { font-size: 26px; } .vt-cat-topo img { width: 22px; height: 22px; } .vt-cat-topo:not(.vt-parte) p { width: 100%; }
+  .vt-passo { font-size: 18px; }
+  .vt-poster, .vt-poster.inclusivo { grid-template-columns: repeat(30, minmax(0, 1fr)); grid-template-rows: 236px; grid-auto-rows: 124px; }
+  .vt-poster .vt-peca, .vt-poster .vt-peca:nth-child(n + 8) { grid-column: span 10; }
+  .vt-poster .vt-peca:nth-child(1) { grid-column: span 30; grid-row: auto; }
+  .vt-poster.inclusivo .vt-peca { grid-column: span 15; }
+  .vt-poster.inclusivo .vt-peca:is(:nth-child(1), :nth-child(6)) { grid-column: span 30; grid-row: auto; }
+  .vt-poster .vt-peca:not(:nth-child(1)) small { display: none; }
+  .vt-duas .vt-poster.misto, .vt-duas .vt-poster.inclusivo { grid-template-rows: 236px; grid-auto-rows: 124px; }
+  .vt-envio { flex-wrap: wrap; padding: 10px 80px 10px 12px; } .vt-envio p { flex: 1 1 100%; font-size: 14px; } .vt-envio .vt-botao { padding: 0 16px; font-size: 15px; }
+}

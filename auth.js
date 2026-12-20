@@ -69,6 +69,9 @@
   let overlay = null;
   let ultimoFoco = null;
   let naoLidas = 0;
+  // O cadastro que espera o codigo do e-mail. "Trocar e-mail" volta ao
+  // formulario com estes dados (menos a senha) ja escritos.
+  let pendente = null;
 
   // ------------------------------------------------------------- cabecalho
 
@@ -252,19 +255,32 @@
     cadastrar: () => `
       <h2>Criar conta</h2>
       <form data-vista="cadastrar">
-        ${campo("username", "Nome de usuário", "text", 'required minlength="3" maxlength="20" autocomplete="username" pattern="[A-Za-z0-9_]{3,20}"')}
+        ${campo("username", "Nome de usuário", "text", `required minlength="3" maxlength="20" autocomplete="username" pattern="[A-Za-z0-9_]{3,20}" value="${esc(pendente?.username || "")}"`)}
         <p class="auth-dica" data-dica-username>3 a 20 caracteres: letras, números e _</p>
-        ${campo("email", "E-mail", "email", 'autocomplete="email" required')}
+        ${campo("email", "E-mail", "email", `autocomplete="email" required value="${esc(pendente?.email || "")}"`)}
         ${campo("senha", "Senha", "password", 'autocomplete="new-password" required minlength="8"')}
         <p class="auth-dica">Pelo menos 8 caracteres.</p>
         <p class="auth-erro" role="alert" hidden></p>
         <button type="submit" class="auth-principal">Criar conta</button>
       </form>
-      <p class="auth-legal">Guardamos só seu e-mail e o que você escrever aqui.
+      <p class="auth-legal">Guardamos só seu e-mail e o que você escrever ou votar aqui.
       A senha fica com o provedor de autenticação, nunca com o site. Você pode
       apagar a conta e tudo que publicou a qualquer momento, em Sua conta.</p>
       <div class="auth-rodape">
         <button type="button" class="cmt-link" data-ir="entrar">Já tenho conta</button>
+      </div>`,
+
+    codigo: () => `
+      <h2>Digite o código</h2>
+      <p class="auth-dica">Enviamos para <strong>${esc(pendente?.email || "")}</strong>. Se não chegar, veja no spam.</p>
+      <form data-vista="codigo">
+        ${campo("codigo", "Código", "text", 'inputmode="numeric" autocomplete="one-time-code" required maxlength="12"')}
+        <p class="auth-erro" role="alert" hidden></p>
+        <button type="submit" class="auth-principal">Confirmar</button>
+      </form>
+      <div class="auth-rodape">
+        <button type="button" class="cmt-link" data-reenviar="1">Reenviar código</button>
+        <button type="button" class="cmt-link" data-ir="cadastrar">Trocar e-mail</button>
       </div>`,
 
     esqueci: () =>
@@ -422,6 +438,19 @@
         return;
       }
 
+      const reenviar = ev.target.closest("[data-reenviar]");
+      if (reenviar) {
+        reenviar.disabled = true;
+        try {
+          await window.Community.reenviarCodigo(pendente.email);
+          reenviar.textContent = "Código reenviado";
+        } catch (e) {
+          reenviar.disabled = false;
+          erro(corpo, window.Community.mensagemDeErro(e));
+        }
+        return;
+      }
+
       if (ev.target.closest("[data-sair]")) {
         await window.Community.sair();
         fecha();
@@ -475,7 +504,17 @@
       botao.disabled = true;
       try {
         if (form.dataset.vista === "entrar") {
-          await window.Community.entrar({ email: dados.email, password: dados.senha });
+          try {
+            await window.Community.entrar({ email: dados.email, password: dados.senha });
+          } catch (e) {
+            // Senha certa, e-mail nunca confirmado: volta para o codigo. O
+            // reenvio pode cair no limite de um por minuto, e ai vale o ultimo.
+            if (!/not confirmed/i.test(e.message || "")) throw e;
+            pendente = { email: dados.email, password: dados.senha };
+            await window.Community.reenviarCodigo(dados.email).catch(() => {});
+            pinta("codigo");
+            return;
+          }
           fecha();
         } else if (form.dataset.vista === "cadastrar") {
           if (!(await window.Community.usernameLivre(dados.username)))
@@ -486,13 +525,22 @@
             password: dados.senha,
           });
           // Sem sessao aqui significa que "Confirm email" esta ligado no
-          // painel: a conta existe, mas so vale depois do link do e-mail.
+          // painel: a conta existe, mas so vale depois do codigo do e-mail.
           if (!r.session) {
-            corpo.innerHTML = `<h2>Confirme o e-mail</h2>
-              <p class="auth-dica">Enviamos um link para <strong>${esc(dados.email)}</strong>.
-              Abra o link para ativar a conta.</p>`;
+            pendente = { email: dados.email, username: dados.username, password: dados.senha };
+            pinta("codigo");
             return;
           }
+          fecha();
+        } else if (form.dataset.vista === "codigo") {
+          try {
+            await window.Community.confirmarCodigo({ ...pendente, codigo: String(dados.codigo).replace(/\D/g, "") });
+          } catch (e) {
+            // A traducao comum desta mensagem fala do link de recuperar senha.
+            if (/expired or is invalid/i.test(e.message || "")) throw new Error("Código errado ou vencido. Confira ou peça outro.");
+            throw e;
+          }
+          pendente = null;
           fecha();
         } else if (form.dataset.vista === "esqueci") {
           await window.Community.pedirRedefinicao(dados.email);
@@ -576,7 +624,8 @@
   }
 
   function agendaConvite() {
-    if (!convitePendente()) return;
+    // Na votacao a conta ja e pedida no "Começar", e a janela cortaria a revelacao.
+    if (window.UNIVLR_SEM_CONVITE || !convitePendente()) return;
     setTimeout(() => {
       // Aba aberta em segundo plano: esperar o primeiro olhar em vez de gastar
       // o convite numa tela que ninguem esta vendo.

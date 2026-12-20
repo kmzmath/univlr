@@ -4,7 +4,10 @@
 // window.__FAKE_SUPABASE__ antes, com os dados iniciais:
 //   { usuarios: [{ id, email, senha, username, role }], threads: [{ id, kind, subject }],
 //     comentarios: [{ id, thread, autor, body, parent, minutosAtras }], atraso: [min, max],
-//     topicos: [{ id, autor, title, body, minutosAtras, apagado }] }
+//     topicos: [{ id, autor, title, body, minutosAtras, apagado }],
+//     votacao: { fecha, categorias: { "misto-duelista": ["id", ...] }, votos: { "<usuario>": {...} } },
+//     logado: "<usuario>"  (a pagina ja abre com a conta),
+//     confirmaEmail: true  (cadastro pede o codigo 123456, como o painel com "Confirm email") }
 // As threads livres (`topicos`) seguem as regras do 0008_threads_livres.sql,
 // com as mesmas mensagens de erro: o falso e o banco dos testes de tela.
 // Cada resposta demora um tempo sorteado dentro de `atraso`, para as respostas
@@ -20,9 +23,9 @@
   const novoId = () => `00000000-0000-4000-8000-${String(++seq).padStart(12, "0")}`;
 
   const db = {
-    profiles: (cfg.usuarios || []).map((u) => ({
+    profiles: (cfg.usuarios || []).filter((u) => !u.pendente).map((u) => ({
       id: u.id, username: u.username, bio: null, role: u.role || "user", created_at: "2026-09-01T12:00:00Z",
-      banned_until: null, fav_team: null, fav_player: null,
+      banned_until: u.banida || null, fav_team: null, fav_player: null,
     })),
     threads: (cfg.threads || []).map((t) => ({ id: t.id, subject_kind: t.kind, subject_id: t.subject, created_at: agora() })),
     comments: (cfg.comentarios || []).map((c) => ({
@@ -39,6 +42,9 @@
     }),
     notifications: [],
     reports: [],
+    votacao: cfg.votacao ? [{ fecha: cfg.votacao.fecha }] : [],
+    votos: Object.entries(cfg.votacao?.votos || {}).flatMap(([user_id, v]) =>
+      Object.entries(v).map(([categoria, opcao]) => ({ user_id, categoria, opcao }))),
   };
   // Cada topico semeado ganha a sua thread de conversa, como o create_topic faz.
   db.topics.forEach((t) => db.threads.push({ id: novoId(), subject_kind: "topic", subject_id: t.id, created_at: t.created_at }));
@@ -174,7 +180,8 @@
       }
       if (this.idInvalido) return { data: null, error: { message: "invalid input syntax for type uuid", code: "22P02" } };
       let linhas = this.linhas();
-      if (this.tabela === "comment_votes") linhas = linhas.filter((v) => v.user_id === uid);
+      if (this.tabela === "comment_votes" || this.tabela === "votos") linhas = linhas.filter((v) => v.user_id === uid);
+      if (window.__FAKE_FALHA__?.(this.tabela)) return { data: null, error: { message: "TypeError: Failed to fetch" } };
       if (this.tabela === "comments") linhas = linhas.map(comAutor);
       if (this.tabela === "topics") linhas = linhas.map(topicoComAutor);
       if (this.tabela === "notifications") linhas = linhas.map(avisoComThread);
@@ -278,6 +285,23 @@
     username_available({ candidate }) {
       return !db.profiles.some((p) => p.username.toLowerCase() === String(candidate).toLowerCase());
     },
+    set_username({ p_username }) {
+      db.profiles.find((p) => p.id === sessao.user.id).username = p_username;
+    },
+    // 0016, com as mesmas mensagens.
+    enviar_votos({ p_votos }) {
+      const uid = sessao?.user.id;
+      const recusa = (message) => { throw { message, code: "P0001" }; };
+      if (window.__FAKE_FALHA__?.("enviar_votos")) throw { message: "TypeError: Failed to fetch" };
+      if (!uid) recusa("nao autenticado");
+      const ate = db.profiles.find((p) => p.id === uid)?.banned_until;
+      if (ate && new Date(ate) > new Date()) recusa("conta suspensa");
+      if (Date.now() >= Date.parse(db.votacao[0].fecha)) recusa("votacao encerrada");
+      const cats = cfg.votacao.categorias;
+      if (Object.keys(cats).some((c) => !(c in p_votos))) recusa("faltam categorias");
+      if (Object.entries(p_votos).some(([c, o]) => o !== "nulo" && !cats[c]?.includes(o))) recusa("opcao invalida");
+      db.votos = db.votos.filter((v) => v.user_id !== uid).concat(Object.entries(p_votos).map(([categoria, opcao]) => ({ user_id: uid, categoria, opcao })));
+    },
   };
 
   function sessaoDe(u) {
@@ -320,7 +344,11 @@
         auth: {
           async exchangeCodeForSession() { return { error: null }; },
           async setSession() { return { error: null }; },
-          async getSession() { await espera(); return { data: { session: sessao } }; },
+          async getSession() {
+            await espera();
+            sessao ||= cfg.logado ? sessaoDe(usuarios.find((u) => u.id === cfg.logado)) : null;
+            return { data: { session: sessao } };
+          },
           onAuthStateChange(fn) {
             ouvintes.add(fn);
             setTimeout(() => fn("INITIAL_SESSION", sessao), 0);
@@ -330,14 +358,45 @@
             await espera();
             const u = usuarios.find((x) => x.email === email && x.senha === password);
             if (!u) return { data: null, error: { message: "Invalid login credentials" } };
+            if (u.pendente) return { data: null, error: { message: "Email not confirmed" } };
             sessao = sessaoDe(u);
             avisa("SIGNED_IN");
             return { data: { session: sessao }, error: null };
           },
           async signOut() { sessao = null; avisa("SIGNED_OUT"); return { error: null }; },
-          async signUp() { return { data: null, error: { message: "cadastro desligado no teste" } }; },
+          async signUp({ email, password, options }) {
+            await espera();
+            if (!cfg.confirmaEmail) return { data: null, error: { message: "cadastro desligado no teste" } };
+            // O Supabase nao diz que o e-mail ja existe (devolve usuario sem
+            // identidades), e nao muda nada de uma tentativa sem confirmar.
+            const ja = usuarios.find((x) => x.email === email);
+            if (ja) return { data: { session: null, user: { email, identities: ja.pendente ? [{ id: ja.id }] : [] } }, error: null };
+            const u = { id: novoId(), email, senha: password, username: options.data.username, pendente: true };
+            usuarios.push(u);
+            return { data: { session: null, user: { id: u.id, email, identities: [{ id: u.id }] } }, error: null };
+          },
+          async resend({ email }) {
+            await espera();
+            anota(`resend ${email}`);
+            return { error: null };
+          },
+          async verifyOtp({ email, token }) {
+            await espera();
+            const u = usuarios.find((x) => x.email === email && x.pendente);
+            if (!u || token !== "123456") return { data: null, error: { message: "Token has expired or is invalid" } };
+            u.pendente = false;
+            db.profiles.push({ id: u.id, username: u.username, bio: null, role: "user", created_at: agora(), banned_until: null, fav_team: null, fav_player: null });
+            sessao = sessaoDe(u);
+            avisa("SIGNED_IN");
+            return { data: { session: sessao }, error: null };
+          },
           async resetPasswordForEmail() { return { error: null }; },
-          async updateUser() { return { error: null }; },
+          async updateUser({ password }) {
+            const u = usuarios.find((x) => x.id === sessao?.user.id);
+            if (u && u.senha === password) return { error: { message: "New password should be different from the old password." } };
+            if (u) u.senha = password;
+            return { error: null };
+          },
           // So o teste chama: simula a renovacao do token, que dispara o aviso
           // sem a conta mudar.
           __renova() { avisa("TOKEN_REFRESHED"); },

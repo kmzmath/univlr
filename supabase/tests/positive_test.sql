@@ -416,7 +416,94 @@ begin
 end;
 $conta$;
 
+-- ------------------------------------------------------------------ votacao
+-- Votacao dos melhores de 2026 (0016) e cadastro com codigo (0015).
+
+insert into auth.users (id, instance_id, aud, role, email, encrypted_password,
+                        email_confirmed_at, created_at, updated_at, raw_user_meta_data)
+values
+  ('a1600000-0000-4000-8000-000000000001', '00000000-0000-0000-0000-000000000000',
+   'authenticated', 'authenticated', 'vota_a@teste.univlr', '', now(), now(), now(), '{"username":"vota_a"}'),
+  ('a1600000-0000-4000-8000-000000000004', '00000000-0000-0000-0000-000000000000',
+   'authenticated', 'authenticated', 'vota_novo@teste.univlr', '', null, now(), now(), '{"username":"vota_novo"}'),
+  ('a1600000-0000-4000-8000-000000000005', '00000000-0000-0000-0000-000000000000',
+   'authenticated', 'authenticated', 'vota_ja@teste.univlr', '', null, now(), now(), '{"username":"VOTA_NOVO"}');
+update public.votacao set fecha = now() + interval '1 day';
+
+do $votacao$
+declare
+  a    uuid := 'a1600000-0000-4000-8000-000000000001';
+  novo uuid := 'a1600000-0000-4000-8000-000000000004';
+  ja   uuid := 'a1600000-0000-4000-8000-000000000005';
+  cheia jsonb; nome text; n int; t text; total int;
+begin
+  select jsonb_object_agg(categoria, 'nulo'), count(*) into cheia, total from public.votacao_opcoes where opcao = 'nulo';
+  insert into _p (caso, esperado, obtido) values ('a votacao tem 16 categorias', '16', total::text);
+  select opcao into nome from public.votacao_opcoes where categoria = 'misto-melhor' and opcao <> 'nulo' limit 1;
+
+  perform set_config('request.jwt.claims', json_build_object('sub', a)::text, true);
+  set local role authenticated;
+  perform public.enviar_votos(cheia || jsonb_build_object('misto-melhor', nome));
+  select count(*) into n from public.votos;
+  insert into _p (caso, esperado, obtido) values ('envio completo grava e a pessoa le', '16', n::text);
+  select opcao into t from public.votos where categoria = 'misto-melhor';
+  insert into _p (caso, esperado, obtido) values ('o voto gravado e o enviado', nome, t);
+
+  perform public.enviar_votos(cheia);
+  select count(*) into n from public.votos;
+  insert into _p (caso, esperado, obtido) values ('segundo envio troca e nao soma', '16', n::text);
+  select opcao into t from public.votos where categoria = 'misto-melhor';
+  insert into _p (caso, esperado, obtido) values ('segundo envio muda o voto', 'nulo', t);
+  reset role;
+
+  perform set_config('request.jwt.claims', '{}', true);
+  set local role anon;
+  select count(*) into n from public.votacao where fecha > now();
+  reset role;
+  insert into _p (caso, esperado, obtido) values ('visitante le o prazo', '1', n::text);
+
+  -- 0015: sem confirmar o e-mail nao ha perfil, e o nome continua livre.
+  select count(*) into n from public.profiles where id in (novo, ja);
+  insert into _p (caso, esperado, obtido) values ('conta sem confirmar nao tem perfil', '0', n::text);
+  insert into _p (caso, esperado, obtido) values ('nome de conta sem confirmar esta livre', 'true', public.username_available('vota_novo')::text);
+  insert into _p (caso, esperado, obtido) values ('nome de conta confirmada esta ocupado', 'false', public.username_available('vota_a')::text);
+
+  update auth.users set email_confirmed_at = now() where id = novo;
+  select username::text into t from public.profiles where id = novo;
+  insert into _p (caso, esperado, obtido) values ('confirmar cria o perfil com o nome', 'vota_novo', t);
+  update auth.users set email_confirmed_at = now() where id = novo;
+  select count(*) into n from public.profiles where id = novo;
+  insert into _p (caso, esperado, obtido) values ('confirmar de novo nao muda nada', '1', n::text);
+
+  -- Os dois pediram "vota_novo"; o segundo a confirmar ganha um final.
+  update auth.users set email_confirmed_at = now() where id = ja;
+  select (username::text ~ '^VOTA_NOVO_[0-9a-f]{4}$')::text into t from public.profiles where id = ja;
+  insert into _p (caso, esperado, obtido) values ('nome disputado ganha um final', 'true', t);
+
+  perform set_config('request.jwt.claims', json_build_object('sub', ja)::text, true);
+  set local role authenticated;
+  perform public.set_username('vota_ja');
+  reset role;
+  select username::text into t from public.profiles where id = ja;
+  insert into _p (caso, esperado, obtido) values ('conta nova acerta o nome', 'vota_ja', t);
+  set local role authenticated;
+  begin
+    perform public.set_username('vota_ja_2');
+    t := 'passou';
+  exception when others then
+    t := case when SQLERRM like '%a cada 30 dias%' then 'so uma vez' else SQLERRM end;
+  end;
+  reset role;
+  insert into _p (caso, esperado, obtido) values ('acerta so uma vez', 'so uma vez', t);
+
+  delete from auth.users where id = a;
+  select count(*) into n from public.votos where user_id = a;
+  insert into _p (caso, esperado, obtido) values ('apagar a conta apaga os votos', '0', n::text);
+end;
+$votacao$;
+
 delete from auth.users where email in ('alice@teste.univlr', 'bruno@teste.univlr', 'carla@teste.univlr', 'davi@teste.univlr');
+delete from auth.users where email like 'vota\_%@teste.univlr';
 delete from auth.users where email in ('sai@teste.univlr', 'fica@teste.univlr');
 delete from public.threads where subject_id in ('partida-pos', 'partida-conta');
 

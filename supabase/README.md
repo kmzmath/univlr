@@ -32,6 +32,9 @@ existe e precisa passar antes de qualquer tela.
 | `migrations/0012_patch_notes_so_admin_edita.sql` | Editar patch notes exige ser admin na hora da edição (a 0011 só conferia a autoria, e quem perdesse o papel continuaria editando) |
 | `migrations/0013_fotos_do_patch_notes.sql` | Pasta pública `patch-notes` do Storage (até 5 MB, WebP, PNG e JPEG): só admin envia, lista e apaga; as fotos aparecem só em patch notes, por `[img]` |
 | `migrations/0014_limite_em_paralelo_e_suspensao.sql` | O limite de comentários e de threads passa a valer com chamadas em paralelo (trava por conta até o fim da transação), e a conta suspensa deixa de trocar bio, favoritos e nome e de editar o próprio comentário. Escrita em 23/11/2026 e aplicada no projeto em 24/11/2026 (conferido no catálogo: trava no `post_comment` e no `create_topic`, suspensão no `edit_comment`, no `set_username` e no `with check` da política da bio). A corrida em si não foi reproduzida: o PGlite dos testes tem uma conexão só |
+| `migrations/0015_cadastro_com_codigo.sql` | Cadastro confirmado por código no e-mail: confirma as contas que já existiam, o perfil só nasce quando o e-mail é confirmado (tentativa abandonada não prende nome) e o nome pode ser acertado uma vez nos 10 primeiros minutos. Aplicar **antes** de ligar "Confirm email" |
+| `migrations/0016_votacao.sql` | Votação dos melhores de 2026 (`/votacao/`): prazo, opções, votos e `enviar_votos()`. Aplicar antes de subir o front |
+| `email-redefinir-senha.html`, `email-confirmar-conta.html` | Modelos de e-mail para colar no painel |
 | `tests/rls_test.sql` | Ataques que precisam falhar |
 | `tests/positive_test.sql` | Operações legítimas que precisam passar |
 
@@ -47,15 +50,21 @@ existe e precisa passar antes de qualquer tela.
 3. **Rodar os dois testes** (`tests/rls_test.sql` e `tests/positive_test.sql`).
    Cada um devolve uma tabela e **toda linha precisa estar `ok`**. Os dois
    fazem `rollback` no fim e não deixam rastro.
+   O painel avisa de "potential issues": escolher **Run without RLS**. Com "Run
+   and enable RLS" ele acrescenta um comando depois do `rollback`, e o teste
+   termina em `relation "_r" does not exist` sem mostrar a tabela.
 
    Rodar os dois não é zelo excessivo: `rls_test` prova que o ataque falha,
    `positive_test` prova que o uso legítimo passa. Sozinho, o primeiro daria
    verde num banco com permissão quebrada por inteiro - tudo bloqueado é tudo
    "seguro". É o par que diz que a permissão está certa, não só fechada.
 
-4. **Authentication → Providers:** deixar só `Email` ligado. Desligar
-   "Confirm email" (decisão consciente: comenta sem verificar, e o rate limit
-   do `0003` é quem segura spam).
+4. **Authentication → Providers:** deixar só `Email` ligado. "Confirm email"
+   ligado, com código de 6 dígitos (desde a votação de 19/12/2026, para uma
+   pessoa não votar com várias contas). Só ligar depois da `0015`, do SMTP
+   (passo 6) e do modelo `email-confirmar-conta.html` em **Authentication →
+   Emails → Confirm sign up**. O site funciona com a opção ligada ou desligada:
+   se o e-mail parar de sair, desligar resolve na hora.
 
 5. **Authentication → URL Configuration.** O site é servido como Static Site
    no Render, em `https://univlr.onrender.com`. Preencher assim:
@@ -68,8 +77,8 @@ existe e precisa passar antes de qualquer tela.
    O `/**` importa: o retorno vai para `origin + pathname`, que pode ser `/`
    ou `/index.html`. Sem o curinga, um dos dois é recusado.
 
-6. **SMTP - só afeta "esqueci a senha".** Nada mais no site manda e-mail:
-   a verificação de cadastro está desligada por decisão de projeto.
+6. **SMTP.** Usado por "esqueci a senha" e pelo código do cadastro. Em
+   novembro de 2026 o Gmail já estava configurado e entregando.
 
    **Ligar "Enable custom SMTP" sem preencher os campos é pior que deixar
    desligado**: o SMTP customizado substitui o embutido, e com host inválido
@@ -92,7 +101,8 @@ existe e precisa passar antes de qualquer tela.
    Depois de configurar o SMTP, colar o modelo em português de
    `supabase/email-redefinir-senha.html` em **Authentication → Emails →
    Reset Password** e, se der, subir o limite de envio em **Authentication →
-   Rate Limits** (o padrão com SMTP próprio é 30 e-mails por hora).
+   Rate Limits** (o padrão com SMTP próprio é 30 e-mails por hora; com o código
+   do cadastro, deixar em 100 ou mais).
 
 7. **Anotar as duas chaves** de Settings → API:
    - `Project URL` e `anon public` → vão para o front, são públicas por design.
@@ -284,6 +294,53 @@ Marcar a denúncia como resolvida:
 update public.reports set resolved_at = now() where id = 'UUID-AQUI';
 ```
 
+## Votação
+
+A página é `/votacao/`; os candidatos estão no `votacao/cedula.json` e, iguais,
+na `0016` (`node scripts/test_votacao.js` confere). Ninguém vê a parcial pela
+API, nem admin: a apuração é aqui no painel.
+
+Quem votou, das contas mais novas para as mais antigas (é onde aparece quem
+criou várias):
+
+```sql
+select p.username, u.email, u.created_at as conta_criada, max(v.enviado_em) as enviou
+  from public.votos v
+  join public.profiles p on p.id = v.user_id
+  join auth.users u on u.id = v.user_id
+ group by p.username, u.email, u.created_at
+ order by u.created_at desc;
+```
+
+Os vencedores, sem as contas escritas em `fora`. Empate devolve mais de uma
+linha na categoria, e nulo nunca vence:
+
+```sql
+with fora (nome) as (values ('conta_falsa_1'), ('conta_falsa_2')),
+contagem as (
+  select v.categoria, v.opcao, count(*) as votos
+    from public.votos v
+    join public.profiles p on p.id = v.user_id
+   where v.opcao <> 'nulo'
+     and lower(p.username::text) not in (select lower(nome) from fora)
+   group by v.categoria, v.opcao
+)
+select categoria, opcao, votos
+  from (select *, rank() over (partition by categoria order by votos desc) as lugar from contagem) c
+ where lugar = 1
+ order by categoria, opcao;
+```
+
+Para publicar, acrescentar ao `cedula.json` a chave `vencedores`, com uma lista
+de `opcao` por categoria (`"misto-duelista": ["..."]`), e subir o `?v=` dele no
+`votacao/app.js`. A página passa a mostrar "Os escolhidos do público".
+
+Mudar o prazo (a página lê daqui):
+
+```sql
+update public.votacao set fecha = '2026-12-24 00:00:00-03';
+```
+
 ## Armadilhas descobertas (custaram tempo, ficam registradas)
 
 **1. `comments` não embute `profiles` sem desambiguar.** Pedir
@@ -303,10 +360,10 @@ Vale para qualquer tabela que ganhe FK para as duas pontas no futuro.
 faz o login falhar com *"Database error querying schema"* - o scanner do GoTrue
 é Go e não aceita nulo em campo de texto. Preencher com `''`.
 
-**3. `mailer_autoconfirm` precisa estar desligado no painel.** Enquanto
-"Confirm email" estiver ligado, `signUp` não devolve sessão e o usuário fica
-preso esperando um e-mail que, sem SMTP, não chega. Conferir em
-`GET /auth/v1/settings`.
+**3. "Confirm email" ligado muda o `signUp`.** Ele deixa de devolver sessão, e
+para um e-mail que já tem conta devolve um usuário falso, sem `identities`, em
+vez de erro. O `community-core.js` trata os dois. Para saber como está o painel:
+`mailer_autoconfirm` em `GET /auth/v1/settings` (`true` = confirmação desligada).
 
 **4. O `/auth/v1/verify` responde NO FRAGMENTO, mesmo com PKCE.** Um link de
 recuperação vencido volta como
@@ -339,10 +396,6 @@ cairia na zona morta temporal.
 **Bloqueia o lançamento:**
 - Termos de uso e política de privacidade não existem. O site passa a guardar
   e-mail e a hospedar texto de terceiros - não é opcional.
-- "Confirm email" ainda está **ligado** no painel (passo 4). Enquanto estiver,
-  quem se cadastra não recebe sessão e fica esperando um e-mail que, sem SMTP,
-  não chega. A tela já trata esse caso, mas o cadastro fica inútil.
-- SMTP do Resend não configurado - "esqueci a senha" não funciona sem ele.
 
 **Descopado por decisão do usuário (30/08/2026):**
 - Painel de moderação. Modera-se por SQL. As consultas prontas estão em

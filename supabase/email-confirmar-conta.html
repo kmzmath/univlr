@@ -1,0 +1,13 @@
+<!--
+  Modelo do e-mail de cadastro. Colar em Authentication -> Emails ->
+  Confirm sign up (campo "Message body"), com o assunto:
+
+    Seu código do UNIVLR
+
+  {{ .Token }} e o codigo. Sem link de proposito: alguns provedores abrem os
+  links do e-mail antes da pessoa, e isso gastaria o codigo.
+-->
+<h2>Seu código do UNIVLR</h2>
+<p style="font-size:32px;font-weight:700;letter-spacing:6px">{{ .Token }}</p>
+<p>Digite este código na janela em que você criou a conta. Ele vence em 1 hora.</p>
+<p>Se não foi você, ignore este e-mail.</p>

@@ -617,7 +617,165 @@ begin
 end;
 $suspensa$;
 
+-- ------------------------------------------------------------------ votacao
+-- Votacao dos melhores de 2026 (0016) e cadastro com codigo (0015).
+
+insert into auth.users (id, instance_id, aud, role, email, encrypted_password,
+                        email_confirmed_at, created_at, updated_at, raw_user_meta_data)
+values
+  ('a1600000-0000-4000-8000-000000000001', '00000000-0000-0000-0000-000000000000',
+   'authenticated', 'authenticated', 'vota_a@teste.univlr', '', now(), now(), now(), '{"username":"vota_a"}'),
+  ('a1600000-0000-4000-8000-000000000002', '00000000-0000-0000-0000-000000000000',
+   'authenticated', 'authenticated', 'vota_b@teste.univlr', '', now(), now(), now(), '{"username":"vota_b"}'),
+  ('a1600000-0000-4000-8000-000000000003', '00000000-0000-0000-0000-000000000000',
+   'authenticated', 'authenticated', 'vota_susp@teste.univlr', '', now(), now(), now(), '{"username":"vota_susp"}');
+update public.profiles set banned_until = now() + interval '1 day' where username = 'vota_susp';
+update public.votacao set fecha = now() + interval '1 day';
+
+do $votacao$
+declare
+  a    uuid := 'a1600000-0000-4000-8000-000000000001';
+  b    uuid := 'a1600000-0000-4000-8000-000000000002';
+  susp uuid := 'a1600000-0000-4000-8000-000000000003';
+  cheia jsonb;
+  de_outra text;
+  n int;
+  caso record;
+begin
+  select jsonb_object_agg(categoria, 'nulo') into cheia from public.votacao_opcoes where opcao = 'nulo';
+  -- Um duelista que nao esta entre os "velhos": opcao real, categoria errada.
+  select opcao into de_outra from public.votacao_opcoes where categoria = 'misto-duelista' and opcao <> 'nulo'
+     and opcao not in (select opcao from public.votacao_opcoes where categoria = 'misto-velho') limit 1;
+
+  perform set_config('request.jwt.claims', json_build_object('sub', a)::text, true);
+  set local role authenticated;
+
+  for caso in
+    select * from (values
+      ('voto sem uma categoria',        cheia - 'misto-flex',                                        'faltam categorias'),
+      ('voto so do misto',              (select jsonb_object_agg(key, value) from jsonb_each(cheia) where key like 'misto-%'), 'faltam categorias'),
+      ('voto em categoria inventada',   cheia || '{"misto-xyz":"nulo"}',                             'opcao invalida'),
+      ('voto em opcao inexistente',     cheia || '{"misto-flex":"ninguem"}',                         'opcao invalida'),
+      ('voto em opcao de outra lista',  cheia || jsonb_build_object('misto-velho', de_outra),        'opcao invalida'),
+      ('voto com dois nomes',           cheia || '{"misto-flex":["nulo","nulo"]}',                   'opcao invalida'),
+      ('voto que nao e objeto',         '[]'::jsonb,                                                 'votos invalidos'),
+      ('voto nulo de verdade',          null::jsonb,                                                 'votos invalidos')
+    ) x(nome, votos, motivo)
+  loop
+    begin
+      perform public.enviar_votos(caso.votos);
+      insert into _r (teste, esperado, resultado) values (caso.nome, 'bloqueado', 'FALHOU - passou');
+    exception when others then
+      insert into _r (teste, esperado, resultado) values (caso.nome, 'bloqueado',
+        case when SQLERRM like '%' || caso.motivo || '%' then 'ok' else 'FALHOU - ' || SQLERRM end);
+    end;
+  end loop;
+  select count(*) into n from public.votos;
+  insert into _r (teste, esperado, resultado) values ('envio recusado nao grava nada', '0', case when n = 0 then 'ok' else 'FALHOU - ' || n end);
+
+  perform public.enviar_votos(cheia);
+
+  -- ATAQUE - gravar ou mudar voto sem passar pela funcao.
+  begin
+    insert into public.votos (user_id, categoria, opcao) values (b, 'misto-flex', 'nulo');
+    insert into _r (teste, esperado, resultado) values ('insert direto em votos', 'bloqueado', 'FALHOU - passou');
+  exception when insufficient_privilege then
+    insert into _r (teste, esperado, resultado) values ('insert direto em votos', 'bloqueado', 'ok');
+  end;
+  begin
+    update public.votos set opcao = 'nulo';
+    insert into _r (teste, esperado, resultado) values ('update direto em votos', 'bloqueado', 'FALHOU - passou');
+  exception when insufficient_privilege then
+    insert into _r (teste, esperado, resultado) values ('update direto em votos', 'bloqueado', 'ok');
+  end;
+  begin
+    update public.votacao set fecha = now() + interval '1 year';
+    insert into _r (teste, esperado, resultado) values ('mudar o prazo', 'bloqueado', 'FALHOU - passou');
+  exception when insufficient_privilege then
+    insert into _r (teste, esperado, resultado) values ('mudar o prazo', 'bloqueado', 'ok');
+  end;
+  -- Antes da abertura, ler as opcoes entregaria as categorias.
+  begin
+    perform 1 from public.votacao_opcoes;
+    insert into _r (teste, esperado, resultado) values ('ler as opcoes pela API', 'bloqueado', 'FALHOU - passou');
+  exception when insufficient_privilege then
+    insert into _r (teste, esperado, resultado) values ('ler as opcoes pela API', 'bloqueado', 'ok');
+  end;
+
+  -- ATAQUE - ver a parcial: outra conta nao enxerga voto nenhum.
+  perform set_config('request.jwt.claims', json_build_object('sub', b)::text, true);
+  select count(*) into n from public.votos;
+  insert into _r (teste, esperado, resultado) values ('ver voto alheio', '0', case when n = 0 then 'ok' else 'FALHOU - ' || n end);
+
+  perform set_config('request.jwt.claims', json_build_object('sub', susp)::text, true);
+  begin
+    perform public.enviar_votos(cheia);
+    insert into _r (teste, esperado, resultado) values ('suspensa vota', 'bloqueado', 'FALHOU - passou');
+  exception when others then
+    insert into _r (teste, esperado, resultado) values ('suspensa vota', 'bloqueado',
+      case when SQLERRM like '%conta suspensa%' then 'ok' else 'FALHOU - ' || SQLERRM end);
+  end;
+
+  -- Sem conta: nem executar, nem ler.
+  perform set_config('request.jwt.claims', '{}', true);
+  set local role anon;
+  begin
+    perform public.enviar_votos(cheia);
+    n := 1;
+  exception when insufficient_privilege then n := 0;
+  end;
+  reset role;
+  insert into _r (teste, esperado, resultado) values ('visitante vota', 'bloqueado', case when n = 0 then 'ok' else 'FALHOU - passou' end);
+  set local role anon;
+  begin
+    perform 1 from public.votos;
+    n := 1;
+  exception when insufficient_privilege then n := 0;
+  end;
+  reset role;
+  insert into _r (teste, esperado, resultado) values ('visitante le votos', 'bloqueado', case when n = 0 then 'ok' else 'FALHOU - passou' end);
+
+  -- Prazo vencido, um instante depois do fim.
+  update public.votacao set fecha = now();
+  perform set_config('request.jwt.claims', json_build_object('sub', a)::text, true);
+  set local role authenticated;
+  begin
+    perform public.enviar_votos(cheia);
+    insert into _r (teste, esperado, resultado) values ('votar depois do prazo', 'bloqueado', 'FALHOU - passou');
+  exception when others then
+    insert into _r (teste, esperado, resultado) values ('votar depois do prazo', 'bloqueado',
+      case when SQLERRM like '%votacao encerrada%' then 'ok' else 'FALHOU - ' || SQLERRM end);
+  end;
+
+  -- ATAQUE - comecar cadastro com nome invalido: a confirmacao falharia sempre, e
+  -- quem e dono do e-mail nunca conseguiria criar a conta.
+  reset role;
+  begin
+    insert into auth.users (id, email, raw_user_meta_data)
+    values ('a1600000-0000-4000-8000-000000000009', 'vota_mau@teste.univlr', '{"username":"x y"}');
+    insert into _r (teste, esperado, resultado) values ('cadastro com nome invalido', 'bloqueado', 'FALHOU - passou');
+  exception when others then
+    insert into _r (teste, esperado, resultado) values ('cadastro com nome invalido', 'bloqueado',
+      case when SQLERRM like '%username invalido%' then 'ok' else 'FALHOU - ' || SQLERRM end);
+  end;
+
+  -- ATAQUE - trocar de nome fora dos 10 primeiros minutos da conta.
+  update public.profiles set created_at = now() - interval '11 minutes' where id = b;
+  perform set_config('request.jwt.claims', json_build_object('sub', b)::text, true);
+  set local role authenticated;
+  begin
+    perform public.set_username('vota_b2');
+    insert into _r (teste, esperado, resultado) values ('trocar de nome depois de 10 minutos', 'bloqueado', 'FALHOU - passou');
+  exception when others then
+    insert into _r (teste, esperado, resultado) values ('trocar de nome depois de 10 minutos', 'bloqueado',
+      case when SQLERRM like '%a cada 30 dias%' then 'ok' else 'FALHOU - ' || SQLERRM end);
+  end;
+  reset role;
+end;
+$votacao$;
+
 -- ------------------------------------------------------------------ limpeza
+delete from auth.users where email like 'vota\_%@teste.univlr';
 delete from auth.users where email = 'susp@teste.univlr';
 delete from auth.users where email in ('adm_patch@teste.univlr', 'eva_patch@teste.univlr');
 delete from auth.users where email in ('alice@teste.univlr', 'bruno@teste.univlr');

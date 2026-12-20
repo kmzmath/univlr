@@ -370,10 +370,10 @@
             // O Supabase nao diz que o e-mail ja existe (devolve usuario sem
             // identidades), e nao muda nada de uma tentativa sem confirmar.
             const ja = usuarios.find((x) => x.email === email);
-            if (ja) return { data: { session: null, user: { email, identities: ja.pendente ? [{ id: ja.id }] : [], created_at: "2026-12-19T12:00:00Z", confirmation_sent_at: agora() } }, error: null };
+            if (ja) return { data: { session: null, user: { email, identities: ja.pendente ? [{ id: ja.id }] : [], user_metadata: { username: ja.username } } }, error: null };
             const u = { id: novoId(), email, senha: password, username: options.data.username, pendente: true };
             usuarios.push(u);
-            return { data: { session: null, user: { id: u.id, email, identities: [{ id: u.id }], created_at: agora(), confirmation_sent_at: agora() } }, error: null };
+            return { data: { session: null, user: { id: u.id, email, identities: [{ id: u.id }], user_metadata: options.data } }, error: null };
           },
           async resend({ email }) {
             await espera();

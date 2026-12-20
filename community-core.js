@@ -186,21 +186,21 @@
   }
 
   async function cadastrar({ username, email, password }) {
+    const tentativa = String(crypto.getRandomValues(new Uint32Array(2)));
     const { data, error } = await api().auth.signUp({
       email,
       password,
-      // A trigger handle_new_user() le este metadata para criar o perfil.
-      options: { data: { username } },
+      // A trigger handle_new_user() le o username daqui para criar o perfil.
+      options: { data: { username, tentativa } },
     });
     if (error) throw error;
     // Com a confirmacao ligada, o Supabase nao diz que o e-mail ja tem conta:
     // devolve um usuario sem identidades, e nenhum codigo chega.
     if (!data.session && !data.user?.identities?.length) throw new Error("User already registered");
-    // O Supabase guarda a senha e o nome da PRIMEIRA tentativa com um e-mail, que
-    // pode nem ter sido desta pessoa. Ele recusa repetir em menos de um minuto,
-    // entao conta criada bem antes deste pedido e tentativa repetida.
-    const u = data.user;
-    const repetida = !(Date.parse(u.last_sign_in_at || u.confirmation_sent_at) - Date.parse(u.created_at) < 30000);
+    // O Supabase guarda a senha e os dados da PRIMEIRA tentativa com um e-mail,
+    // que pode nem ter sido desta pessoa: se a marca que volta nao e a nossa, a
+    // conta veio de outra.
+    const repetida = data.user.user_metadata?.tentativa !== tentativa;
     if (data.session) await assumeConta(data.session, { username, password, repetida });
     return { session: data.session, repetida };
   }

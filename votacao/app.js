@@ -426,7 +426,7 @@
     document.fonts?.ready.then(medeTopo);
     try {
       if (!Conta || !window.Auth) throw new Error("sem conta");
-      const r = await fetch("/votacao/cedula.json?v=1", { cache: "no-store" });
+      const r = await fetch("/votacao/cedula.json?v=2", { cache: "no-store" });
       if (!r.ok) throw new Error(`cedula ${r.status}`);
       desvio = Date.parse(r.headers.get("date")) - Date.now() || 0;
       cedula = await r.json();

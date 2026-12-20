@@ -34,6 +34,7 @@ existe e precisa passar antes de qualquer tela.
 | `migrations/0014_limite_em_paralelo_e_suspensao.sql` | O limite de comentários e de threads passa a valer com chamadas em paralelo (trava por conta até o fim da transação), e a conta suspensa deixa de trocar bio, favoritos e nome e de editar o próprio comentário. Escrita em 23/11/2026 e aplicada no projeto em 24/11/2026 (conferido no catálogo: trava no `post_comment` e no `create_topic`, suspensão no `edit_comment`, no `set_username` e no `with check` da política da bio). A corrida em si não foi reproduzida: o PGlite dos testes tem uma conexão só |
 | `migrations/0015_cadastro_com_codigo.sql` | Cadastro confirmado por código no e-mail: confirma as contas que já existiam, o perfil só nasce quando o e-mail é confirmado (tentativa abandonada não prende nome) e o nome pode ser acertado uma vez nos 10 primeiros minutos. Aplicar **antes** de ligar "Confirm email" |
 | `migrations/0016_votacao.sql` | Votação dos melhores de 2026 (`/votacao/`): prazo, opções, votos e `enviar_votos()`. Aplicadas, ela e a `0015`, em 19/12/2026, com os dois testes passando no projeto (70 e 64 linhas) |
+| `migrations/0017_votacao_candidatos.sql` | Mais 15 candidatos no misto, pedidos pelo dono em 19/12/2026. Aplicada em 19/12/2026, antes do `votacao/cedula.json` com eles |
 | `email-redefinir-senha.html`, `email-confirmar-conta.html` | Modelos de e-mail para colar no painel |
 | `tests/rls_test.sql` | Ataques que precisam falhar |
 | `tests/positive_test.sql` | Operações legítimas que precisam passar |

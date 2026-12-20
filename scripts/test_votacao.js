@@ -2,7 +2,7 @@
 //
 //   node scripts/test_votacao.js
 //
-// O cedula.json desenha a tela e a 0016 decide o que vale: se os dois divergirem,
+// O cedula.json desenha a tela, e a 0016 e a 0017 decidem o que vale: se os dois divergirem,
 // a pessoa escolhe um nome e o envio inteiro e recusado.
 
 const assert = require("assert");
@@ -13,7 +13,7 @@ const raiz = path.join(__dirname, "..");
 const le = (p) => fs.readFileSync(path.join(raiz, p), "utf8");
 
 const cedula = JSON.parse(le("votacao/cedula.json"));
-const sql = le("supabase/migrations/0016_votacao.sql");
+const sql = ["0016_votacao", "0017_votacao_candidatos"].map((m) => le(`supabase/migrations/${m}.sql`)).join("\n");
 const categorias = [...cedula.misto, ...cedula.inclusivo];
 
 const naTela = new Set(categorias.flatMap((c) => ["nulo", ...c.itens.map((i) => i.id)].map((o) => `${c.id}|${o}`)));

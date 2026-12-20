@@ -35,6 +35,7 @@ existe e precisa passar antes de qualquer tela.
 | `migrations/0015_cadastro_com_codigo.sql` | Cadastro confirmado por código no e-mail: confirma as contas que já existiam, o perfil só nasce quando o e-mail é confirmado (tentativa abandonada não prende nome) e o nome pode ser acertado uma vez nos 10 primeiros minutos. Aplicar **antes** de ligar "Confirm email" |
 | `migrations/0016_votacao.sql` | Votação dos melhores de 2026 (`/votacao/`): prazo, opções, votos e `enviar_votos()`. Aplicadas, ela e a `0015`, em 19/12/2026, com os dois testes passando no projeto (70 e 64 linhas) |
 | `migrations/0017_votacao_candidatos.sql` | Mais 15 candidatos no misto, pedidos pelo dono em 19/12/2026. Aplicada em 19/12/2026, antes do `votacao/cedula.json` com eles |
+| `migrations/0018_votacao_melhor_do_ano.sql` | Quem concorre em alguma categoria concorre também a melhor do ano (28 nomes). Aplicada em 19/12/2026, antes do `votacao/cedula.json` com eles |
 | `email-redefinir-senha.html`, `email-confirmar-conta.html` | Modelos de e-mail para colar no painel |
 | `tests/rls_test.sql` | Ataques que precisam falhar |
 | `tests/positive_test.sql` | Operações legítimas que precisam passar |

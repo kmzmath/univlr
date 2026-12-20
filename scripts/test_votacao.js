@@ -2,7 +2,7 @@
 //
 //   node scripts/test_votacao.js
 //
-// O cedula.json desenha a tela, e a 0016 e a 0017 decidem o que vale: se os dois divergirem,
+// O cedula.json desenha a tela, e as migracoes da votacao (0016 a 0018) decidem o que vale: se os dois divergirem,
 // a pessoa escolhe um nome e o envio inteiro e recusado.
 
 const assert = require("assert");
@@ -13,7 +13,7 @@ const raiz = path.join(__dirname, "..");
 const le = (p) => fs.readFileSync(path.join(raiz, p), "utf8");
 
 const cedula = JSON.parse(le("votacao/cedula.json"));
-const sql = ["0016_votacao", "0017_votacao_candidatos"].map((m) => le(`supabase/migrations/${m}.sql`)).join("\n");
+const sql = ["0016_votacao", "0017_votacao_candidatos", "0018_votacao_melhor_do_ano"].map((m) => le(`supabase/migrations/${m}.sql`)).join("\n");
 const categorias = [...cedula.misto, ...cedula.inclusivo];
 
 const naTela = new Set(categorias.flatMap((c) => ["nulo", ...c.itens.map((i) => i.id)].map((o) => `${c.id}|${o}`)));
@@ -26,6 +26,14 @@ assert.strictEqual(cedula.misto.length, 10);
 assert.strictEqual(cedula.inclusivo.length, 6);
 for (const l of ["misto", "inclusivo"]) {
   for (const c of cedula[l]) assert.ok(c.id.startsWith(`${l}-`), `${c.id} sem o prefixo da lista`);
+}
+
+// Quem concorre em alguma categoria concorre tambem a melhor do ano.
+for (const l of ["misto", "inclusivo"]) {
+  const melhor = new Set(cedula[l].find((c) => c.id === `${l}-melhor`).itens.map((i) => i.id));
+  for (const c of cedula[l].filter((c) => !/-(equipe|org)$/.test(c.id))) {
+    assert.deepStrictEqual(c.itens.filter((i) => !melhor.has(i.id)).map((i) => i.nome), [], `${c.id}: fora de ${l}-melhor`);
+  }
 }
 
 for (const c of categorias) {

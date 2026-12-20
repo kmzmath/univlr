@@ -38,7 +38,7 @@ const dados = (extra = {}, votacao = {}) => ({
 });
 
 function servidor() {
-  const porta = 8900 + Math.floor(Math.random() * 90);
+  const porta = 20000 + Math.floor(Math.random() * 20000);
   const processo = spawn(process.execPath, ["local-static-server.cjs"], { cwd: raiz, env: { ...process.env, PORT: String(porta) } });
   return new Promise((ok, falha) => {
     processo.stdout.on("data", (d) => { if (String(d).includes("local server")) ok({ url: `http://127.0.0.1:${porta}`, processo }); });

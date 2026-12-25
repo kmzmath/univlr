@@ -796,7 +796,7 @@
   // ------------------------------------------------------------- a votacao
   //
   // {{votacao: misto}} ou {{votacao: inclusivo}}: o podio de cada categoria e a
-  // lista com os votos de todos. Os votos vem do votos.json da propria materia,
+  // lista de quem mais recebeu voto. Os votos vem do votos.json da propria materia,
   // uma foto da apuracao: ela nao muda mais, entao nao precisa do banco.
 
   const ICONE_DA_CATEGORIA = { duelista: "Duelist", controlador: "Controller", iniciador: "Initiator", sentinela: "Sentinel" };
@@ -836,7 +836,7 @@
           .map((i) => `<li class="nv-l${i.lugar}">${caixa(i, "nv-peca", `<span class="nv-campo"><i></i></span><span class="nv-arte">${arte(i)}</span><b class="nv-lugar">${i.lugar}º</b><span class="nv-txt"><strong>${esc(i.nome)}</strong><small>${esc(i.sub)}</small><span class="nv-votos"><b>${i.votos}</b> ${i.votos === 1 ? "voto" : "votos"}</span></span>`, ` style="${esc(i.estilo)}"`)}</li>`)
           .join("")}</ol>
         <ul class="nv-resto">${resto
-          .map((i) => `<li>${caixa(i, "nv-linha", `<span class="nv-pos">${i.votos ? `${i.lugar}º` : ""}</span><span class="nv-nome">${esc(i.nome)}<small>${esc(i.sub)}</small></span><b aria-label="${votos(i.votos)}">${i.votos}</b>`)}</li>`)
+          .map((i) => `<li>${caixa(i, "nv-linha", `<span class="nv-pos">${i.lugar}º</span><span class="nv-nome">${esc(i.nome)}<small>${esc(i.sub)}</small></span><b aria-label="${votos(i.votos)}">${i.votos}</b>`)}</li>`)
           .join("")}<li><span class="nv-linha nulo"><span class="nv-pos"></span><span class="nv-nome">Nulo</span><b aria-label="${votos(c.nulos)}">${c.nulos}</b></span></li></ul>
       </section>`;
   }
@@ -845,7 +845,7 @@
     const caixas = [...raiz.querySelectorAll("[data-votacao]")];
     if (!caixas.length) return;
     try {
-      const resposta = await fetch(`assets/noticias/${encodeURIComponent(slug)}/votos.json`);
+      const resposta = await fetch(`assets/noticias/${encodeURIComponent(slug)}/votos.json`, { cache: "no-cache" });
       if (!resposta.ok) throw new Error(String(resposta.status));
       const dados = await resposta.json();
       caixas.forEach((x) => { x.innerHTML = (dados[x.dataset.votacao] || []).map(categoriaVotada).join(""); });

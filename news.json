@@ -1,7 +1,15 @@
 {
   "format": "univlr-news@1",
-  "geradoEm": "2026-12-16T17:06:43.874Z",
+  "geradoEm": "2026-12-25T03:05:30.610Z",
   "artigos": [
+    {
+      "slug": "os-melhores-de-2026-escolha-do-publico",
+      "titulo": "Os melhores de 2026, na escolha do público",
+      "resumo": "O público escolheu os melhores do cenário universitário em 2026. De 19 a 23 de dezembro, 173 contas votaram em 16 categorias, dez no misto e seis no inclusivo.",
+      "data": "2026-12-25",
+      "capa": "assets/noticias/os-melhores-de-2026-escolha-do-publico/capa.webp",
+      "html": "<p>O público escolheu os melhores do cenário universitário em 2026. De 19 a 23 de dezembro, 173 contas votaram em 16 categorias, dez no misto e seis no inclusivo.</p><p>No misto, <a href=\"https://univlr.onrender.com/#/players/katojin\">Katojin</a> ganhou como melhor jogador e melhor duelista do ano. No inclusivo, <a href=\"https://univlr.onrender.com/#/players/lule?equipe=macklogic_rainbow\">lule</a> ganhou como melhor do ano e melhor duelista, com 100 votos nessa categoria, a maior votação de todas. <a href=\"https://univlr.onrender.com/#/players/gabis\">gabis</a> e <a href=\"https://univlr.onrender.com/#/players/jubsazvd\">JubsAzvd</a> terminaram com 52 votos cada e dividem o prêmio de melhor sentinela do inclusivo.</p><h2>Misto</h2><p>{{votacao: misto}}</p><h2>Inclusivo</h2><p>{{votacao: inclusivo}}</p>"
+    },
     {
       "slug": "top-25-jogadores-de-2025",
       "titulo": "Os 25 melhores jogadores do cenário universitário em 2025",

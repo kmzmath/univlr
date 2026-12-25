@@ -793,6 +793,67 @@
     return montaCartaoProjecao(args);
   }
 
+  // ------------------------------------------------------------- a votacao
+  //
+  // {{votacao: misto}} ou {{votacao: inclusivo}}: o podio de cada categoria e a
+  // lista com os votos de todos. Os votos vem do votos.json da propria materia,
+  // uma foto da apuracao: ela nao muda mais, entao nao precisa do banco.
+
+  const ICONE_DA_CATEGORIA = { duelista: "Duelist", controlador: "Controller", iniciador: "Initiator", sentinela: "Sentinel" };
+
+  function montaVotacao([lista]) {
+    return `<div class="nv" data-votacao="${esc(lista)}"></div>`;
+  }
+
+  // O id e o comeco do PUUID; equipe e o proprio id do site.
+  function linkDoVotado(i, tipo) {
+    if (tipo === "equipe") return window.teamById?.(i.id) ? `#/teams/${i.id}` : "";
+    if (tipo === "org") return "";
+    const jogadores = (typeof state === "undefined" ? null : state.db?.players) || [];
+    // A conta principal antes das outras: conta emprestada aparece em dois perfis.
+    const jogador = jogadores.find((p) => String(p.puuid || p.id).startsWith(i.id)) || jogadores.find((p) => (p.accounts || []).some((c) => String(c.puuid).startsWith(i.id)));
+    return jogador?.routeSlug ? `#/players/${jogador.routeSlug}` : "";
+  }
+
+  function categoriaVotada(c) {
+    const tipo = c.id.split("-")[1];
+    const papel = ICONE_DA_CATEGORIA[tipo];
+    const caixa = (i, classe, miolo, estilo = "") => {
+      const href = linkDoVotado(i, tipo);
+      return href
+        ? `<a class="${classe}" href="${esc(href)}"${estilo}>${miolo}</a>`
+        : `<span class="${classe}"${estilo}>${miolo}</span>`;
+    };
+    const podio = c.itens.filter((i) => i.lugar <= 3);
+    const resto = c.itens.filter((i) => i.lugar > 3);
+    const votos = (n) => `${n} ${n === 1 ? "voto" : "votos"}`;
+    const arte = (i) =>
+      i.logo ? `<img class="nv-logo" src="${esc(i.logo)}" alt="" />` : i.foto ? `<img src="${esc(i.foto)}" alt="" />` : `<span class="nv-sombra"></span>`;
+    return `
+      <section class="nv-cat">
+        <header>${papel ? `<img src="assets/roles/${papel}ClassSymbol.webp" alt="" />` : ""}<h3>${esc(c.nome)}</h3>${c.frase ? `<p>${esc(c.frase)}</p>` : ""}</header>
+        <ol class="nv-podio" style="--q:${podio.length}">${podio
+          .map((i) => `<li class="nv-l${i.lugar}">${caixa(i, "nv-peca", `<span class="nv-campo"><i></i></span><span class="nv-arte">${arte(i)}</span><b class="nv-lugar">${i.lugar}º</b><span class="nv-txt"><strong>${esc(i.nome)}</strong><small>${esc(i.sub)}</small><span class="nv-votos"><b>${i.votos}</b> ${i.votos === 1 ? "voto" : "votos"}</span></span>`, ` style="${esc(i.estilo)}"`)}</li>`)
+          .join("")}</ol>
+        <ul class="nv-resto">${resto
+          .map((i) => `<li>${caixa(i, "nv-linha", `<span class="nv-pos">${i.votos ? `${i.lugar}º` : ""}</span><span class="nv-nome">${esc(i.nome)}<small>${esc(i.sub)}</small></span><b aria-label="${votos(i.votos)}">${i.votos}</b>`)}</li>`)
+          .join("")}<li><span class="nv-linha nulo"><span class="nv-pos"></span><span class="nv-nome">Nulo</span><b aria-label="${votos(c.nulos)}">${c.nulos}</b></span></li></ul>
+      </section>`;
+  }
+
+  async function preencheVotacoes(raiz, slug) {
+    const caixas = [...raiz.querySelectorAll("[data-votacao]")];
+    if (!caixas.length) return;
+    try {
+      const resposta = await fetch(`assets/noticias/${encodeURIComponent(slug)}/votos.json`);
+      if (!resposta.ok) throw new Error(String(resposta.status));
+      const dados = await resposta.json();
+      caixas.forEach((x) => { x.innerHTML = (dados[x.dataset.votacao] || []).map(categoriaVotada).join(""); });
+    } catch (erro) {
+      caixas.forEach((x) => { x.innerHTML = `<p>Não foi possível carregar os votos. Recarregue a página.</p>`; });
+    }
+  }
+
   const BLOCOS = {
     placar: (args) => montaPlacar(args[0], args[1]),
     ficha: montaFicha,
@@ -801,6 +862,7 @@
     previsao: montaPrevisao,
     formula: montaFormula,
     projecao: montaProjecao,
+    votacao: montaVotacao,
   };
 
   // Numa materia que apresenta equipe por equipe, cada bloco termina num
@@ -879,6 +941,7 @@
       marcaSecoesDeEquipe(corpo);
       // Por ultimo: os blocos tambem montam tabela, e elas merecem o envelope.
       rolaTabelasLargas(corpo);
+      preencheVotacoes(corpo, a.slug);
     }
 
     window.Comments?.montar("article", a.slug);

@@ -1,85 +1,25 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#040306" />
-    <title>Votação 2026 | UNIVLR</title>
-    <meta name="description" content="Vote nos melhores de 2026 do VALORANT universitário." />
-    <meta property="og:type" content="website" />
+    <meta charset="UTF-8" />
+    <title>Os melhores de 2026, na escolha do público - UNIVLR</title>
+    <link rel="canonical" href="https://univlr.onrender.com/#/news/os-melhores-de-2026-escolha-do-publico" />
+    <meta name="description" content="O público escolheu os melhores do cenário universitário em 2026. De 19 a 23 de dezembro, 173 contas votaram em 16 categorias, dez no misto e seis no inclusivo." />
+    <meta property="og:type" content="article" />
     <meta property="og:site_name" content="UNIVLR" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:url" content="https://univlr.onrender.com/votacao/" />
-    <meta property="og:title" content="Vote nos melhores de 2026" />
-    <meta property="og:description" content="A votação do público do VALORANT universitário, até 23 de dezembro." />
-    <meta property="og:image" content="https://univlr.onrender.com/assets/share/votacao.jpg" />
+    <meta property="og:url" content="https://univlr.onrender.com/news/os-melhores-de-2026-escolha-do-publico" />
+    <meta property="og:title" content="Os melhores de 2026, na escolha do público" />
+    <meta property="og:description" content="O público escolheu os melhores do cenário universitário em 2026. De 19 a 23 de dezembro, 173 contas votaram em 16 categorias, dez no misto e seis no inclusivo." />
+    <meta property="og:image" content="https://univlr.onrender.com/assets/noticias/os-melhores-de-2026-escolha-do-publico/capa-share.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="article:published_time" content="2026-12-25" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" href="/assets/logo_univlr.png" />
-    <!-- As folhas do site trazem topo, rodape, fundo e conta; a daqui so tem o
-         que e desta pagina. -->
-    <link rel="stylesheet" href="/styles.css?v=313" />
-    <link rel="stylesheet" href="/placar.css?v=295" />
-    <!-- Caminho inteiro: o Render serve /votacao sem a barra, e ai o relativo
-         pegaria os arquivos da raiz. -->
-    <link rel="stylesheet" href="/votacao/styles.css?v=1" />
-    <!-- Sem defer: o tema precisa estar no <html> antes da primeira pintura. -->
-    <script src="/ajustes.js?v=1"></script>
-    <!-- Conta e banco, os mesmos arquivos do site. O auth.js usa o avatar do
-         comments.js. -->
-    <script>
-      window.UNIVLR_RAIZ = "/";
-      window.UNIVLR_SEM_CONVITE = true;
-    </script>
-    <script defer src="/supabase-js.js?v=2112004"></script>
-    <script defer src="/community-core.js?v=22"></script>
-    <script defer src="/comments.js?v=23"></script>
-    <script defer src="/auth.js?v=13"></script>
-    <script defer src="/dica.js?v=2"></script>
-    <script defer src="/votacao/app.js?v=4"></script>
+    <!-- A votacao acabou e a pagina saiu do site; o link que circulou leva ao resultado. -->
+    <script>location.replace("/#/news/os-melhores-de-2026-escolha-do-publico");</script>
   </head>
   <body>
-    <div class="vp-fundo" aria-hidden="true"><i></i></div>
-    <div class="app-shell">
-      <header class="topbar">
-        <div class="topbar-inner">
-          <a class="brand" href="/#/home" aria-label="UNIVLR">
-            <img class="brand-wordmark so-tema-escuro" src="/assets/univlr_logo_longa.png" alt="" loading="eager" decoding="async" />
-            <img class="brand-wordmark so-tema-claro" src="/assets/univlr_logo_longa_claro.png" alt="" loading="lazy" decoding="async" />
-            <span class="sr-only">UNIVLR</span>
-          </a>
-          <nav class="nav" aria-label="Navegação principal">
-            <a class="nav-link" href="/#/home">Inicial</a>
-            <a class="nav-link active" aria-current="page" href="/votacao/">Votação</a>
-            <a class="nav-link" href="/#/news">Notícias</a>
-            <a class="nav-link" href="/#/matches">Partidas</a>
-            <a class="nav-link" href="/#/events">Eventos</a>
-            <a class="nav-link" href="/#/players">Players</a>
-            <a class="nav-link" href="/#/stats">Estatísticas</a>
-            <a class="nav-link" href="/#/teams">Equipes</a>
-            <a class="nav-link" href="/#/ranking">Ranking</a>
-            <a class="nav-link" href="/#/forum">Fórum</a>
-            <a class="nav-link" href="/cartas/">Cartinhas</a>
-          </nav>
-          <div class="conta-slot"></div>
-        </div>
-      </header>
-
-      <main class="main">
-        <div class="vt" id="vt"><header class="vt-topo"><div><h1>Vote nos melhores de 2026</h1></div></header></div>
-      </main>
-
-      <footer class="footer">
-        <div class="footer-inner vp-rodape">
-          <a class="footer-logo-link" href="/#/home" aria-label="UNIVLR">
-            <img class="footer-logo so-tema-escuro" src="/assets/logo_univlr.png" alt="" loading="lazy" decoding="async" />
-            <img class="footer-logo so-tema-claro" src="/assets/logo_univlr_claro.png" alt="" loading="lazy" decoding="async" />
-          </a>
-          <span class="vp-rodape-texto">Estatísticas do cenário universitário brasileiro de VALORANT.</span>
-          <nav class="vp-rodape-links" aria-label="Rodapé"><a href="/#/matches">Partidas</a><a href="/#/events">Eventos</a><a href="/#/ranking">Ranking</a><a href="/#/news">Notícias</a></nav>
-        </div>
-      </footer>
-    </div>
+    <p><a href="https://univlr.onrender.com/#/news/os-melhores-de-2026-escolha-do-publico">Os melhores de 2026, na escolha do público</a></p>
   </body>
 </html>

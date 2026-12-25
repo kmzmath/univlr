@@ -624,8 +624,7 @@
   }
 
   function agendaConvite() {
-    // Na votacao a conta ja e pedida no "Começar", e a janela cortaria a revelacao.
-    if (window.UNIVLR_SEM_CONVITE || !convitePendente()) return;
+    if (!convitePendente()) return;
     setTimeout(() => {
       // Aba aberta em segundo plano: esperar o primeiro olhar em vez de gastar
       // o convite numa tela que ninguem esta vendo.

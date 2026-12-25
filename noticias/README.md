@@ -106,6 +106,7 @@ para o leitor.
 | `{{previsao: <a> \| <b> \| <c>}}` | Três probabilidades com barra - playoffs, grande final, título |
 | `{{formula: <expressão>}}` | Fórmula matemática. Aceita `\frac{a}{b}`, `x^2`, `x^{...}`, `R_A`, `R_{...}` |
 | `{{placar: <partida> \| <nick>}}` | O boletim de um jogador numa partida (rAAting, ACS, kills, KAST, ADR...) |
+| `{{votacao: misto}}` ou `{{votacao: inclusivo}}` | Pódio e votos de cada categoria, lidos do `votos.json` que fica em `assets/noticias/<slug>/` |
 
 Exemplos, como aparecem no Word:
 

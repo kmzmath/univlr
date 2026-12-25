@@ -723,9 +723,6 @@
       "A senha precisa de pelo menos 6 caracteres.",
     "Email not confirmed": "Confirme o e-mail antes de entrar.",
     "Error sending confirmation email": "Não deu para enviar o código agora. Tente de novo em alguns minutos.",
-    "votacao encerrada": "A votação encerrou.",
-    "faltam categorias": "A votação mudou. Recarregue a página e confira seus votos.",
-    "opcao invalida": "A votação mudou. Recarregue a página e confira seus votos.",
     // O numero de segundos varia com o intervalo configurado no painel, entao
     // a chave para antes dele.
     "For security purposes, you can only request this after":
@@ -773,27 +770,6 @@
     return texto;
   }
 
-  // ----------------------------------------------------------------- votacao
-  // Os melhores do ano (/votacao/, 0016). A pessoa so le os proprios votos; o
-  // envio e um so, com todas as categorias.
-
-  async function fechamentoDaVotacao() {
-    const { data, error } = await api().from("votacao").select("fecha").maybeSingle();
-    if (error) throw error;
-    return data ? Date.parse(data.fecha) : null;
-  }
-
-  async function meusVotos() {
-    const { data, error } = await api().from("votos").select("categoria, opcao");
-    if (error) throw error;
-    return Object.fromEntries(data.map((v) => [v.categoria, v.opcao]));
-  }
-
-  async function enviarVotos(votos) {
-    const { error } = await api().rpc("enviar_votos", { p_votos: votos });
-    if (error) throw error;
-  }
-
   window.Community = {
     init,
     esc,
@@ -825,9 +801,6 @@
     cadastrar,
     confirmarCodigo,
     reenviarCodigo,
-    fechamentoDaVotacao,
-    meusVotos,
-    enviarVotos,
     entrar,
     sair,
     pedirRedefinicao,

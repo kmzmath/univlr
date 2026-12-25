@@ -298,9 +298,11 @@ update public.reports set resolved_at = now() where id = 'UUID-AQUI';
 
 ## Votação
 
-A página é `/votacao/`; os candidatos estão no `votacao/cedula.json` e, iguais,
-na `0016` (`node scripts/test_votacao.js` confere). Ninguém vê a parcial pela
-API, nem admin: a apuração é aqui no painel.
+A votação de 2026 fechou em 23/12/2026 e a página `/votacao/` saiu do site: o
+endereço leva à matéria do resultado, com os votos em
+`assets/noticias/os-melhores-de-2026-escolha-do-publico/votos.json`. Os votos por
+conta seguem só no banco. A página, a cédula e os testes dela estão no commit
+`f66ef16`, para uma próxima votação.
 
 Quem votou, das contas mais novas para as mais antigas (é onde aparece quem
 criou várias):
@@ -333,11 +335,7 @@ select categoria, opcao, votos
  order by categoria, opcao;
 ```
 
-Para publicar, acrescentar ao `cedula.json` a chave `vencedores`, com uma lista
-de `opcao` por categoria (`"misto-duelista": ["..."]`), e subir o `?v=` dele no
-`votacao/app.js`. A página passa a mostrar "Os escolhidos do público".
-
-Mudar o prazo (a página lê daqui):
+Mudar o prazo:
 
 ```sql
 update public.votacao set fecha = '2026-12-24 00:00:00-03';

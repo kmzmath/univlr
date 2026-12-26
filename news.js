@@ -854,7 +854,61 @@
     }
   }
 
+  // ------------------------------------------------- revelacao do Top 25
+  //
+  // Do 25 ao 1: quem ja saiu aparece com foto e leva para a parte dele no texto; quem falta
+  // e a silhueta generica com a hora marcada. O nome de quem falta nao existe no site.
+  function montaRevelacao([ano]) {
+    const { jogadores, horas = [], noticia } = TOP20_DO_ANO[ano];
+    const vagas = jogadores.map((id, i) => {
+      const n = i + 1;
+      const j = id && jogadorPremiado(id);
+      if (!j) {
+        const quando = new Date(horas[i]);
+        const texto = quando.toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }).replace(",", " às");
+        return `<li class="rv-vaga"><b class="rv-n">Nº ${n}</b><span class="rv-foto"><img src="assets/user-silhouette.png" alt="" /><i>?</i></span><time datetime="${esc(horas[i])}">${esc(texto)}</time><span class="rv-conta" role="timer" data-hora="${quando.getTime()}"></span></li>`;
+      }
+      const t = window.playerPrimaryTeam(j);
+      return `<li><a class="rv-vaga saiu" href="#/news/${esc(noticia)}?n=${n}"><b class="rv-n">Nº ${n}</b><span class="rv-foto"><img src="${esc(j.photo || "assets/user-silhouette.png")}" alt="" /></span><strong>${esc(j.nick || j.name)}</strong><small>${esc(t?.name || "")}</small></a></li>`;
+    });
+    return `<ol class="rv" reversed>${vagas.reverse().join("")}</ol>`;
+  }
+
+  function faltam(ms) {
+    if (ms <= 0) return "Saindo agora";
+    const s = Math.floor(ms / 1000);
+    const dois = (v) => String(v).padStart(2, "0");
+    const dias = Math.floor(s / 86400);
+    return `${dias ? `${dias}d ` : ""}${dois(Math.floor(s / 3600) % 24)}:${dois(Math.floor(s / 60) % 60)}:${dois(s % 60)}`;
+  }
+
+  function ligaContagem(raiz) {
+    const contas = [...raiz.querySelectorAll("[data-hora]")];
+    if (!contas.length) return;
+    const passo = () => contas.forEach((c) => { c.textContent = faltam(c.dataset.hora - Date.now()); });
+    passo();
+    const relogio = setInterval(() => (raiz.isConnected ? passo() : clearInterval(relogio)), 1000);
+  }
+
+  // ?n=25 leva para "Nº 25: ..." (os links /top25/<ano>/<nick>). O n sai do endereco depois:
+  // a pagina se redesenha sozinha as vezes, e nao pode puxar de volta quem ja rolou.
+  function vaiParaPosicao(raiz) {
+    const n = routeQuery().get("n");
+    const alvo = n && [...raiz.querySelectorAll("h2")].find((h) => h.textContent.startsWith(`Nº ${n}:`));
+    if (!alvo) return;
+    // a medida das artes segura a altura antes de elas carregarem
+    raiz.querySelectorAll('img[alt*=" do Top 25 "]').forEach((img) => { img.width = 1080; img.height = 1350; });
+    requestAnimationFrame(() => requestAnimationFrame(async () => {
+      alvo.scrollIntoView();
+      await document.fonts?.ready;
+      if (!alvo.isConnected) return;
+      alvo.scrollIntoView();
+      history.replaceState(history.state, "", location.hash.split("?")[0]);
+    }));
+  }
+
   const BLOCOS = {
+    revelacao: montaRevelacao,
     placar: (args) => montaPlacar(args[0], args[1]),
     ficha: montaFicha,
     mappool: montaMapPool,
@@ -942,6 +996,8 @@
       // Por ultimo: os blocos tambem montam tabela, e elas merecem o envelope.
       rolaTabelasLargas(corpo);
       preencheVotacoes(corpo, a.slug);
+      ligaContagem(corpo);
+      vaiParaPosicao(corpo);
     }
 
     window.Comments?.montar("article", a.slug);

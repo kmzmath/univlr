@@ -90,10 +90,11 @@ assert(html.includes('href="#/news/top-20-teste"') && html.includes('title="1º 
 assert(!html.includes("#/tournaments/"), "selo nao leva a campeonato");
 
 // ---------------------------------------------------------------- lista de verdade
-// Cada ano publicado com 25 ids unicos e as 25 imagens no disco (Top 25 desde 16/12/2026).
+// Cada ano publicado com 25 vagas, ids unicos e as 25 imagens no disco (Top 25 desde 16/12/2026).
 for (const [ano, { noticia, jogadores }] of Object.entries(rodar("TOP20_DO_ANO"))) {
   if (ano === "2023") continue;
-  assert(noticia && jogadores.length === 25 && new Set(jogadores).size === 25, `lista de ${ano}`);
+  const saiu = jogadores.filter(Boolean); // 2026 e revelado aos poucos: as vagas ainda secretas sao null, sempre no comeco
+  assert(noticia && jogadores.length === 25 && saiu.length && new Set(saiu).size === saiu.length && jogadores.slice(-saiu.length).every(Boolean), `lista de ${ano}`);
   for (let p = 1; p <= 25; p++) assert(fs.existsSync(path.join(raiz, `assets/trofeus-top20/${ano}-${String(p).padStart(2, "0")}.png`)), `imagem ${ano}-${p}`);
 }
 console.log("test_top20_selos ok");

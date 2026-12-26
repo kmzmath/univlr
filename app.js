@@ -41888,6 +41888,13 @@ const TOP20_DO_ANO = {
       "emNOxX2iAzbqp5ZFOJ-zM2_bK1DhTkfvLznkgLN1CPoBF_TIgLxRpYWIdF580PS-gkHX4KBJX17wHg", // 25 menace
     ],
   },
+  2026: {
+    noticia: "top-25-jogadores-de-2026",
+    jogadores: [
+      ...Array(24).fill(null), // ainda não revelados
+      "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // 25 Kick
+    ],
+  },
 };
 
 // O dono e o que jogadorPremiado acha, como no EVP: a busca do MVP casaria uma conta

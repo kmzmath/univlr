@@ -68,7 +68,7 @@ evps: [
   - metade dos mapas da própria equipe na etapa que decide;
   - 50 rounds, ou um terço de quem mais jogou em campeonato curto;
   - rAAting 1,00 no campeonato.
-- **Quantos EVPs:** 6 no tier S, 5 no A, 4 no B e 3 no C, e no máximo metade das equipes (as classificatórias não contam).
+- **Quantos EVPs:** 6 no tier S, 5 no A, 4 no B, 3 no C e 2 no D, e no máximo metade das equipes (as classificatórias não contam).
   - Na HLTV, a mediana é 4 em eventos de até 8 equipes, 6 com 16 e 9 com 32.
 
 ## Decisões do dono (15/12/2026)

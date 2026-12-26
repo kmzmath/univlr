@@ -211,14 +211,14 @@ const renderiza = (hash) => {
 // ---------------------------------------------------------------- Tarefa 3
 {
   const lista = context.listaDeCampeonatos(context.sortedEvents("end"));
-  assert.strictEqual(lista.length, 31, "31 linhas em Eventos");
+  assert.strictEqual(lista.length, 32, "32 linhas em Eventos");
   context.location.hash = "#/events";
   vm.runInContext("state.eventFilters = {}; state.eventTableSort = {};", context);
   appElement.innerHTML = "";
   context.renderEventsPage();
   const pagina = appElement.innerHTML;
-  assert((pagina.match(/class="event-row event-row-rich/g) || []).length === 31, "31 linhas desenhadas");
-  assert(pagina.includes("31 campeonatos"), "a contagem diz 31 campeonatos");
+  assert((pagina.match(/class="event-row event-row-rich/g) || []).length === 32, "32 linhas desenhadas");
+  assert(pagina.includes("32 campeonatos"), "a contagem diz 32 campeonatos");
   const linhaUnivava = pagina.split('href="#/events/univava"')[1].split("</div>")[0];
   assert.strictEqual((linhaUnivava.match(/href="#\/events\/univava-/g) || []).length, 6, "as 6 etapas escritas na linha do UNIVAVA");
   assert(linhaUnivava.includes('class="event-cell event-cell-etapas" data-rotulo="Etapas"'), "as etapas ficam na coluna do formato");
@@ -471,13 +471,14 @@ for (const camp of cadastro) {
   assert.strictEqual((nav.match(/<a /g) || []).length, 4, "quatro edicoes da Aliança");
   assert(nav.includes('href="#/events/alianca-2024-2-playoffs/mapas"'), "aba vai junto");
   assert(/aria-current="page">2024\.1</.test(nav), "edicao aberta marcada");
-  assert(!renderiza("#/events/cpue-2025").includes("vp-camp-edicoes"), "controle: campeonato sem serie nao tem numeros");
+  assert(!renderiza("#/events/e-jia-2023").includes("vp-camp-edicoes"), "controle: campeonato sem serie nao tem numeros");
 
   // Evento sozinho como edicao: o Rush Series, inclusivas junto.
   const rush = renderiza("#/events/rush-series-3/jogos").match(/<nav class="vp-camp-edicoes"[\s\S]*?<\/nav>/)?.[0] || "";
   assert.strictEqual((rush.match(/<a /g) || []).length, 6, "seis edicoes do Rush Series");
   assert(rush.includes('href="#/events/rush-series-inclusivo-2/jogos"'), "Rush: aba vai junto");
   assert(rush.includes('href="#/events/rush-series-ferias/jogos"'), "Rush: Ferias na serie");
+  assert(renderiza("#/events/cpue-2025/jogos").includes('href="#/events/cpue-2026/jogos"'), "CPUE: 2025 leva a 2026");
   assert(/aria-current="page">3ª Edição</.test(rush), "Rush: edicao aberta marcada");
 }
 

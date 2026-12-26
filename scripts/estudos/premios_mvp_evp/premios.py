@@ -247,7 +247,7 @@ def elegiveis(c):
             for l in m['l']: r[l[0]] += l[2]
     minr = min_rounds(c['etapas'])
     return {p for (p, t), n in mp.items() if 2 * n >= mt[t] and r[p] >= minr}
-EVPS_TIER = {'S': 6, 'A': 5, 'B': 4, 'C': 3, '': 3}
+EVPS_TIER = {'S': 6, 'A': 5, 'B': 4, 'C': 3, 'D': 2, '': 3}
 def quantos_evps(c):
     evs = [c['decide'], *c['grupos']]; n = len({t for m in M if m['ev'] in evs for t in (m['a'], m['b'])})
     return min(EVPS_TIER[EV[c['decide']]['tier']], n // 2), n

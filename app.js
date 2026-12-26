@@ -425,6 +425,14 @@ const SERIES_DE_CAMPEONATOS = [
     ],
   },
   {
+    id: "cpue",
+    nome: "CPUE",
+    edicoes: [
+      { id: "cpue-2025", rotulo: "2025" },
+      { id: "cpue-2026", rotulo: "2026" },
+    ],
+  },
+  {
     id: "jubs",
     nome: "JUBS",
     edicoes: [
@@ -20656,6 +20664,58 @@ const TOURNAMENT_OVERRIDES = {
               ],
             },
           ],
+        },
+      ],
+    },
+  },
+  "cpue-2026": {
+    mvp: "BocJJl38nmMIV5WkkNHV1eKyWJeHc7wHYEcReOpWSlBSd82LcwjUms23R9HpU5NND6IBeQdxPRmYXg",
+    evps: [
+      "BLRGEQ9NUFJm_uP11o5tVKldOd_81USjFxFCTn3xaBzXCgRGrabMIkkDiN9aX7_q9oWOfnqU-qIa7A", // Bodo Glimt
+    ],
+    name: "CPUE 2026",
+    organizer: "FUPE-SP",
+    logo: "assets/tournament-icons/CPUE.png",
+    prizePool: "-",
+    tier: "D",
+    type: "Online",
+    status: "Finalizado",
+    teamCount: 3,
+    mapPool: ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
+    teams: ["caap_hellhounds", "axis_anteaters", "unicamp_tritons_black"],
+    placements: [
+      { range: "1", id: "caap_hellhounds" },
+      { range: "2", id: "axis_anteaters" },
+      { range: "3", id: "unicamp_tritons_black" },
+    ],
+    format: {
+      summary: "Eliminação simples",
+      details: ["Três equipes, com a CAAP Hellhounds direto na final por bye", "Semifinal em MD3 e final em MD5"],
+      standings: "Classificação final",
+    },
+    bracket: {
+      title: "Eliminação simples",
+      regions: [
+        {
+          name: "Chave principal",
+          className: "playoff-bracket",
+          layout: "linked",
+          columns: [
+            {
+              title: "Semifinal",
+              matches: [
+                { code: "Bye", bestOf: "MD3", band: 0, a: "caap_hellhounds", scoreA: 1, bLabel: "Sem adversário", scoreB: 0, winner: "caap_hellhounds" },
+                { code: "Partida 1", label: "Semifinal", bestOf: "MD3", band: 1, a: "axis_anteaters", scoreA: 2, b: "unicamp_tritons_black", scoreB: 0, winner: "axis_anteaters" },
+              ],
+            },
+            {
+              title: "Final",
+              matches: [
+                { code: "Partida 2", label: "Final", bestOf: "MD5", band: 0.5, from: ["Bye", "Partida 1"], a: "caap_hellhounds", scoreA: 3, b: "axis_anteaters", scoreB: 1, winner: "caap_hellhounds" },
+              ],
+            },
+          ],
+          terminalColumn: false,
         },
       ],
     },

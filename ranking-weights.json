@@ -1355,6 +1355,24 @@
         "13-16": 0,
         "17-23": 0
       }
+    },
+    "cpue-2026": {
+      "defaultPhase": "playoffs",
+      "phaseRules": [
+        {
+          "phase": "final",
+          "seriesCodeMin": 2
+        }
+      ],
+      "name": "CPUE 2026",
+      "logo": "assets/tournament-icons/CPUE.png",
+      "teams": 3,
+      "endAt": "2026-12-12T16:31:00",
+      "placementPoints": {
+        "1": 4,
+        "2": 2,
+        "3": 0
+      }
     }
   }
 }

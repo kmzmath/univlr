@@ -1503,6 +1503,25 @@
       ]
     },
     {
+      "id": "cpue-2026",
+      "name": "CPUE 2026",
+      "organizer": "FUPE-SP",
+      "source": "Histórico",
+      "sourceId": "",
+      "startAt": "2026-12-12T11:07:32",
+      "endAt": "2026-12-12T16:31:00",
+      "logo": "assets/tournament-icons/CPUE.png",
+      "folder": "campeonatos/CPUE 2026",
+      "files": [
+        "campeonatos/CPUE 2026/CPUE26_001a_12-12-26_axis_anteaters_13_x_5_unicamp_tritons_black_abyss.json",
+        "campeonatos/CPUE 2026/CPUE26_001b_12-12-26_axis_anteaters_13_x_2_unicamp_tritons_black_haven.json",
+        "campeonatos/CPUE 2026/CPUE26_002a_12-12-26_caap_hellhounds_13_x_10_axis_anteaters_summit.json",
+        "campeonatos/CPUE 2026/CPUE26_002b_12-12-26_caap_hellhounds_10_x_13_axis_anteaters_haven.json",
+        "campeonatos/CPUE 2026/CPUE26_002c_12-12-26_caap_hellhounds_15_x_13_axis_anteaters_corrode.json",
+        "campeonatos/CPUE 2026/CPUE26_002d_12-12-26_caap_hellhounds_13_x_11_axis_anteaters_lotus.json"
+      ]
+    },
+    {
       "id": "e-jia-2023",
       "name": "E-JIA 2023",
       "organizer": "JIA",

@@ -810,15 +810,32 @@
         },
         {
           "from": "2025-09-13",
-          "to": "2026-12-06",
+          "to": "2026-12-12",
           "firstSeenAt": 1757726002029,
-          "lastSeenAt": 1796587418536,
-          "matches": 75,
+          "lastSeenAt": 1797101177273,
+          "matches": 81,
           "source": "auto-json+players-history",
-          "profileConfidence": 1282,
+          "profileConfidence": 1390,
           "players": [
             {
               "slot": 1,
+              "playerId": "BLRGEQ9NUFJm_uP11o5tVKldOd_81USjFxFCTn3xaBzXCgRGrabMIkkDiN9aX7_q9oWOfnqU-qIa7A",
+              "name": "Bodo Glimt",
+              "handle": "larpginger#00000",
+              "firstSeenAt": "2025-09-14",
+              "lastSeenAt": "2026-12-12",
+              "matches": 70,
+              "rounds": 1491,
+              "profileMatches": 70,
+              "profileConfidence": 280,
+              "currentTeam": "axis_anteaters",
+              "teamHistory": [
+                "caap_momentum",
+                "axis_anteaters"
+              ]
+            },
+            {
+              "slot": 2,
               "playerId": "RjUPadFORFz-B2aqGch8sTK1V4kNjdVt3Ui5qFv6vsvDBsu_u9LgmeWZuS-phwU-AZ0G-N04VJEwEg",
               "name": "Zé Gotas",
               "handle": "Zé Kushala#sara",
@@ -835,33 +852,16 @@
               ]
             },
             {
-              "slot": 2,
-              "playerId": "BLRGEQ9NUFJm_uP11o5tVKldOd_81USjFxFCTn3xaBzXCgRGrabMIkkDiN9aX7_q9oWOfnqU-qIa7A",
-              "name": "Bodo Glimt",
-              "handle": "larpginger#00000",
-              "firstSeenAt": "2025-09-14",
-              "lastSeenAt": "2026-12-06",
-              "matches": 64,
-              "rounds": 1360,
-              "profileMatches": 64,
-              "profileConfidence": 256,
-              "currentTeam": "axis_anteaters",
-              "teamHistory": [
-                "caap_momentum",
-                "axis_anteaters"
-              ]
-            },
-            {
               "slot": 3,
               "playerId": "VxEgvij9C0kIixUxozrfeLBfE3MJWRF1vI9xWt31zCKyPKpu_VXAUi2VYSc6vuPR9fdRXNnEsnAwwg",
               "name": "dnk",
               "handle": "dnkzao#kvk",
               "firstSeenAt": "2026-06-06",
-              "lastSeenAt": "2026-12-05",
-              "matches": 44,
-              "rounds": 929,
-              "profileMatches": 44,
-              "profileConfidence": 176,
+              "lastSeenAt": "2026-12-12",
+              "matches": 50,
+              "rounds": 1060,
+              "profileMatches": 50,
+              "profileConfidence": 200,
               "currentTeam": "axis_anteaters",
               "teamHistory": [
                 "axis_aura",
@@ -874,11 +874,11 @@
               "name": "Duduka",
               "handle": "Duduka#kvk",
               "firstSeenAt": "2026-07-09",
-              "lastSeenAt": "2026-12-06",
-              "matches": 36,
-              "rounds": 775,
-              "profileMatches": 36,
-              "profileConfidence": 144,
+              "lastSeenAt": "2026-12-12",
+              "matches": 42,
+              "rounds": 906,
+              "profileMatches": 42,
+              "profileConfidence": 168,
               "currentTeam": "axis_anteaters",
               "teamHistory": [
                 "axis_aura",
@@ -887,6 +887,40 @@
             },
             {
               "slot": 5,
+              "playerId": "iKCYq6N79es9jtrYzAafqop11_aCEUsPMy8rnp2F1Zr2JW1dqBJuEOyd7pOI7jdR78d7T0WFIOCz1Q",
+              "name": "Luqueta",
+              "handle": "Abyss Star#death",
+              "firstSeenAt": "2026-07-13",
+              "lastSeenAt": "2026-12-12",
+              "matches": 32,
+              "rounds": 697,
+              "profileMatches": 32,
+              "profileConfidence": 128,
+              "currentTeam": "axis_anteaters",
+              "teamHistory": [
+                "caap_hellhounds",
+                "axis_anteaters",
+                "caap_hellhounds_black_2024"
+              ]
+            },
+            {
+              "slot": 6,
+              "playerId": "H9nhURrR2gDN2Ghe_WAJVEL6l9kwQx-FyYdgXSFWGlbd25WWYddYOEPDpTNtthxKn-PAl7v489qa8Q",
+              "name": "akrasia",
+              "handle": "memories#1437",
+              "firstSeenAt": "2026-06-13",
+              "lastSeenAt": "2026-12-12",
+              "matches": 29,
+              "rounds": 599,
+              "profileMatches": 29,
+              "profileConfidence": 58,
+              "teamHistory": [
+                "axis_aura",
+                "axis_anteaters"
+              ]
+            },
+            {
+              "slot": 7,
               "playerId": "7Ybz_yG62rugCFS8n7s-E-oh0yGBr5AMWSuO6U9_fFBDpwBLuCXQWyC8lLiMOGKJgMbKMGiaz9rDuw",
               "name": "Vladi",
               "handle": "vladi#juubs",
@@ -904,25 +938,7 @@
               ]
             },
             {
-              "slot": 6,
-              "playerId": "iKCYq6N79es9jtrYzAafqop11_aCEUsPMy8rnp2F1Zr2JW1dqBJuEOyd7pOI7jdR78d7T0WFIOCz1Q",
-              "name": "Luqueta",
-              "handle": "Abyss Star#death",
-              "firstSeenAt": "2026-07-13",
-              "lastSeenAt": "2026-12-06",
-              "matches": 26,
-              "rounds": 566,
-              "profileMatches": 26,
-              "profileConfidence": 104,
-              "currentTeam": "axis_anteaters",
-              "teamHistory": [
-                "caap_hellhounds",
-                "axis_anteaters",
-                "caap_hellhounds_black_2024"
-              ]
-            },
-            {
-              "slot": 7,
+              "slot": 8,
               "playerId": "x-y5AYHGUScgFDk26uzoHB9gnk_XzsVLUDbcDRO6BSoNPPGkS6-ntZQkGyqyeGabIopq3iPnAfnDaQ",
               "name": "SuperPedrin",
               "handle": "AXIS SUPERPDR1N#BAST",
@@ -937,22 +953,6 @@
                 "axis_anteaters",
                 "caap_momentum",
                 "caap_hellhounds"
-              ]
-            },
-            {
-              "slot": 8,
-              "playerId": "H9nhURrR2gDN2Ghe_WAJVEL6l9kwQx-FyYdgXSFWGlbd25WWYddYOEPDpTNtthxKn-PAl7v489qa8Q",
-              "name": "akrasia",
-              "handle": "nostalgia#oldni",
-              "firstSeenAt": "2026-06-13",
-              "lastSeenAt": "2026-12-06",
-              "matches": 23,
-              "rounds": 468,
-              "profileMatches": 23,
-              "profileConfidence": 46,
-              "teamHistory": [
-                "axis_aura",
-                "axis_anteaters"
               ]
             }
           ]
@@ -2711,12 +2711,12 @@
         },
         {
           "from": "2026-04-04",
-          "to": "2026-12-06",
+          "to": "2026-12-12",
           "firstSeenAt": 1775326613530,
-          "lastSeenAt": 1796598608442,
-          "matches": 86,
+          "lastSeenAt": 1797101177273,
+          "matches": 90,
           "source": "auto-json+players-history",
-          "profileConfidence": 1512,
+          "profileConfidence": 1576,
           "players": [
             {
               "slot": 1,
@@ -2724,11 +2724,11 @@
               "name": "sobrunin",
               "handle": "CAAP sobrunin#bea",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-12-06",
-              "matches": 86,
-              "rounds": 1720,
-              "profileMatches": 86,
-              "profileConfidence": 344,
+              "lastSeenAt": "2026-12-12",
+              "matches": 90,
+              "rounds": 1818,
+              "profileMatches": 90,
+              "profileConfidence": 360,
               "currentTeam": "caap_hellhounds",
               "teamHistory": [
                 "caap_hellhounds"
@@ -2740,11 +2740,11 @@
               "name": "Burrito",
               "handle": "CAAP Burrito42#yuki",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-12-06",
-              "matches": 84,
-              "rounds": 1687,
-              "profileMatches": 84,
-              "profileConfidence": 336,
+              "lastSeenAt": "2026-12-12",
+              "matches": 88,
+              "rounds": 1785,
+              "profileMatches": 88,
+              "profileConfidence": 352,
               "currentTeam": "caap_hellhounds",
               "teamHistory": [
                 "usp_stars",
@@ -2758,11 +2758,11 @@
               "name": "Metal",
               "handle": "CAAP Metal#iza",
               "firstSeenAt": "2026-04-04",
-              "lastSeenAt": "2026-10-24",
-              "matches": 77,
-              "rounds": 1534,
-              "profileMatches": 77,
-              "profileConfidence": 308,
+              "lastSeenAt": "2026-12-12",
+              "matches": 81,
+              "rounds": 1632,
+              "profileMatches": 81,
+              "profileConfidence": 324,
               "currentTeam": "caap_hellhounds",
               "teamHistory": [
                 "caap_hellhounds"
@@ -2805,11 +2805,11 @@
               "name": "SuperPedrin",
               "handle": "CAAP SUPERPDR1N#manu",
               "firstSeenAt": "2026-09-19",
-              "lastSeenAt": "2026-12-06",
-              "matches": 22,
-              "rounds": 454,
-              "profileMatches": 22,
-              "profileConfidence": 88,
+              "lastSeenAt": "2026-12-12",
+              "matches": 26,
+              "rounds": 552,
+              "profileMatches": 26,
+              "profileConfidence": 104,
               "currentTeam": "caap_hellhounds",
               "teamHistory": [
                 "axis_anteaters",
@@ -2821,11 +2821,11 @@
               "slot": 7,
               "playerId": "BocJJl38nmMIV5WkkNHV1eKyWJeHc7wHYEcReOpWSlBSd82LcwjUms23R9HpU5NND6IBeQdxPRmYXg",
               "name": "Anzy",
-              "handle": "anzy ay лол#栄える",
+              "handle": "CAAP anzy#dois",
               "firstSeenAt": "2026-12-05",
-              "lastSeenAt": "2026-12-06",
-              "matches": 9,
-              "rounds": 186,
+              "lastSeenAt": "2026-12-12",
+              "matches": 13,
+              "rounds": 284,
               "profileMatches": 0,
               "profileConfidence": 0,
               "currentTeam": "caap_malditos",
@@ -12092,12 +12092,12 @@
         },
         {
           "from": "2026-05-16",
-          "to": "2026-09-27",
+          "to": "2026-12-12",
           "firstSeenAt": 1778960109137,
-          "lastSeenAt": 1790540388948,
-          "matches": 22,
+          "lastSeenAt": 1797086596406,
+          "matches": 24,
           "source": "auto-json+players-history",
-          "profileConfidence": 406,
+          "profileConfidence": 446,
           "players": [
             {
               "slot": 1,
@@ -12105,11 +12105,11 @@
               "name": "Makola",
               "handle": "makola#deft",
               "firstSeenAt": "2026-05-16",
-              "lastSeenAt": "2026-09-27",
-              "matches": 19,
-              "rounds": 368,
-              "profileMatches": 19,
-              "profileConfidence": 76,
+              "lastSeenAt": "2026-12-12",
+              "matches": 21,
+              "rounds": 401,
+              "profileMatches": 21,
+              "profileConfidence": 84,
               "currentTeam": "unicamp_tritons_black",
               "teamHistory": [
                 "unicamp_tritons_black",
@@ -12122,11 +12122,11 @@
               "name": "MV",
               "handle": "TTS Mv#0611",
               "firstSeenAt": "2026-05-16",
-              "lastSeenAt": "2026-09-27",
-              "matches": 19,
-              "rounds": 368,
-              "profileMatches": 19,
-              "profileConfidence": 76,
+              "lastSeenAt": "2026-12-12",
+              "matches": 21,
+              "rounds": 401,
+              "profileMatches": 21,
+              "profileConfidence": 84,
               "currentTeam": "unicamp_tritons_black",
               "teamHistory": [
                 "unicamp_tritons_black",
@@ -12139,11 +12139,11 @@
               "name": "Zap",
               "handle": "Whatsapp#ZAPP",
               "firstSeenAt": "2026-05-16",
-              "lastSeenAt": "2026-09-12",
-              "matches": 15,
-              "rounds": 285,
-              "profileMatches": 15,
-              "profileConfidence": 60,
+              "lastSeenAt": "2026-12-12",
+              "matches": 17,
+              "rounds": 318,
+              "profileMatches": 17,
+              "profileConfidence": 68,
               "currentTeam": "unicamp_tritons_black",
               "teamHistory": [
                 "unicamp_tritons_black",
@@ -12190,11 +12190,11 @@
               "name": "Drs",
               "handle": "drs1 rei de itu#banco",
               "firstSeenAt": "2026-05-16",
-              "lastSeenAt": "2026-09-12",
-              "matches": 10,
-              "rounds": 191,
-              "profileMatches": 10,
-              "profileConfidence": 40,
+              "lastSeenAt": "2026-12-12",
+              "matches": 12,
+              "rounds": 224,
+              "profileMatches": 12,
+              "profileConfidence": 48,
               "currentTeam": "unicamp_tritons_black",
               "teamHistory": [
                 "unicamp_tritons_black",
@@ -12203,6 +12203,22 @@
             },
             {
               "slot": 7,
+              "playerId": "96fH2sGFsgNOsId_tcw8BO2XZ1khJ-bdW37MOLBc0mDJQY9fMeCbEVeLUa9npadHKIfkL46g4kTYQw",
+              "name": "Mdz",
+              "handle": "Mdz#6661",
+              "firstSeenAt": "2026-09-27",
+              "lastSeenAt": "2026-12-12",
+              "matches": 6,
+              "rounds": 110,
+              "profileMatches": 6,
+              "profileConfidence": 24,
+              "currentTeam": "unicamp_tritons_black",
+              "teamHistory": [
+                "unicamp_tritons_black"
+              ]
+            },
+            {
+              "slot": 8,
               "playerId": "sfcj9AOR1JL5XG_lFn3tWPNfreMOtwRVwCzFICqlelt6Y1bsuFOMYk7XjG3I83FqNn1GkF1qI_AcDw",
               "name": "Strannik",
               "handle": "Strannik#errer",
@@ -12212,22 +12228,6 @@
               "rounds": 112,
               "profileMatches": 6,
               "profileConfidence": 12,
-              "teamHistory": [
-                "unicamp_tritons_black",
-                "unicamp_tritons_red"
-              ]
-            },
-            {
-              "slot": 8,
-              "playerId": "88G6xgaAAef5qemLkAbm_UEo1nWCPnK1V7WQBy49e1BS4cCCAVOi16Ml33pCXqu6FrPnfVZu6c--QA",
-              "name": "piva",
-              "handle": "pivA#TTS",
-              "firstSeenAt": "2026-07-25",
-              "lastSeenAt": "2026-08-15",
-              "matches": 5,
-              "rounds": 97,
-              "profileMatches": 5,
-              "profileConfidence": 10,
               "teamHistory": [
                 "unicamp_tritons_black",
                 "unicamp_tritons_red"

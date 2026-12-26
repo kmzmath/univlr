@@ -107,7 +107,9 @@ const TROPHY_ART_FILES = new Set([
   "jubs-etapa-presencial-campeao.png",
   "marica-games-2026-campeao.png",
   "rivvalsgg-campeao.png",
+  "totale-inters-campeao.png",
   "unicup-rj-campeao.png",
+  "univava-playoffs-campeao.png",
 ]);
 const DAY_MS = 24 * 60 * 60 * 1000;
 const WEEK_MS = 7 * DAY_MS;
@@ -309,7 +311,7 @@ const CAMPEONATOS_COM_ETAPAS = [
     etapas: [
       { id: "jubs-etapa-presencial", nome: "Etapa Presencial", nivel: 1 },
       { id: "jubs-fase-inicial", nome: "Fase Inicial", nivel: 2 },
-      { id: "jubs-pre-jubs-sp", nome: "Pré-JUBS SP", nivel: 1, paralela: true, artigo: "do" },
+      { id: "jubs-pre-jubs-sp", nome: "Pré-JUBS SP", nivel: 3 },
     ],
   },
   {
@@ -17399,7 +17401,7 @@ const TOURNAMENT_OVERRIDES = {
   "astra-cup": {
     mvp: "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw",
     evps: [
-      "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw", // SeaOfWaves
+      "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw", // Sea
       "zcRFQ5ldWqETHkJqN0L6meOnVAOE8d1KKueLCWOILAT5olCXgImIJdZmPlFKQTbFpXEYsW6LotWmdw", // Violetx
     ],
     name: "Astra Cup Inclusivo",
@@ -20064,7 +20066,7 @@ const TOURNAMENT_OVERRIDES = {
     mvp: "xd_aIw-aJY33L7jzNXUAaq7otV2awvJEpEIH4mY03yeRmQBMOdkIRCINQOp1S8olkclt46jse7IybQ",
     evps: [
       "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw", // lule
-      "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ", // JubsAzvd
+      "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ", // Jubz
       "zcRFQ5ldWqETHkJqN0L6meOnVAOE8d1KKueLCWOILAT5olCXgImIJdZmPlFKQTbFpXEYsW6LotWmdw", // Violetx
     ],
     organizer: "AcadArena",
@@ -20180,8 +20182,8 @@ const TOURNAMENT_OVERRIDES = {
     mvp: "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw",
     evps: [
       "92Ej2gzONcUNrMVuzL0V6Q05sV5qNnHBAJ-kQa8hsxVe3XcPNIWB5vDOuk1QA28KPduBjptdZCU-EA", // manuMist
-      "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ", // JubsAzvd
-      "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA", // InstinctSoneca
+      "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ", // Jubz
+      "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA", // Lau
     ],
     organizer: "AcadArena",
     organizerLogo: "assets/organizers-logos/logo_AcadArena.png",
@@ -34173,7 +34175,7 @@ function tournamentGeralVisao(event, matches, standings) {
 function tournamentDesfechoDaEtapa(etapa) {
   const linhas = trophyPlacementRows(etapa);
   const campea = linhas.find((row, indice) => trophyPlacementInfo(row, indice)?.value === 1);
-  if (campea) return `Campeã: ${tournamentTeamById(etapa, campea.id || campea.teamId)?.name || "-"}`;
+  if (campea) return `${eventoDaTrofeu(etapa) ? "Campeã" : "1º lugar"}: ${tournamentTeamById(etapa, campea.id || campea.teamId)?.name || "-"}`;
   const vagas = linhas.filter((row) => placementIsQualified(placementRawValue(row))).length;
   if (vagas) return `${vagas} ${vagas === 1 ? "classificada" : "classificadas"}`;
   return etapa.status || "";
@@ -40042,13 +40044,20 @@ function teamStateBadge(team) {
   return `<span class="state-badge">${flag}<span>${escapeHtml(stateLabel)}</span></span>`;
 }
 
+// Etapa que so leva a outra (nivel 2 em diante) nao da trofeu, mesmo com colocacao de
+// 1 a 6: o Pré-JUBS SP e fase do JUBS, nao um campeonato (dono, 26/12/2026).
+function eventoDaTrofeu(event) {
+  const campeonato = campeonatoDaEtapa(event);
+  return !campeonato || campeonato.niveis.get(event.id) === 1;
+}
+
 function teamTrophyAchievements(team, { includeInherited = true } = {}) {
   if (!team?.id) return [];
   const rows = [];
   const inherited = includeInherited ? rankingSuccessionAliases(state.db?.teams || [], state.db?.matches || [], Date.now()) : new Map();
   const origins = new Set([team.id, ...[...inherited].filter(([, row]) => row.to === team.id).map(([id]) => id)]);
   for (const event of visibleTournaments()) {
-    if (!eventIsDone(event)) continue;
+    if (!eventIsDone(event) || !eventoDaTrofeu(event)) continue;
     const placements = trophyPlacementRows(event);
     placements.forEach((row, index) => {
       const teamId = row.id || row.teamId;
@@ -43523,7 +43532,7 @@ function medalhasDasEquipes(eventos) {
   const cadastradas = new Set((state.db?.teams || []).map((team) => team.id));
   const trofeus = new Map();
   eventos.forEach((event) => {
-    if (!eventIsDone(event)) return;
+    if (!eventIsDone(event) || !eventoDaTrofeu(event)) return;
     trophyPlacementRows(event).forEach((row, index) => {
       const teamId = row.id || row.teamId;
       if (!cadastradas.has(teamId)) return;
@@ -46611,6 +46620,10 @@ const HISTORICAL_PLAYER_ROUTE_ALIASES = {
   "sweepzz": "swpz",
   "balalov3-s2": "balalov3",
   "harry-kane-9": "suvas",
+  "stellaloretti": "sloretti",
+  "jubsazvd": "jubz",
+  "instinctsoneca": "lau",
+  "seaofwaves": "sea",
 };
 
 function playerById(id) {

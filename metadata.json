@@ -3548,22 +3548,22 @@
       "lineup": [
         {
           "slot": 1,
-          "name": "stellaloretti",
-          "role": "titular"
+          "name": "Sloretti",
+          "role": "reserva"
         },
         {
           "slot": 2,
-          "name": "JubsAzvd",
+          "name": "Jubz",
           "role": "titular"
         },
         {
           "slot": 3,
-          "name": "SeaOfWaves",
-          "role": "reserva"
+          "name": "Sea",
+          "role": "titular"
         },
         {
           "slot": 4,
-          "name": "InstinctSoneca",
+          "name": "Lau",
           "role": "titular"
         },
         {
@@ -12860,7 +12860,7 @@
     },
     {
       "id": "WOjQlhXcRrpVELVV7cglLJa2xdKfpaA07nLJb11eGBraJOFjf6gMBq-eK_GGsl91-mFtLWkHNyFiHQ",
-      "name": "stellaloretti",
+      "name": "Sloretti",
       "puuid": "WOjQlhXcRrpVELVV7cglLJa2xdKfpaA07nLJb11eGBraJOFjf6gMBq-eK_GGsl91-mFtLWkHNyFiHQ",
       "currentTeam": "macklogic_rainbow",
       "teamHistory": [
@@ -12874,7 +12874,7 @@
     },
     {
       "id": "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ",
-      "name": "JubsAzvd",
+      "name": "Jubz",
       "puuid": "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ",
       "currentTeam": "macklogic_rainbow",
       "teamHistory": [
@@ -12887,7 +12887,7 @@
     },
     {
       "id": "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw",
-      "name": "SeaOfWaves",
+      "name": "Sea",
       "puuid": "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw",
       "currentTeam": "macklogic_rainbow",
       "teamHistory": [
@@ -12915,7 +12915,7 @@
     },
     {
       "id": "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA",
-      "name": "InstinctSoneca",
+      "name": "Lau",
       "puuid": "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA",
       "currentTeam": "macklogic_rainbow",
       "teamHistory": [
@@ -13454,7 +13454,7 @@
         "乙ordaИ 乡#Mile",
         "乙ordaИ   乡#Mile"
       ],
-      "photo": ""
+      "photo": "assets/player-photos/inatel/zordan.png"
     },
     {
       "id": "MSn77vE5YCE18kO5HwGDoS65v2WxSzvPp-4zCWFqmzRao9ju-hBfo2EMordKpUfDClIRmqb8oZ94cg",
@@ -13473,7 +13473,7 @@
         "NicotiNaa#ghoul",
         "NicotiNaaa#ghoul"
       ],
-      "photo": ""
+      "photo": "assets/player-photos/inatel/nicotina.png"
     },
     {
       "id": "H-MX6cgFPqs3LrUPpP1QH48Fc6Km4-losUPqn9Gd5Mb_sGZu786LLu0PdRoXvzHh7f2X7Kg8vjV9HA",
@@ -13488,7 +13488,7 @@
         "Kauan#Júlia",
         "疲れた#Júlia"
       ],
-      "photo": ""
+      "photo": "assets/player-photos/inatel/kauan.png"
     },
     {
       "id": "NjfE2Ue-oRGGyox6ZVvlX2ph4i7x60k9Ra5r1TDwyIXbK91D_prjr70omWRwl_LuYMsopDyS3ECh9Q",
@@ -13517,7 +13517,7 @@
       "nickHistory": [
         "INTL DaviPsadelo#sfc"
       ],
-      "photo": ""
+      "photo": "assets/player-photos/inatel/davipsadelo.png"
     },
     {
       "id": "lybYTNHTYvzuVs-cfYHFPAwNplyIFN1BreLAVUjW8ODAQ4vYUocEjsesnfeoG02DZiK-0MZosxmPlQ",
@@ -14775,7 +14775,7 @@
       "nickHistory": [
         "badaBIGBOSS#bagre"
       ],
-      "photo": ""
+      "photo": "assets/player-photos/ceub_octopus_vulgaris/bada.png"
     },
     {
       "id": "fnCXpUis02Mye-HcIn-pIag7BVg2JWgJaq4_hbVsPcoetrHcTA4RnpQWkw1y3zhFCqKQG_RDE-NC-g",
@@ -15080,7 +15080,7 @@
         "anzy ay лол#栄える",
         "CAAP anzy#dois"
       ],
-      "photo": ""
+      "photo": "assets/player-photos/caap_malditos/anzy.png"
     },
     {
       "id": "E3ivYGaicB2XlnMhnolVgM0wf7s-1z7f3Xq8YCQtFgMsBw-I8ZFrfKmDgEeh7kD_k7P_AdfFuR20kg",

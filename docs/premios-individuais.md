@@ -73,7 +73,7 @@ evps: [
 
 ## Decisões do dono (15/12/2026)
 
-- **Etapas paralelas** (Off Season e Practice do LBEU, Pré-JUBS SP) não premiam.
+- **Etapas paralelas** (Off Season e Practice do LBEU) não premiam. O Pré-JUBS SP também não: é a primeira etapa do JUBS 2026 (26/12/2026) e não dá troféu.
 - **Campeonato sem campeão no site** (Pré-JUBS, LPE) fica sem prêmio.
 - **Quando o 1º da conta não é da campeã, o MVP vai para o melhor da campeã.** Foi o caso de 5 campeonatos:
 

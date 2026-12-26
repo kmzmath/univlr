@@ -15677,7 +15677,7 @@
             {
               "slot": 1,
               "playerId": "WEL2mP0WybVR5rcsrRGEhxDragP-79sxDaGjdNsInBl5EAqNRVsUq0uQwyRnLCF4iYVyqvFoJ0BBEQ",
-              "name": "JubsAzvd",
+              "name": "Jubz",
               "handle": "Jubz 山#dcn16",
               "firstSeenAt": "2026-06-20",
               "lastSeenAt": "2026-11-08",
@@ -15725,7 +15725,7 @@
             {
               "slot": 4,
               "playerId": "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw",
-              "name": "SeaOfWaves",
+              "name": "Sea",
               "handle": "Sea#dora",
               "firstSeenAt": "2026-06-20",
               "lastSeenAt": "2026-11-08",
@@ -15742,7 +15742,7 @@
             {
               "slot": 5,
               "playerId": "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA",
-              "name": "InstinctSoneca",
+              "name": "Lau",
               "handle": "instinct#lala",
               "firstSeenAt": "2026-08-08",
               "lastSeenAt": "2026-10-10",
@@ -15758,7 +15758,7 @@
             {
               "slot": 6,
               "playerId": "WOjQlhXcRrpVELVV7cglLJa2xdKfpaA07nLJb11eGBraJOFjf6gMBq-eK_GGsl91-mFtLWkHNyFiHQ",
-              "name": "stellaloretti",
+              "name": "Sloretti",
               "handle": "Sloretti#teté",
               "firstSeenAt": "2026-06-20",
               "lastSeenAt": "2026-10-10",
@@ -20800,8 +20800,20 @@
             },
             {
               "slot": 2,
+              "playerId": "rRyXlRlM15UiKQXjqkoBh3DSxwia6Yk8eDcb6qN7yaFqkfveyyksYzkC_tZvDBJsjn-gIbxQK_3p-w",
+              "name": "JuHornet",
+              "handle": "237 JuHornet#YKGG",
+              "firstSeenAt": "2026-10-17",
+              "lastSeenAt": "2026-10-17",
+              "matches": 2,
+              "rounds": 29,
+              "profileMatches": 0,
+              "profileConfidence": 0
+            },
+            {
+              "slot": 3,
               "playerId": "DpKN_eGJaVSBRddfDE72xX67drRNAKrUG42Ys9vC5nlI__06S4XLPRK0g7rwC3n4aMgmtYSg51IzeA",
-              "name": "InstinctSoneca",
+              "name": "Lau",
               "handle": "instinct#lala",
               "firstSeenAt": "2026-10-17",
               "lastSeenAt": "2026-10-17",
@@ -20813,18 +20825,6 @@
               "teamHistory": [
                 "macklogic_rainbow"
               ]
-            },
-            {
-              "slot": 3,
-              "playerId": "rRyXlRlM15UiKQXjqkoBh3DSxwia6Yk8eDcb6qN7yaFqkfveyyksYzkC_tZvDBJsjn-gIbxQK_3p-w",
-              "name": "JuHornet",
-              "handle": "237 JuHornet#YKGG",
-              "firstSeenAt": "2026-10-17",
-              "lastSeenAt": "2026-10-17",
-              "matches": 2,
-              "rounds": 29,
-              "profileMatches": 0,
-              "profileConfidence": 0
             },
             {
               "slot": 4,
@@ -23915,7 +23915,7 @@
             {
               "slot": 5,
               "playerId": "IQJ_LyqixMEtwZyUdrmmUxJqny1IyNj7SuegaCvD03x2Kidmcn5KrwsNiHLJ73jDIGGtpqBLmi9sJw",
-              "name": "SeaOfWaves",
+              "name": "Sea",
               "handle": "Sea#dora",
               "firstSeenAt": "2023-09-16",
               "lastSeenAt": "2023-09-30",
@@ -27041,23 +27041,8 @@
             },
             {
               "slot": 2,
-              "playerId": "F933UT9WIRiBenD0gC6P3MAUzqp9bj-MAl9NhsQSBlddm3BRMvSYdJ-aaiLRwTUO3PQyfWIBfU5cuw",
-              "name": "snuffs",
-              "handle": "snuffs#SNFFS",
-              "firstSeenAt": "2025-05-10",
-              "lastSeenAt": "2025-07-12",
-              "matches": 9,
-              "rounds": 161,
-              "profileMatches": 9,
-              "profileConfidence": 18,
-              "teamHistory": [
-                "fm_alligators"
-              ]
-            },
-            {
-              "slot": 3,
               "playerId": "WOjQlhXcRrpVELVV7cglLJa2xdKfpaA07nLJb11eGBraJOFjf6gMBq-eK_GGsl91-mFtLWkHNyFiHQ",
-              "name": "stellaloretti",
+              "name": "Sloretti",
               "handle": "Sloretti#teté",
               "firstSeenAt": "2025-05-10",
               "lastSeenAt": "2025-07-12",
@@ -27068,6 +27053,21 @@
               "currentTeam": "macklogic_rainbow",
               "teamHistory": [
                 "macklogic_rainbow",
+                "fm_alligators"
+              ]
+            },
+            {
+              "slot": 3,
+              "playerId": "F933UT9WIRiBenD0gC6P3MAUzqp9bj-MAl9NhsQSBlddm3BRMvSYdJ-aaiLRwTUO3PQyfWIBfU5cuw",
+              "name": "snuffs",
+              "handle": "snuffs#SNFFS",
+              "firstSeenAt": "2025-05-10",
+              "lastSeenAt": "2025-07-12",
+              "matches": 9,
+              "rounds": 161,
+              "profileMatches": 9,
+              "profileConfidence": 18,
+              "teamHistory": [
                 "fm_alligators"
               ]
             },

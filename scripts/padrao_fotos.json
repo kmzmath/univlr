@@ -96,7 +96,7 @@
   "chao": false
  },
  "azure_bears/andre_new.png": {
-  "sha": "2cc81f759b5174ee93074ac49fc1772afe3cca5ddcbb6fcad506fcf457a7f0dc",
+  "sha": "cce8cdc8691e9e83f11fc61a5e20fa14e228d30083f12681c000013b0f11779c",
   "escala": 1.0,
   "intacta": true,
   "chao": false
@@ -114,15 +114,15 @@
   "chao": false
  },
  "azure_bears/greinzera_new.png": {
-  "sha": "5a3462aa16b0595d80011dbe14f9449a7d359d8726ef7d541c1f38be72048419",
+  "sha": "e26b62b6bdf2dc9ead907d77b3a97e169ca9c619962676c291f27fc4f568de8c",
   "escala": 1.0,
   "intacta": true,
   "chao": false
  },
  "azure_bears/kick.png": {
-  "sha": "0b8d3e76a40bafebbbdfa954400bdc69857ced09513b0a8978b4fb2a4ca25dd4",
-  "escala": 0.864,
-  "intacta": false,
+  "sha": "06e4a3df9f612f3d80763845db3f49971a88b088ea801502094cef97abad92a3",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "azure_bears/lacerdao.png": {
@@ -138,15 +138,15 @@
   "chao": false
  },
  "azure_bears/pim_new.png": {
-  "sha": "af676703affda9618183cfe4b6b879e9639e4f7693151460b2aae5f93a6f6b84",
-  "escala": 0.906,
-  "intacta": false,
+  "sha": "4c85f0af8c0e14e0ec7ccd54861326d0c0c480d420ac19a6f8ee8c6d5e2c37fe",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "azure_bears/scherbi.png": {
-  "sha": "760e7524aca7389d71734d771db4cef5fa0edafa48514618aaa3f9b123b64ebb",
-  "escala": 0.918,
-  "intacta": false,
+  "sha": "ab2d436e72859ee0abd9883b319fb832f4006daa5978a122b3c39b7723b119a7",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "azure_bears/skydvjj.png": {
@@ -174,9 +174,9 @@
   "chao": false
  },
  "azure_bears/taek_new.png": {
-  "sha": "59e3b08eb079e34a9d6cd91b8651a69273c508f4774c09f36d37f12359c9bce0",
-  "escala": 1.346,
-  "intacta": false,
+  "sha": "739b70f90be1df8f08304e9d390be5876511adcc9ec64d55a56cc494d6131d2e",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "azure_bears/washin.png": {
@@ -263,10 +263,16 @@
   "intacta": false,
   "chao": false
  },
- "ceub_octopus/Jotave.png": {
-  "sha": "aa4b9c0c086bd4ee8e4b6aabd0df83876c3c53e8ecb7595669651f293c6b0ad8",
+ "caap_malditos/anzy.png": {
+  "sha": "c51b1cfeb8e26d151eeea43a979d2fe25d5ee50085a7c4412eb062715264e02e",
   "escala": 1.0,
-  "intacta": false,
+  "intacta": true,
+  "chao": false
+ },
+ "ceub_octopus/Jotave.png": {
+  "sha": "f899390977a3a202c5bc5cfe033c2f4331d589cd31cd2cd07a7c77c156a65934",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "ceub_octopus/chadu.png": {
@@ -276,9 +282,9 @@
   "chao": false
  },
  "ceub_octopus/chadu_new.png": {
-  "sha": "35fa2a0fccf270e33bfa4f6bebf94579656ec055cdb50104df64bdad12ecb244",
-  "escala": 1.174,
-  "intacta": false,
+  "sha": "600701793d4478e2b3fb10fce94d5addd61616fcf03d3a77f536ef1f6f6b7c0b",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "ceub_octopus/gbz.png": {
@@ -288,9 +294,9 @@
   "chao": false
  },
  "ceub_octopus/gbz_new.png": {
-  "sha": "884e41705fffb1f0aa84b8ef0a9ece67a63145c543eee4e109f3366ab411f043",
-  "escala": 1.236,
-  "intacta": false,
+  "sha": "eb24df62840c24ab7d4bebc601593c075040386e028a34dfbaa2a76b6ea93f7a",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "ceub_octopus/kzr.png": {
@@ -312,9 +318,9 @@
   "chao": false
  },
  "ceub_octopus/reyblock_new.png": {
-  "sha": "2e0e649612c45a5734a646c9a707253f351593e4f2be7ee403640fb1c17b27c0",
-  "escala": 1.171,
-  "intacta": false,
+  "sha": "a04b7930a4c590c0b3427f66e54adc86d0f6f4689aa86a565e4fe2bacd4944d1",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "ceub_octopus/seki.png": {
@@ -324,9 +330,9 @@
   "chao": false
  },
  "ceub_octopus/seki_new.png": {
-  "sha": "e363ed591a6771ac391b085ec43a61735540303b1a7c4f3e3100469975961211",
-  "escala": 1.205,
-  "intacta": false,
+  "sha": "52984575a625939777fa79b533ec2f194aca8d4e19580c992ea48afcfa39e05d",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "ceub_octopus_vulgaris/DANTE.png": {
@@ -355,6 +361,12 @@
  },
  "ceub_octopus_vulgaris/TANIZAKI.png": {
   "sha": "716dc51150a342b699172dc6aa8aa38d93507d0faaae237b5940115481c54718",
+  "escala": 1.0,
+  "intacta": true,
+  "chao": false
+ },
+ "ceub_octopus_vulgaris/bada.png": {
+  "sha": "d397f1b549a331a502f9dc81a94f4745ef3458dff53aea334dd8ae8adfc4e2a2",
   "escala": 1.0,
   "intacta": true,
   "chao": false
@@ -393,6 +405,30 @@
   "sha": "08da9876e8cf5b4e41dc6fe26738ae89e619e3b53ccf1e201da72a328f31effc",
   "escala": 0.866,
   "intacta": false,
+  "chao": false
+ },
+ "inatel/davipsadelo.png": {
+  "sha": "b4256ff1afe2aed92412ec4eb0f903e59f50bcf02e1842d6899ded951eceda0f",
+  "escala": 1.0,
+  "intacta": true,
+  "chao": false
+ },
+ "inatel/kauan.png": {
+  "sha": "8f16be3b36a724e24b1552da9a1c3b0f63b1242a9d5a4ec02321706527ec8b7b",
+  "escala": 1.0,
+  "intacta": true,
+  "chao": false
+ },
+ "inatel/nicotina.png": {
+  "sha": "b2df8f4ed54dc459bf3789ca7010087b55d153fb6238cbea6a3b42aff5324f44",
+  "escala": 1.0,
+  "intacta": true,
+  "chao": false
+ },
+ "inatel/zordan.png": {
+  "sha": "dce6f908e8214f4f3a7e93e1a43c50083b30e90f3b6d771ef75b762f9c39e250",
+  "escala": 1.0,
+  "intacta": true,
   "chao": false
  },
  "macklogic/Katojin.png": {

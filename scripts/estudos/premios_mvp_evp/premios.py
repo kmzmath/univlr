@@ -84,6 +84,7 @@ def decisivo(m):
 
 # ---------- campeonatos ----------
 # Espelho de CAMPEONATOS_COM_ETAPAS (app.js): etapa que decide, grupos/suico, classificatorias em ordem, paralelas.
+# O Pre-JUBS SP virou a primeira etapa do JUBS em 26/12/2026; aqui segue fora da conta, como nos premios aprovados.
 COM_ETAPAS = [
  ('alianca-2023-2', 'Copa Aliança 2023.2', 'univava', 'alianca-2023-2-playoffs', ['alianca-2023-2-fase-de-grupos'], ['alianca-2023-2-classificatoria'], []),
  ('alianca-2024-1', 'Copa Aliança 2024.1', 'univava', 'alianca-2024-playoffs', ['alianca-2024-grupos'], ['alianca-2024-classificatoria-1', 'alianca-2024-classificatoria-2'], []),

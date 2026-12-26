@@ -204,6 +204,10 @@ const renderiza = (hash) => {
   const lbeu = renderiza("#/events/lbeu-2025-1-split").split("vp-camp-etapas-setas")[1].split("</nav>")[0];
   const ordemLbeu = [...lbeu.matchAll(/class="vp-etapa-bloco([^"]*)"[^>]*><strong>([^<]+)/g)].map((m) => `${m[2]}${m[1].includes("paralela") ? " (paralela)" : ""}`);
   assert.deepStrictEqual(ordemLbeu, ["Geral", "Fase Suíça", "Championship", "Practice (paralela)", "Off Season (paralela)"], "paralelas retas no fim da faixa");
+  const jubs = renderiza("#/events/jubs-2026");
+  const ordemJubs = [...jubs.split("vp-camp-etapas-setas")[1].split("</nav>")[0].matchAll(/<strong>([^<]+)/g)].map((m) => m[1]);
+  assert.deepStrictEqual(ordemJubs, ["Geral", "Pré-JUBS SP", "Fase Inicial", "Etapa Presencial"], "Pré-JUBS SP e a primeira etapa do JUBS 2026");
+  assert(jubs.includes("1º lugar: PUCC Cardinals") && !jubs.includes("Paralela"), "o desfecho do Pré-JUBS SP nao diz campea");
   const sozinho = renderiza("#/events/aoc");
   assert(!sozinho.includes("vp-camp-etapas"), "campeonato sozinho nao tem faixa");
 }
@@ -269,7 +273,8 @@ const renderiza = (hash) => {
   };
   assert.strictEqual(trofeu("ceub_octopus", "jubs-etapa-presencial"), "Campeão, JUBS 2026 - Goiás");
   assert.strictEqual(trofeu("wolf_gaming", "lbeu-2025-1-split-off-season"), "Campeão da Off Season, LBEU 2025 - 1º Split");
-  assert.strictEqual(trofeu("pucc_cardinals", "jubs-pre-jubs-sp"), "Campeão do Pré-JUBS SP, JUBS 2026 - Goiás");
+  assert(![...context.teamTrophyAchievements(context.teamById("pucc_cardinals"), { includeInherited: false })].some((item) => item.event.id === "jubs-pre-jubs-sp"), "Pré-JUBS SP e fase do JUBS e nao da trofeu");
+  assert(![...context.medalhasDasEquipes(context.visibleTournaments()).keys()].some((chave) => chave.startsWith("jubs-pre-jubs-sp|")), "nem medalha no quadro de trofeus");
   assert.strictEqual(trofeu("ceub_octopus", "aoc"), "Campeão, AOC");
   assert.strictEqual(context.rotuloDoTrofeuEmTexto({ event: ev("jubs-etapa-presencial"), placementLabel: "MVP", trophyKey: "mvp" }), "MVP, JUBS 2026 - Goiás");
   const capa = context.teamCapaTrofeus([...context.teamTrophyAchievements(context.teamById("ceub_octopus"), { includeInherited: false })]);
@@ -463,7 +468,7 @@ for (const camp of cadastro) {
   assert.strictEqual(destino("alianca-2023-2-classificatoria", "alianca-2024-1"), "alianca-2024-1", "uma de la, duas aqui: Geral");
   assert.strictEqual(destino("alianca-2024-1", "copa-alianca-2025"), "copa-alianca-2025", "do Geral, o Geral");
   assert.strictEqual(destino("jubs-2024-presencial", "jubs-2026"), "jubs-etapa-presencial", "JUBS: Etapa Presencial");
-  assert.strictEqual(destino("jubs-pre-jubs-sp", "jubs-2025"), "jubs-2025", "paralela sem par: Geral");
+  assert.strictEqual(destino("jubs-pre-jubs-sp", "jubs-2025"), "jubs-2025", "degrau sem par: Geral");
   assert.strictEqual(destino("lbeu-2025-1-split-practice", "lbeu-2025-2-split"), "lbeu-2025-2-split-practice", "LBEU por nome");
 
   const html = renderiza("#/events/alianca-2024-playoffs/mapas");

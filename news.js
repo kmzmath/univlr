@@ -890,19 +890,23 @@
     const relogio = setInterval(() => (raiz.isConnected ? passo() : clearInterval(relogio)), 1000);
   }
 
-  // ?n=25 leva para "Nº 25: ..." (os links /top25/<ano>/<nick>). O n sai do endereco depois:
+  // ?n=25 leva para "Nº 25: ..." (os links /top25/<ano>/<posicao>), ou para a vaga com a
+  // contagem, se ainda nao saiu. O n sai do endereco depois:
   // a pagina se redesenha sozinha as vezes, e nao pode puxar de volta quem ja rolou.
   function vaiParaPosicao(raiz) {
     const n = routeQuery().get("n");
-    const alvo = n && [...raiz.querySelectorAll("h2")].find((h) => h.textContent.startsWith(`Nº ${n}:`));
+    if (!n) return;
+    const texto = [...raiz.querySelectorAll("h2")].find((h) => h.textContent.startsWith(`Nº ${n}:`));
+    const alvo = texto || [...raiz.querySelectorAll(".rv-n")].find((x) => x.textContent === `Nº ${n}`)?.parentElement;
     if (!alvo) return;
+    const rola = () => alvo.scrollIntoView({ block: texto ? "start" : "center" });
     // a medida das artes segura a altura antes de elas carregarem
     raiz.querySelectorAll('img[alt*=" do Top 25 "]').forEach((img) => { img.width = 1080; img.height = 1350; });
     requestAnimationFrame(() => requestAnimationFrame(async () => {
-      alvo.scrollIntoView();
+      rola();
       await document.fonts?.ready;
       if (!alvo.isConnected) return;
-      alvo.scrollIntoView();
+      rola();
       history.replaceState(history.state, "", location.hash.split("?")[0]);
     }));
   }

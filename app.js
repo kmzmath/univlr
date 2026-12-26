@@ -41868,8 +41868,8 @@ const TOP20_DO_ANO = {
       "qv0Yl9INw0nfgwNs9TrLe558jPgKjZngAzcqDiMa80Hf5zBRPAU0Mu7NyYVYrfZjz-HeCoOzaznmQA", // 5 darnubra
       "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // 6 André
       "sUUFPOjuKmXP9PxUz7d5YqJCuDRl0a9yyvXxV_19xOQMCGxI4XjZwbkuxhW9fK5B-S0QkHeyweh_gg", // 7 Fijora
-      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // 8 Bielmonster
-      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // 9 leo
+      "NV1Gt2z4ujrmAZfMyr7AKPCidhlM6A1rsTMIA1Y62fZig0TK0xIh72JUIygHRKiGko41ZhsLCAYxIQ", // 8 leo
+      "D1U4-SjdnNJyKNadAnYWeGEVP5-Nfh3_qTpiDKRnCx3tWIcY9vmzm5M2vRT00ij79FGzeyMWTqgexA", // 9 Bielmonster
       "ADKR6jiuI7yTfk3UP4H0DPkVrE2ZlLaGDCAGpoH5b2W06dyyp6AoKbbhBkbtevyfvAXS843D9i5oqA", // 10 falcomer
       "zHSSIy9_cfLOQu-6x44NZP0gyheTKwWprEcHF_nfT60zFSaC9TCFmMiczxiqKvPaImVDPrIpK_u6_A", // 11 dntDan
       "ZSViQUohmL_SYIBeMKxv62F4juuaRwBtUv9kQylbVctx8yxNkOkOC777n7cSCi08_zkyXXA2JZsvTw", // 12 cks
@@ -41879,11 +41879,11 @@ const TOP20_DO_ANO = {
       "dhZG1J2Fpx_6Q-4RAKkaJUk_KKT0yPiZsZvVXzmfPxZBoXymvMvr22mSG1fRMKq1w3KH8nzo1Itrxw", // 16 Balalov3
       "1C3PML8GceP1vxyPMgbBRh2h2FLvKPmfnDp8fWo4zCBabnhU74Y2gjnqd9dFFc3iPAqALGFw6VvOdQ", // 17 reyblock
       "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // 18 Kick
-      "wnvACS4SPr5Ssx3wSUtAxQ9AuWq0K7phbSkUeoYHec-pe3qZ06Pm7IxInEblHdS3au37hT0aYEnW1w", // 19 Stockão
-      "Oj0WGnOzydLcxOwcSzJdjxmDuxilnU3a0zcm-QMSQepCvn2_PWmo_AQEg-HQ36X6xYWBkgU53hfjFQ", // 20 Pagode
-      "fh_JuWDYr4FUDdJOisYegEyzEN0u8K9q0Y8qDT2naeGogTJ2APJ60e88uPll_E3EhK7z5KjGZvWwZg", // 21 Docas
-      "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw", // 22 lule
-      "wZIKwsRBgI9o_-ujDvsXw3WsXczwPgC6-yUJKDQkl2d8hp916fRfTTXp6l_YWd6lncnUdp1wd3w4JQ", // 23 spMM
+      "Oj0WGnOzydLcxOwcSzJdjxmDuxilnU3a0zcm-QMSQepCvn2_PWmo_AQEg-HQ36X6xYWBkgU53hfjFQ", // 19 Pagode
+      "fh_JuWDYr4FUDdJOisYegEyzEN0u8K9q0Y8qDT2naeGogTJ2APJ60e88uPll_E3EhK7z5KjGZvWwZg", // 20 Docas
+      "wnvACS4SPr5Ssx3wSUtAxQ9AuWq0K7phbSkUeoYHec-pe3qZ06Pm7IxInEblHdS3au37hT0aYEnW1w", // 21 Stockão
+      "wZIKwsRBgI9o_-ujDvsXw3WsXczwPgC6-yUJKDQkl2d8hp916fRfTTXp6l_YWd6lncnUdp1wd3w4JQ", // 22 spMM
+      "rFEJgUoul02DPJmUvpEPZlGn0rxTcS2zX8gQa0fm72gckzMh-5o1tmkzyzRjfufFa7mMDcRk5EhXHw", // 23 lule
       "9RC7tkp-JebW_pAJ--JgBEnv9AqneDAXYHUdsBVSyJyKZVur3lJCEAGhdeAVRbnDQhsejkKxlGeRQQ", // 24 taek
       "emNOxX2iAzbqp5ZFOJ-zM2_bK1DhTkfvLznkgLN1CPoBF_TIgLxRpYWIdF580PS-gkHX4KBJX17wHg", // 25 menace
     ],

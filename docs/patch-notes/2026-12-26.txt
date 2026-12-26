@@ -1,0 +1,28 @@
+Patch notes 26/12: MVP e EVP dos campeonatos, selo do Top 25 e etapas do JUBS
+
+[b]Prêmios[/b]
+- MVP e EVP: 32 campeonatos, de 2023 a 2026, agora têm MVP, o melhor jogador da equipe campeã, e EVPs, os destaques do campeonato inteiro, de qualquer equipe. São 134 EVPs. Eles aparecem na Colocação de cada campeonato e em Campanhas, no perfil do jogador.
+- [url=#/stats/jogadores/trofeus]Hall da Fama[/url]: o quadro de medalhas ganhou as colunas MVP e EVP, e dá para ordenar por elas.
+- Selo do Top 25: quem entrou no Top 25 de um ano tem o selo com a posição junto dos troféus, no perfil. Clicar no selo abre a matéria daquele ano.
+
+[b]Campeonatos[/b]
+- [url=#/events/rush-series-ferias]Rush Series Férias[/url]: adicionada com as 23 equipes e os 35 mapas. A CEUB Octopus foi campeã, 2x1 na CAAP Hellhounds.
+- [url=#/events/cpue-2026]CPUE 2026[/url]: adicionada com a semifinal e a final. A CAAP Hellhounds foi campeã, 3x1 na Axis Anteaters. É o primeiro campeonato de tier D do site.
+- [url=#/events/copa-luce-inters]Copa LUCE Inters[/url]: a final entrou no site, com a Minerva Thunders campeã, 2x0 na Wolf Gaming.
+- [url=#/events/jubs-2026]JUBS 2026[/url]: o Pré-JUBS SP agora é a primeira etapa na página do JUBS. Por ser uma fase, e não um campeonato, ele não dá mais troféu.
+- Os troféus da [url=#/events/univava]UNIVAVÁ[/url] e da [url=#/events/totale-inters]TOTALE Inters[/url] agora aparecem com a foto do troféu de verdade, na página do campeonato e no perfil dos campeões.
+
+[b]Equipes e jogadores[/b]
+- Fotos novas da Azure Bears, da CEUB Octopus, da INATEL, do bada e do Anzy.
+- [url=#/teams/macklogic_rainbow]Macklogic Rainbow[/url]: nomes atualizados para Sloretti, Jubz, Lau e Sea. Sea agora é titular, e Sloretti fica na reserva.
+- [url=#/teams/caaso_hogs]CAASO Hogs[/url]: a line nova, que estreou na Rush Series Férias, tem perfil próprio. A line de 2023 e 2024 continua na história da USP Stars e aparece na linha do tempo da Hogs.
+
+[b]rAAting[/b]
+- Correção no rAAting 3.1, depois da estreia: morrer pela própria spike ou habilidade e matar um aliado não contam mais como abate para ninguém na nota, no KAST, nos multi-kills e nos first kills. A mudança é pequena: nenhum perfil mudou mais de 0,02, e o top 10 e o ranking das equipes ficaram iguais.
+
+[b]Cartinhas[/b]
+- [url=https://univlr.onrender.com/cartas/]Cartinhas 2026[/url]: a revelação terminou em 19/11, e as 216 cartinhas estão na página.
+
+[b]Site e conta[/b]
+- O site carrega mais rápido: os dados ficaram menores e começam a baixar antes, e a página de uma MD3 ou MD5 baixa menos arquivos. Se os comentários demorarem a responder, o resto do site abre assim mesmo.
+- Criar conta agora pede um código enviado por e-mail. Se ele não chegar, dá para reenviar ou trocar o e-mail na mesma tela.

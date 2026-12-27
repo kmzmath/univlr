@@ -858,6 +858,13 @@
   //
   // Do 25 ao 1: quem ja saiu aparece com foto e leva para a parte dele no texto; quem falta
   // e a silhueta generica com a hora marcada. O nome de quem falta nao existe no site.
+  // A equipe em que mais jogou no ano, como na arte: a de hoje pode ser outra.
+  function equipeDoAno(j, ano) {
+    const series = matchSeriesForPlayer(j.id).filter((s) => new Date(s.startedAt).getFullYear() === Number(ano));
+    const [mais] = [...playerTeamMatchBuckets(j.id, series).values()].sort((a, b) => b.maps - a.maps);
+    return mais ? teamById(mais.teamId) : playerPrimaryTeam(j);
+  }
+
   function montaRevelacao([ano]) {
     const { jogadores, horas = [], noticia } = TOP20_DO_ANO[ano];
     const vagas = jogadores.map((id, i) => {
@@ -868,7 +875,7 @@
         const texto = quando.toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }).replace(",", " às");
         return `<li class="rv-vaga"><b class="rv-n">Nº ${n}</b><span class="rv-foto"><img src="assets/user-silhouette.png" alt="" /><i>?</i></span><time datetime="${esc(horas[i])}">${esc(texto)}</time><span class="rv-conta" role="timer" data-hora="${quando.getTime()}"></span></li>`;
       }
-      const t = window.playerPrimaryTeam(j);
+      const t = equipeDoAno(j, ano);
       return `<li><a class="rv-vaga saiu" href="#/news/${esc(noticia)}?n=${n}"><b class="rv-n">Nº ${n}</b><span class="rv-foto"><img src="${esc(j.photo || "assets/user-silhouette.png")}" alt="" /></span><strong>${esc(j.nick || j.name)}</strong><small>${esc(t?.name || "")}</small></a></li>`;
     });
     return `<ol class="rv" reversed>${vagas.reverse().join("")}</ol>`;

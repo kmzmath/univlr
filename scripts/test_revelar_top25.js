@@ -4,7 +4,7 @@ const assert = require("assert");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
-const { tranca, abre, posicaoDevida, blocoDe2026, aplica, SLUG } = require("./revelar_top25.js");
+const { tranca, abre, posicaoDevida, espera, blocoDe2026, aplica, SLUG } = require("./revelar_top25.js");
 
 const chave = "a".repeat(64);
 const id = (c) => c.repeat(70);
@@ -23,6 +23,14 @@ assert.throws(() => abre(trancado, "b".repeat(64)), "chave errada nao abre");
 
 const as = (h) => posicaoDevida(pacote.horas, Date.parse(`2026-12-26T${h}-03:00`));
 assert.deepStrictEqual([as("19:00:00"), as("20:59:59"), as("21:00:00"), as("22:29:59"), as("23:50:00")], [Infinity, 25, 24, 24, 23]);
+
+// Espera a proxima hora (no maximo 5 horas); a atrasada sai sem esperar; depois da ultima, a corrente para.
+const dorme = (h, publicada) => espera(pacote.horas, publicada, Date.parse(`2026-12-26T${h}-03:00`));
+assert.deepStrictEqual(dorme("20:00:00", 25), { segue: true, ms: 3601000 });
+assert.deepStrictEqual(dorme("08:00:00", 26), { segue: true, ms: 5 * 3600000 });
+assert.deepStrictEqual(dorme("21:10:00", 25), { segue: true, ms: 0 });
+assert.deepStrictEqual(dorme("22:31:00", 24), { segue: false, ms: 0 });
+assert.deepStrictEqual(dorme("22:31:00", 23), { segue: false, ms: 0 });
 
 const raiz = fs.mkdtempSync(path.join(os.tmpdir(), "top25-"));
 try {

@@ -3,7 +3,7 @@
 // a chave e o segredo TOP25_CHAVE do GitHub. O log do Actions e publico: aqui so se
 // escreve o que ja saiu.
 //
-//   node scripts/revelar_top25.js espera   (dorme ate a hora da proxima, se ela estiver perto)
+//   node scripts/revelar_top25.js espera   (dorme ate a hora da proxima, no maximo 5 horas)
 //   node scripts/revelar_top25.js          (grava a posicao vencida e imprime a mensagem do commit)
 
 const { createCipheriv, createDecipheriv, randomBytes } = require("crypto");
@@ -13,7 +13,7 @@ const zlib = require("zlib");
 
 const MATERIA = "2026-12-26-top-25-jogadores-de-2026";
 const SLUG = MATERIA.slice(11);
-const ESPERA_MAXIMA = 40 * 60000;
+const ESPERA_MAXIMA = 5 * 3600000; // um job do GitHub morre em 6 horas
 
 function tranca(pacote, chave) {
   const iv = randomBytes(12);
@@ -32,6 +32,14 @@ function abre(arquivo, chave) {
 // ate ali, entao uma que atrasou sai junto da seguinte.
 function posicaoDevida(horas, agora) {
   return Math.min(...Object.keys(horas).map(Number).filter((n) => Date.parse(horas[n]) <= agora));
+}
+
+// Quanto esta execucao dorme e se ainda resta posicao para a proxima execucao esperar.
+function espera(horas, publicada, agora) {
+  const falta = Math.min(...Object.values(horas).map((h) => Date.parse(h) - agora).filter((ms) => ms > 0));
+  const segue = falta < Infinity;
+  const atrasada = posicaoDevida(horas, agora) < publicada;
+  return { segue, ms: segue && !atrasada ? Math.min(falta + 1000, ESPERA_MAXIMA) : 0 };
 }
 
 function blocoDe2026(app) {
@@ -68,18 +76,19 @@ async function main() {
   const trancado = path.join(raiz, "noticias", `${MATERIA}.enc`);
   if (!fs.existsSync(trancado)) return; // depois do no 1, o .enc sai do repositorio
   const pacote = abre(fs.readFileSync(trancado), process.env.TOP25_CHAVE);
+  const { publicada } = blocoDe2026(fs.readFileSync(path.join(raiz, "app.js"), "utf8"));
   if (process.argv[2] === "espera") {
-    const falta = Math.min(...Object.values(pacote.horas).map((h) => Date.parse(h) - Date.now()).filter((ms) => ms > 0));
-    if (falta <= ESPERA_MAXIMA) await new Promise((pronto) => setTimeout(pronto, falta + 1000));
+    const { segue, ms } = espera(pacote.horas, publicada, Date.now());
+    if (segue && process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, "segue=1\n");
+    await new Promise((pronto) => setTimeout(pronto, ms));
     return;
   }
   const n = posicaoDevida(pacote.horas, Date.now());
-  const { publicada } = blocoDe2026(fs.readFileSync(path.join(raiz, "app.js"), "utf8"));
   const refazer = Boolean(process.env.REFAZER);
   if (!pacote.estados[n] || (publicada <= n && !refazer)) return;
   aplica(raiz, pacote, n);
   console.log(`noticia: Top 25 de 2026, Nº ${n} ${pacote.nicks[n]}${refazer ? " (refeito)" : ""}`);
 }
 
-module.exports = { tranca, abre, posicaoDevida, blocoDe2026, aplica, SLUG, MATERIA };
+module.exports = { tranca, abre, posicaoDevida, espera, blocoDe2026, aplica, SLUG, MATERIA };
 if (require.main === module) main();

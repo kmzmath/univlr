@@ -1,11 +1,12 @@
 name: Top 25 de 2026
 
-# Publica cada posicao na hora marcada. O agendador do GitHub atrasa minutos, entao
-# cada disparo chega antes e espera a hora. Dois esperando juntos nao brigam: o segundo
-# ve que ja saiu e termina. Se um horario se perder, o disparo seguinte publica.
+# Publica cada posicao na hora marcada, em corrente: cada execucao espera a hora (no maximo
+# 5 horas), publica e chama a proxima, ate acabarem as posicoes. O relogio do GitHub perde
+# disparos, entao ele so religa a corrente se ela cair. Para parar tudo: cancelar a
+# execucao e desativar o workflow.
 on:
   schedule:
-    - cron: "7,22,37,52 0-2,15-23 27-31 12 *" # UTC, 3 horas a frente de Brasilia
+    - cron: "7,22,37,52 * 27-31 12 *" # UTC, 3 horas a frente de Brasilia
   workflow_dispatch:
     inputs:
       refazer:
@@ -15,11 +16,26 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
 
 jobs:
-  publicar:
+  religar:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    steps:
+      - run: |
+          vivas=$(gh run list --workflow top25.yml --event workflow_dispatch --json status --jq 'map(select(.status != "completed")) | length')
+          if [ "$vivas" -eq 0 ]; then gh workflow run top25.yml; fi
+
+  publicar:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    concurrency: top25-${{ inputs.refazer && 'refazer' || 'corrente' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,6 +45,8 @@ jobs:
             news/top-25-jogadores-de-2026
             assets/noticias/top-25-jogadores-de-2026
       - name: Esperar a hora
+        id: espera
+        if: ${{ !inputs.refazer }}
         run: node scripts/revelar_top25.js espera
         env:
           TOP25_CHAVE: ${{ secrets.TOP25_CHAVE }}
@@ -48,5 +66,14 @@ jobs:
             git commit -q -F "$RUNNER_TEMP/mensagem"
             if git push -q origin HEAD:main; then cat "$RUNNER_TEMP/mensagem"; exit 0; fi
             sleep 5
+          done
+          exit 1
+      - name: Chamar a proxima
+        if: ${{ !cancelled() && steps.espera.outputs.segue }}
+        run: |
+          if [ "${{ job.status }}" != success ]; then sleep 600; fi
+          for tentativa in 1 2 3 4 5; do
+            if gh workflow run top25.yml --ref "$GITHUB_REF_NAME"; then exit 0; fi
+            sleep 30
           done
           exit 1

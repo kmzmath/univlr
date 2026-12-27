@@ -205,5 +205,6 @@ do site, que está em `index.html`.
 
 `2026-12-26-top-25-jogadores-de-2026.enc` guarda, cifradas, as posições do Top 25
 que ainda não saíram. O GitHub publica cada uma na hora marcada
-(`.github/workflows/top25.yml`). Enquanto o arquivo existir, o build não mexe nessa
+(`.github/workflows/top25.yml`: cada execução espera a hora, publica e chama a
+próxima). Enquanto o arquivo existir, o build não mexe nessa
 matéria: ela só muda pelo `.enc`.

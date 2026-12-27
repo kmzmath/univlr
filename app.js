@@ -41900,7 +41900,8 @@ const TOP20_DO_ANO = {
   2026: {
     noticia: "top-25-jogadores-de-2026",
     jogadores: [
-      ...Array(19).fill(null), // ainda não revelados
+      ...Array(18).fill(null), // ainda não revelados
+      "f8hEkQ9pP_KxFUebzJa_Z4o18k0SKRQu7Embzd91LoCU4VnpDdYd0TEcEK3zC4N18eQ8xmNTFHLruQ", // 19 Kaytoh
       "n3COjILgyLe7YZclY7krI-eQ8hsis4BJkkhxGbQlzLtMWmtRFqZJAqySEgPCwseGWFU2f9Vw0vc6WQ", // 20 bada
       "wnvACS4SPr5Ssx3wSUtAxQ9AuWq0K7phbSkUeoYHec-pe3qZ06Pm7IxInEblHdS3au37hT0aYEnW1w", // 21 Stockão
       "ZSViQUohmL_SYIBeMKxv62F4juuaRwBtUv9kQylbVctx8yxNkOkOC777n7cSCi08_zkyXXA2JZsvTw", // 22 cks
@@ -41927,7 +41928,6 @@ const TOP20_DO_ANO = {
       "2026-12-28T15:00:00-03:00", // 16
       "2026-12-28T13:00:00-03:00", // 17
       "2026-12-27T21:00:00-03:00", // 18
-      "2026-12-27T19:00:00-03:00", // 19
     ],
   },
 };

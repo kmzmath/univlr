@@ -200,3 +200,10 @@ do site, que está em `index.html`.
 - O HTML gerado entra na página sem sanitização, porque só quem tem acesso ao
   repositório escreve aqui. Se um dia outra pessoa passar a escrever, isso
   precisa mudar.
+
+## Matéria trancada (`.enc`)
+
+`2026-12-26-top-25-jogadores-de-2026.enc` guarda, cifradas, as posições do Top 25
+que ainda não saíram. O GitHub publica cada uma na hora marcada
+(`.github/workflows/top25.yml`). Enquanto o arquivo existir, o build não mexe nessa
+matéria: ela só muda pelo `.enc`.

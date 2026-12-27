@@ -285,14 +285,21 @@ async function main() {
     return;
   }
 
+  // Materia revelada aos poucos: enquanto houver o .enc, quem publica e o GitHub
+  // (revelar_top25.js) e vale o texto que ja esta no news.json. O Word do computador
+  // pode estar atrasado e apagaria quem ja saiu.
+  const trancadas = fs.readdirSync(ENTRADA).filter((f) => f.endsWith(".enc")).map((f) => f.slice(0, -4));
+  const slugs = trancadas.map((f) => limpaSlug(partesDoNome(`${f}.docx`).slug));
+
   const arquivos = fs
     .readdirSync(ENTRADA)
     .filter((f) => f.toLowerCase().endsWith(".docx"))
+    .filter((f) => !trancadas.includes(f.slice(0, -5)))
     // ~$arquivo.docx e o lixo que o Word deixa enquanto o documento esta aberto.
     .filter((f) => !f.startsWith("~$"))
     .map((f) => path.join(ENTRADA, f));
 
-  const artigos = [];
+  const artigos = slugs.length ? JSON.parse(fs.readFileSync(SAIDA, "utf8")).artigos.filter((a) => slugs.includes(a.slug)) : [];
   for (const arquivo of arquivos) {
     try {
       const artigo = await converte(arquivo);

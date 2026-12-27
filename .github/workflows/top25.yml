@@ -1,0 +1,52 @@
+name: Top 25 de 2026
+
+# Publica cada posicao na hora marcada. O agendador do GitHub atrasa minutos, entao
+# cada disparo chega antes e espera a hora. Dois esperando juntos nao brigam: o segundo
+# ve que ja saiu e termina. Se um horario se perder, o disparo seguinte publica.
+on:
+  schedule:
+    - cron: "7,22,37,52 0-2,15-23 27-31 12 *" # UTC, 3 horas a frente de Brasilia
+  workflow_dispatch:
+    inputs:
+      refazer:
+        description: Refazer a posicao que ja saiu (texto ou arte corrigidos)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            scripts
+            noticias
+            news/top-25-jogadores-de-2026
+            assets/noticias/top-25-jogadores-de-2026
+      - name: Esperar a hora
+        run: node scripts/revelar_top25.js espera
+        env:
+          TOP25_CHAVE: ${{ secrets.TOP25_CHAVE }}
+      - name: Publicar a posicao vencida
+        env:
+          TOP25_CHAVE: ${{ secrets.TOP25_CHAVE }}
+          REFAZER: ${{ inputs.refazer && '1' || '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for tentativa in 1 2 3 4 5; do
+            git fetch -q --depth 1 origin main
+            git reset -q --hard origin/main
+            node scripts/revelar_top25.js > "$RUNNER_TEMP/mensagem"
+            if [ ! -s "$RUNNER_TEMP/mensagem" ]; then echo "Nada a publicar agora."; exit 0; fi
+            git add -A -- app.js index.html news.json news/top-25-jogadores-de-2026 assets/noticias/top-25-jogadores-de-2026
+            git commit -q -F "$RUNNER_TEMP/mensagem"
+            if git push -q origin HEAD:main; then cat "$RUNNER_TEMP/mensagem"; exit 0; fi
+            sleep 5
+          done
+          exit 1

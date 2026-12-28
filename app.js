@@ -41900,7 +41900,8 @@ const TOP20_DO_ANO = {
   2026: {
     noticia: "top-25-jogadores-de-2026",
     jogadores: [
-      ...Array(15).fill(null), // ainda não revelados
+      ...Array(14).fill(null), // ainda não revelados
+      "1C3PML8GceP1vxyPMgbBRh2h2FLvKPmfnDp8fWo4zCBabnhU74Y2gjnqd9dFFc3iPAqALGFw6VvOdQ", // 15 reyblock
       "KJ6FeYnH8RqbZHU-b0PJ3HlIsQD332VvNy9l29N9UV8XUmcZCZxrrh2k7TP9t7H0QRgxlMsYzPVd2g", // 16 piM
       "BocJJl38nmMIV5WkkNHV1eKyWJeHc7wHYEcReOpWSlBSd82LcwjUms23R9HpU5NND6IBeQdxPRmYXg", // 17 Anzy
       "x-y5AYHGUScgFDk26uzoHB9gnk_XzsVLUDbcDRO6BSoNPPGkS6-ntZQkGyqyeGabIopq3iPnAfnDaQ", // 18 SuperPedrin
@@ -41927,7 +41928,6 @@ const TOP20_DO_ANO = {
       "2026-12-29T13:00:00-03:00", // 12
       "2026-12-28T21:00:00-03:00", // 13
       "2026-12-28T19:00:00-03:00", // 14
-      "2026-12-28T17:00:00-03:00", // 15
     ],
   },
 };

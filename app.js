@@ -41900,7 +41900,8 @@ const TOP20_DO_ANO = {
   2026: {
     noticia: "top-25-jogadores-de-2026",
     jogadores: [
-      ...Array(12).fill(null), // ainda não revelados
+      ...Array(11).fill(null), // ainda não revelados
+      "T75ztVI_IBuAJdP71_o1WZmmZgjgl2kR5tiNibzqk9vE8lfHKekIOrAdW4RX1Fzls13FZ7FM9EQfkg", // 12 daviZao
       "MaRTslbOb5OTgvj39OwEs8RYppk3v7fkkc0TrfSfS3CsBIc7BbOhu5mPwvWLikxBAlgJectauj1Sqw", // 13 Gubert
       "6roTE5p_leyMeyKDKEsnTaA7OwU8-gCdVdIQR9r9T4doBg_2x14whfK6l-ZiiYGxY_gwjoHNKBPt6A", // 14 Mendes
       "1C3PML8GceP1vxyPMgbBRh2h2FLvKPmfnDp8fWo4zCBabnhU74Y2gjnqd9dFFc3iPAqALGFw6VvOdQ", // 15 reyblock
@@ -41927,7 +41928,6 @@ const TOP20_DO_ANO = {
       "2026-12-29T19:00:00-03:00", // 9
       "2026-12-29T17:00:00-03:00", // 10
       "2026-12-29T15:00:00-03:00", // 11
-      "2026-12-29T13:00:00-03:00", // 12
     ],
   },
 };

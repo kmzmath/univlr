@@ -41900,7 +41900,8 @@ const TOP20_DO_ANO = {
   2026: {
     noticia: "top-25-jogadores-de-2026",
     jogadores: [
-      ...Array(6).fill(null), // ainda não revelados
+      ...Array(5).fill(null), // ainda não revelados
+      "H12pckbkNnpJiUS5h9AhhHRTP1c_S30dXLfWm2sWdxmlmH6qCcw9UuiS_61TNYTnFj5fETRyLamb_Q", // 6 gbzz
       "Q87L0X2L2tuqfTZvknWwY9_0rWThK-5XIGqjJwMoMDmPKLSBDefLMJkXJv7mtgv4dahfinFLJfSUjQ", // 7 André
       "K5NNsWmEGRsl9ymHhsa_mkZ0euTzxRpL_1JIbGjul1TteE1FW-rpgK1a3l8OkEd77GGoKNn2Lri3GQ", // 8 Gutoso
       "zJrNp3c8nrAcJavdQYlVoTtBK044xLkDz-Nh-5xP6FuUckyPLLqyr8oYw3B-m0HRT5PsbxYJUOs6Pg", // 9 Nimu KM
@@ -41927,7 +41928,6 @@ const TOP20_DO_ANO = {
       "2026-12-31T13:00:00-03:00", // 3
       "2026-12-30T21:00:00-03:00", // 4
       "2026-12-30T18:00:00-03:00", // 5
-      "2026-12-30T15:30:00-03:00", // 6
     ],
   },
 };

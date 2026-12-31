@@ -41900,7 +41900,8 @@ const TOP20_DO_ANO = {
   2026: {
     noticia: "top-25-jogadores-de-2026",
     jogadores: [
-      ...Array(2).fill(null), // ainda não revelados
+      ...Array(1).fill(null), // ainda não revelados
+      "dsUDB7RGqdpVQg2f9bE8kKdEjkvK734PTW650lVHStgXWL4onVHvK3FVXPFZnUCIwJDdFHSGwk_HeQ", // 2 chadu
       "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA", // 3 seki
       "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // 4 greinzera
       "0O_or2gyq0wKpir_EAA8w-X7ZIcSSPkoac_3kEbPoDgapSlk5QLduZ985SNal-v4qtbCqf_NljJcGQ", // 5 Katojin
@@ -41927,7 +41928,6 @@ const TOP20_DO_ANO = {
     ],
     horas: [
       "2026-12-31T16:00:00-03:00", // 1
-      "2026-12-31T14:30:00-03:00", // 2
     ],
   },
 };

@@ -41900,7 +41900,7 @@ const TOP20_DO_ANO = {
   2026: {
     noticia: "top-25-jogadores-de-2026",
     jogadores: [
-      ...Array(1).fill(null), // ainda não revelados
+      "utlNcp1v2kLIG9L8w4ahS188beOZUaf-rrpIU2ipwKACAysaPKayQmx8OxVpcGArKqVFtEl9ioGr-Q", // 1 kzr
       "dsUDB7RGqdpVQg2f9bE8kKdEjkvK734PTW650lVHStgXWL4onVHvK3FVXPFZnUCIwJDdFHSGwk_HeQ", // 2 chadu
       "hR0K82-UBEAoRU-4Yc7FMR3lYhP4kb2th1cbu3EzwmKeTM4Yt9cBs7oIvY-cV0cvX8Txtf7RII_PaA", // 3 seki
       "6Ny-jKzYdIG6NNcruXAnjCT3wMCc3SUoJh6cAYPPFxD483ZkQLzZ1k8cEqgnmB5ZmtkjBhcFQ7tJ3A", // 4 greinzera
@@ -41925,9 +41925,6 @@ const TOP20_DO_ANO = {
       "BLRGEQ9NUFJm_uP11o5tVKldOd_81USjFxFCTn3xaBzXCgRGrabMIkkDiN9aX7_q9oWOfnqU-qIa7A", // 23 Bodo Glimt
       "gKTqyqnZ6udzOD8v_tp48YQX3yuuXtuXyR29UltuRZ4e1Acsz2o9tggIa29cdFv1hJNI0fz8JvE5bg", // 24 Burrito
       "DkDfO8DUoK3OJEthXMm-Tqyx0cGLicsrhdT4hZyjMgnh-zYOzQ4xzOJOayHADu5NsCr-v33tKC4bPQ", // 25 Kick
-    ],
-    horas: [
-      "2026-12-31T16:00:00-03:00", // 1
     ],
   },
 };
